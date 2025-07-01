@@ -1,0 +1,1623 @@
+// Home > Services > SEO Services Phoenix
+import {
+  onPageSEOData,
+  offPageSEOData,
+  technicalSEOData,
+  localSEOData,
+  ecommerceSEOData,
+  googleBusinessProfileData,
+  socialMediaStrategyData,
+  socialMediaPaidMarketingData,
+  contentCreationData,
+  socialMediaAdvertisingData,
+  communityEngagementData,
+  influencerMarketingData,
+  landingPageDevelopmentData,
+  wordpressWebsiteDevelopmentData,
+  customWebsiteDevelopmentData,
+  eCommStoreDevelopmentData,
+  websiteRedesignOptimizationData,
+  speedPerformanceOptimizationData,
+} from "./ServicesDetailPageData";
+
+import {
+  caseForOckland,
+  caseForKarkaoke,
+  caseStudy1,
+  caseForDental,
+  caseForConstruction,
+  caseForBockmann,
+  caseForPaddock,
+
+} from "./case-study-data";
+// console.log("Rich Content Data:", richContentData);
+export const data = {
+  services: [
+    {
+      metaTitle: "SEO Services Phoenix | Top SEO Agency in Phoenix",
+      metaDescription:
+        "Boost your local online presence with our expert SEO services in Phoenix. Our comprehensive solutions—from on-page and off-page to technical and local SEO—deliver real results for your business.",
+      slug: "seo-services-phoenix",
+      tabTitle: "Search Engine Optimization",
+      tabDescription:
+        "From in-depth website audits to robust local SEO and strategic GBP optimization, we ensure your local business gets the organic traffic it deserves.",
+      title: "SEO Services",
+      subTitle:
+        "Expert SEO solutions to skyrocket your online visibility and drive organic growth in Phoenix.",
+      icon: "/images/service-seo.png",
+      image: "/images/services/single-seo.png",
+      aboutTitle: "About Our SEO Services",
+      aboutService:
+        "Our SEO services in Phoenix are designed to boost your website's visibility and drive targeted organic traffic. We craft customized strategies that align with your business goals.",
+      keyBenefits: [
+        "Comprehensive website audits & keyword research",
+        "Custom on-page and off-page optimization strategies",
+        "Technical SEO enhancements for faster, more efficient sites",
+        "Local SEO tactics to capture nearby customers in Phoenix",
+        "Transparent reporting and performance tracking",
+      ],
+      cta: "Ready to elevate your online presence?",
+      serviceList: [
+        {
+          tabTitle: "On-Page SEO",
+          tabSubTitle:
+            "Optimize your website’s content, structure, and metadata to boost rankings, improve user experience, and drive targeted organic traffic—discover how every detail matters.",
+          slug: "on-page-seo",
+          detail: {
+            title: "On-Page SEO Services Phoenix",
+            subTitle:
+              "Unlock your website's potential with expert on-page SEO, giving Phoenix businesses a competitive edge.",
+            metaTitle:
+              "On-Page SEO Services Phoenix | Boost Your Website's Visibility",
+            metaDescription:
+              "Discover expert on-page SEO services in Phoenix that optimize your website’s content, structure, and metadata to drive organic traffic, improve rankings, and maximize ROI.",
+            image: "",
+            onPage: onPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Off-Page SEO",
+          tabSubTitle:
+            "Build and acquire high-quality backlinks to elevate your site's authority and trust—uncover the secret sauce to outperform your competitors.",
+          slug: "off-page-seo",
+          detail: {
+            title: "Off-Page SEO Services Phoenix",
+            subTitle:
+              "Transform your website's authority and organic traffic with our expert off‑page SEO solutions—designed especially for Phoenix businesses.",
+            metaTitle:
+              "Off-Page SEO Services Phoenix | Boost Your Authority & Organic Traffic",
+            metaDescription:
+              "Elevate your website's performance with expert off‑page SEO services in Phoenix. Our tailored link building, influencer outreach, and social media engagement strategies drive real, measurable growth.",
+            image: "",
+            onPage: offPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Technical SEO",
+          tabSubTitle:
+            "Enhance your website’s speed, crawlability, mobile responsiveness, and security to ensure smooth indexing and superior performance—experience seamless optimization.",
+          slug: "technical-seo",
+          detail: {
+            title: "Technical SEO Services Phoenix",
+            subTitle:
+              "Supercharge your website’s performance with our Technical SEO services—designed to improve speed, accessibility, and overall user experience for Phoenix businesses.",
+            metaTitle:
+              "Technical SEO Services Phoenix | Optimize Your Website’s Performance",
+            metaDescription:
+              "Enhance your website’s performance with our expert Technical SEO services in Phoenix. From site speed to mobile optimization and secure coding, we ensure your site is primed for success.",
+            image: "",
+            onPage: technicalSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Local SEO",
+          tabSubTitle:
+            "Harness tailored local strategies to capture nearby searches and boost your Phoenix market presence—find out how to dominate your local scene.",
+          slug: "local-seo",
+          detail: {
+            title: "Local SEO Services Phoenix",
+            subTitle:
+              "Empower your business to stand out locally and attract nearby customers with our tailored Local SEO solutions.",
+            metaTitle:
+              "Local SEO Services Phoenix | Dominate Your Local Market",
+            metaDescription:
+              "Boost your local online presence with our expert Local SEO services in Phoenix. Improve your Google My Business listing, local citations, and customer reviews to drive foot traffic and sales.",
+            image: "",
+            onPage: localSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "E-com SEO",
+          tabSubTitle:
+            "Revamp your ecommerce platform by optimizing product pages, streamlining navigation, and implementing conversion-focused tactics—get ready to skyrocket your sales.",
+          slug: "ecommerce-seo",
+          detail: {
+            title: "Ecommerce SEO Services Phoenix",
+            subTitle:
+              "Maximize your online store’s potential with our specialized Ecommerce SEO solutions—designed to drive traffic, improve conversions, and boost sales for Phoenix businesses.",
+            metaTitle:
+              "Ecommerce SEO Services Phoenix | Boost Your Online Store's Sales",
+            metaDescription:
+              "Optimize your online store with our expert Ecommerce SEO services in Phoenix. Increase visibility, drive traffic, and boost conversions with tailored strategies designed for ecommerce success.",
+            image: "",
+            onPage: ecommerceSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "GMP",
+          tabSubTitle:
+            "Optimize and manage your Google My Business profile to build local credibility and customer trust—step into the spotlight in Phoenix search results.",
+          slug: "gmp",
+          detail: {
+            title: "Google Business Profile (GMP) Services Phoenix",
+            subTitle:
+              "Put your business on the local map with our Google Business Profile services—designed to increase visibility, drive foot traffic, and boost customer engagement for Phoenix businesses.",
+            metaTitle:
+              "Google Business Profile (GMP) Services Phoenix | Boost Your Local Visibility",
+            metaDescription:
+              "Enhance your local presence with our expert Google Business Profile (GMP) services in Phoenix. Optimize your listing, gather positive reviews, and drive local traffic to your business.",
+            image: "",
+            onPage: googleBusinessProfileData.richContent,
+          },
+        },
+      ],
+      faqs: {
+        title: "SEO Services FAQs",
+        shortDesc:
+          "Find answers to common questions about our SEO services in Phoenix.",
+        faqList: [
+          {
+            heading: "How long does it take to see SEO results?",
+            description:
+              "Results typically begin in 3-6 months, depending on competition and your strategy.",
+          },
+          {
+            heading: "What is included in your SEO services?",
+            description:
+              "Our comprehensive SEO services cover on-page, off-page, technical, local SEO, and more.",
+          },
+          {
+            heading: "Do you offer local SEO for Phoenix businesses?",
+            description:
+              "Yes, we specialize in local SEO to help Phoenix businesses attract and convert nearby customers.",
+          },
+          {
+            heading: "How do you measure SEO success?",
+            description:
+              "We track improvements in rankings, organic traffic, and conversions using detailed analytics and regular performance reports.",
+          },
+          {
+            heading: "Can SEO really boost my sales?",
+            description:
+              "Absolutely—effective SEO drives targeted traffic, leading to higher conversions and increased sales.",
+          },
+        ],
+      },
+    },
+    {
+      metaTitle:
+        "Social Media Marketing Phoenix | Leading SMM Agency in Phoenix, AZ",
+      metaDescription:
+        "Elevate your brand with expert social media marketing in Phoenix. Our tailored strategies, including paid campaigns and content management, drive engagement, growth, and ROI.",
+      slug: "social-media-marketing-phoenix",
+      tabTitle: "Social Media Marketing",
+      tabDescription:
+        "We craft high-impact social media strategies that build trust, boost engagement, and generate leads on platforms like Facebook, Instagram, X, LinkedIn, and TikTok.",
+      title: "Social Media Marketing",
+      subTitle:
+        "Amplify your brand’s voice with dynamic, data-driven social media strategies designed specifically for Phoenix businesses.",
+      icon: "/images/service-social-media.png",
+      image: "/images/services/social-media.jpg",
+      aboutTitle: "About Our Social Media Marketing Services",
+      aboutService:
+        "Our social media marketing services in Phoenix are designed to elevate your brand’s online presence and drive tangible business growth. We blend creativity with data-driven strategies to deliver measurable results.",
+      keyBenefits: [
+        "Custom social media strategy tailored to your brand identity.",
+        "Engaging content creation and consistent channel management.",
+        "Targeted paid campaigns for maximum reach and conversions.",
+        "Active community engagement to build brand loyalty.",
+        "Detailed analytics to drive ongoing improvements.",
+      ],
+      cta: "Ready to transform your social media presence?",
+      serviceList: [
+        {
+          tabTitle: "Social Media Strategy",
+          tabSubTitle:
+            "Craft innovative strategies that resonate with your target audience, boost engagement, and position your brand as a local leader in Phoenix’s competitive market.",
+          slug: "social-media-strategy",
+          detail: {
+            title: "Social Media Strategy Services Phoenix",
+            subTitle:
+              "Empower your brand with a dynamic social media strategy designed to boost engagement, build community, and drive measurable results in Phoenix.",
+            metaTitle:
+              "Social Media Strategy Services Phoenix | Boost Your Brand's Engagement",
+            metaDescription:
+              "Elevate your online presence with our comprehensive Social Media Strategy services in Phoenix. We craft tailored strategies that boost engagement, increase followers, and drive conversions for lasting business growth.",
+            image: "",
+            onPage: socialMediaStrategyData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Content Creation",
+          tabSubTitle:
+            "Develop and manage high-quality, engaging content that builds your brand, drives audience interaction, and maintains consistency across your Phoenix social channels.",
+          slug: "content-creation-management",
+          detail: {
+            title: "Content Creation & Management Phoenix",
+            subTitle:
+              "Empower your brand with compelling, well-managed content that engages your audience, drives traffic, and converts visitors into loyal customers.",
+            metaTitle:
+              "Content Creation & Management Phoenix | Engage Your Audience with Creative Content",
+            metaDescription:
+              "Boost your brand’s engagement with our expert Content Creation & Management services in Phoenix. We craft and manage compelling content to drive traffic, build trust, and convert visitors.",
+            image: "",
+            onPage: contentCreationData.richContent,
+          },
+        },
+        {
+          tabTitle: "Social Media Advertising",
+          tabSubTitle:
+            "Launch targeted paid advertising campaigns on platforms like Facebook and Instagram to increase brand visibility and drive measurable results for your Phoenix business.",
+          slug: "social-media-advertising",
+          detail: {
+            title: "Social Media Advertising Phoenix",
+            subTitle:
+              "Transform your brand's reach with precision-targeted social media ads that drive engagement, conversions, and measurable ROI for Phoenix businesses.",
+            metaTitle:
+              "Social Media Advertising Phoenix | Targeted Ads for Maximum ROI",
+            metaDescription:
+              "Drive conversions and build your brand with our Social Media Advertising services in Phoenix. Our targeted ad campaigns reach your ideal audience and deliver measurable results.",
+            image: "",
+            onPage: socialMediaAdvertisingData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Community Engagement",
+          tabSubTitle:
+            "Foster authentic connections with your audience through interactive campaigns and personalized responses that build loyalty and drive local engagement.",
+          slug: "community-engagement",
+          detail: {
+            title: "Community Engagement Phoenix",
+            subTitle:
+              "Empower your brand by building a vibrant, engaged community that drives loyalty and growth for your business in Phoenix.",
+            metaTitle:
+              "Community Engagement Phoenix | Build a Thriving Online Community",
+            metaDescription:
+              "Enhance your brand’s reputation with our expert Community Engagement services in Phoenix. We foster genuine interactions and loyalty through strategic digital community-building.",
+            image: "",
+            onPage: communityEngagementData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Influencer Marketing",
+          tabSubTitle:
+            "Partner with local and industry influencers to amplify your message, enhance credibility, and expand your reach across Phoenix’s vibrant market.",
+          slug: "influencer-marketing",
+          detail: {
+            title: "Influencer Marketing Phoenix",
+            subTitle:
+              "Elevate your brand through strategic partnerships with top influencers—designed to boost credibility, reach, and conversions for Phoenix businesses.",
+            metaTitle:
+              "Influencer Marketing Phoenix | Amplify Your Brand with Top Influencers",
+            metaDescription:
+              "Boost your brand's reach and credibility with our Influencer Marketing services in Phoenix. We connect you with the right influencers to drive engagement, trust, and sales.",
+            image: "",
+            onPage: influencerMarketingData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Social Media Paid Marketing",
+          tabSubTitle:
+            "Implement strategic paid marketing campaigns to drive immediate traffic, generate leads, and boost conversions for your Phoenix-based business.",
+          slug: "social-media-paid-marketing",
+          detail: {
+            title: "Social Media Paid Marketing Phoenix",
+            subTitle:
+              "Amplify your brand's reach and drive measurable results with our targeted Social Media Paid Marketing strategies—specifically designed for Phoenix businesses.",
+            metaTitle:
+              "Social Media Paid Marketing Phoenix | Boost Your ROI with Targeted Ads",
+            metaDescription:
+              "Maximize your ad spend with our Social Media Paid Marketing services in Phoenix. We design and execute targeted ad campaigns that drive conversions, engagement, and measurable ROI.",
+            image: "",
+            onPage: socialMediaPaidMarketingData.richContent,
+          },
+        },
+      ],
+      faqs: {
+        title: "Social Media Marketing FAQs",
+        shortDesc:
+          "Find answers to common questions about our social media marketing services in Phoenix and learn how we can help your brand shine online.",
+        faqList: [
+          {
+            heading:
+              "How quickly can I see results from your social media marketing?",
+            description:
+              "Most clients begin to see noticeable engagement improvements within 1-3 months, with continued growth as strategies refine.",
+          },
+          {
+            heading: "Which social media platforms do you focus on?",
+            description:
+              "We specialize in Facebook, Instagram, Twitter, LinkedIn, and more—selecting the best channels for your brand in Phoenix.",
+          },
+          {
+            heading: "How do you handle paid social media marketing?",
+            description:
+              "Our targeted paid campaigns are optimized for maximum ROI, with ongoing monitoring and adjustments to meet your business goals.",
+          },
+          {
+            heading:
+              "Can you manage both organic and paid social media efforts?",
+            description:
+              "Absolutely—we offer integrated solutions that combine content creation, community engagement, and paid strategies for comprehensive growth.",
+          },
+          {
+            heading: "How is success measured in your campaigns?",
+            description:
+              "We use detailed analytics and performance reports to track engagement, conversions, and ROI, ensuring your strategy is always improving.",
+          },
+        ],
+      },
+    },
+    {
+      metaTitle:
+        "Website Development Phoenix | Top Web Development Company in Phoenix, AZ",
+      metaDescription:
+        "Build a powerful online presence with our website development services in Phoenix. Our tailored solutions—from landing pages to custom websites—drive conversions and business growth.",
+      slug: "website-development-phoenix",
+      tabTitle: "Web Development",
+      tabDescription:
+        "We design and develop fast, conversion-focused websites that not only captivate visually but also deliver seamless user experiences and drive real sales growth.",
+      title: "Website Development",
+      subTitle:
+        "Elevate your brand with bespoke web solutions designed to drive conversions and growth for Phoenix businesses.",
+      icon: "/images/service-web-dev.png",
+      image: "/images/services/web-development.jpg",
+      aboutTitle: "About Our Web Development Services",
+      aboutService:
+        "Our web development services in Phoenix are engineered to create visually stunning, highly functional websites that drive business growth. We deliver customized solutions that are crafted to meet your unique needs and accelerate your online success.",
+      keyBenefits: [
+        "Custom Design: Tailored website designs that reflect your brand identity.",
+        "Responsive Development: Mobile-friendly and desktop-optimized for a seamless user experience.",
+        "SEO-Friendly Coding: Built with best practices to improve search engine rankings.",
+        "E-Commerce Solutions: Robust online store development for increased sales.",
+        "Ongoing Support: Continuous maintenance and optimization to ensure peak performance.",
+      ],
+      cta: "Ready to transform your online presence?",
+      serviceList: [
+        {
+          tabTitle: "Landing Page Development",
+          tabSubTitle:
+            "Create high-converting, single-page websites that instantly capture leads and showcase your brand with impactful design and messaging.",
+          slug: "landing-page-development",
+          detail: {
+            title: "Landing Page Development Phoenix",
+            subTitle:
+              "Transform your digital presence with a high-converting landing page that captures leads, drives sales, and sets your business apart in Phoenix.",
+            metaTitle:
+              "Landing Page Development Phoenix | High-Converting Webpages",
+            metaDescription:
+              "Boost your conversions with our expert Landing Page Development services in Phoenix. We design fast, engaging, and conversion-focused landing pages tailored to your business goals.",
+            image: "",
+            onPage: landingPageDevelopmentData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "WordPress Website Developmen",
+          tabSubTitle:
+            "Build dynamic, SEO-friendly WordPress sites that are tailored to your business needs and designed for scalability and ease-of-use.",
+          slug: "wordpress-website-development",
+          detail: {
+            title: "WordPress Website Development Phoenix",
+            subTitle:
+              "Unlock the power of a custom, user-friendly website with our WordPress development services—designed to boost your brand, drive conversions, and deliver lasting results for Phoenix businesses.",
+            metaTitle:
+              "WordPress Website Development Phoenix | Custom, SEO-Friendly Websites",
+            metaDescription:
+              "Elevate your online presence with our expert WordPress Website Development services in Phoenix. We build custom, SEO-friendly websites that are fast, responsive, and tailored to your business needs.",
+            image: "",
+            onPage: wordpressWebsiteDevelopmentData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Custom Website Development",
+          tabSubTitle:
+            "Craft fully customized websites that reflect your unique brand identity, integrate advanced features, and drive meaningful conversions.",
+          slug: "custom-website-development",
+          detail: {
+            title: "Custom Website Development Phoenix",
+            subTitle:
+              "Unlock the full potential of your business with a custom-built website that’s designed and developed to your exact specifications—using cutting-edge technologies for a truly unique digital experience.",
+            metaTitle:
+              "Custom Website Development Phoenix | Tailor-Made Digital Solutions",
+            metaDescription:
+              "Transform your business with our Custom Website Development services in Phoenix. We build bespoke websites using modern technologies (React, Next.js, Vue.js, Node.js, Laravel) to deliver a fully tailored, high-performance online presence.",
+            image: "",
+            onPage: customWebsiteDevelopmentData.richContent,
+          },
+        },
+        {
+          tabTitle: "E-Comm Store Development",
+          tabSubTitle:
+            "Develop robust online stores optimized for seamless shopping experiences, high performance, and increased revenue through user-friendly design.",
+          slug: "ecommerce-website-development",
+          detail: {
+            title: "E-Comm Store Development Phoenix",
+            subTitle:
+              "Unlock your online business potential with a custom-built e-commerce store designed to boost sales, enhance user experience, and deliver long-term growth.",
+            metaTitle:
+              "E-Comm Store Development Phoenix | Custom E-commerce Solutions",
+            metaDescription:
+              "Transform your online business with our expert E-Comm Store Development services in Phoenix. We build high-performance, custom e-commerce stores that drive conversions and revenue.",
+            image: "",
+            onPage: eCommStoreDevelopmentData.richContent,
+          },
+        },
+        {
+          tabTitle: "Website Redesign & Optimisation",
+          tabSubTitle:
+            "Revamp outdated websites with modern design principles and optimization strategies to improve user experience and boost traffic.",
+          slug: "website-redesign-optimisation",
+          detail: {
+            title: "Website Redesign & Optimisation Phoenix",
+            subTitle:
+              "Revitalize your online presence with a modern, responsive website that not only looks stunning but also delivers superior performance and conversion rates.",
+            metaTitle:
+              "Website Redesign & Optimisation Phoenix | Refresh & Boost Your Online Presence",
+            metaDescription:
+              "Revamp your digital identity with our Website Redesign & Optimisation services in Phoenix. We transform outdated websites into modern, high-performing platforms that drive engagement and conversions.",
+            image: "",
+            onPage: websiteRedesignOptimizationData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Speed & Performance Optimisation",
+          tabSubTitle:
+            "Enhance load times and overall performance with advanced optimization techniques, ensuring a fast and smooth experience for all users.",
+          slug: "speed-performance-optimisation",
+          detail: {
+            title: "Speed & Performance Optimisation Phoenix",
+            subTitle:
+              "Supercharge your website’s performance with our expert Speed & Performance Optimisation services—designed to deliver lightning-fast load times and an exceptional user experience.",
+            metaTitle:
+              "Speed & Performance Optimisation Phoenix | Boost Website Speed & UX",
+            metaDescription:
+              "Enhance your website’s speed and performance with our expert optimisation services in Phoenix. Experience faster load times, improved user experience, and higher conversions.",
+            image: "",
+            onPage: speedPerformanceOptimizationData.richContent,
+          },
+        },
+      ],
+      faqs: {
+        title: "Website Development FAQs",
+        shortDesc:
+          "Explore common questions about our web development services in Phoenix and learn how we create high-performance, conversion-driven websites.",
+        faqList: [
+          {
+            heading: "How long does it take to develop a website?",
+            description:
+              "Timelines vary by project complexity—typically, a simple site takes 4-6 weeks, while custom solutions may require 8-12 weeks.",
+          },
+          {
+            heading: "What technologies do you use for website development?",
+            description:
+              "We utilize modern technologies including HTML5, CSS3, JavaScript, React, Next.js, and WordPress, among others.",
+          },
+          {
+            heading: "Do you offer custom design solutions?",
+            description:
+              "Yes, we provide fully tailored design services to ensure your website is unique and engaging.",
+          },
+          {
+            heading: "How do you ensure my website is SEO-friendly?",
+            description:
+              "Our websites are built with clean, semantic code, optimized metadata, and responsive design to enhance search engine visibility.",
+          },
+          {
+            heading: "What post-launch support do you offer?",
+            description:
+              "We offer ongoing maintenance, performance optimization, and regular updates to keep your website running smoothly.",
+          },
+        ],
+      },
+    },
+  ],
+  faqs: {
+    title: "FAQ's",
+    shortDesc: "Got questions? We’ve got answers!",
+    faqList: [
+      {
+        heading:
+          "What sets iillest finds apart from other digital marketing agencies?",
+        description:
+          "We combine deep local knowledge with hands-on experience. Faeezah Lun, our founder, has over 5 years of experience helping US businesses grow through personalized strategies. Our focus on local SEO, community engagement, and tailored solutions ensures you’re not just another client—you’re a neighbor we genuinely want to see succeed.",
+      },
+      {
+        heading: "Do you work with all types of businesses?",
+        description:
+          "Absolutely! Whether you’re a startup, a small business, or an established local brand, we tailor our digital marketing strategies to meet your unique needs. Our services are designed to help every type of Local business shine online.",
+      },
+      {
+        heading:
+          "How soon can I expect results from your digital marketing strategies?",
+        description:
+          "Digital marketing is a long-term game, but many of our clients start noticing improvements in as little as 4-6 weeks. More significant growth usually happens within 3-6 months as we refine strategies and build momentum.",
+      },
+      {
+        heading:
+          "How do you determine which digital marketing services are right for my business?",
+        description:
+          "We begin with a free consultation to understand your goals, challenges, and target audience. This personalized approach allows us to recommend a mix of SEO, social media marketing, and website development services that are best suited to help your Phoenix business grow.",
+      },
+      {
+        heading:
+          "Can I see examples of your work with other local businesses?",
+        description:
+          "Yes! We’re proud of the results we’ve achieved locally. Check out our Case Studies page to see how we’ve helped other local businesses boost their online presence and drive real growth.",
+      },
+    ],
+  },
+  blogs: [
+    {
+      title: "The Ultimate Guide to Social Media Marketing in 2024",
+      slug: "ultimate-guide-social-media-marketing-2024",
+      shortDesc:
+        "Learn how to implement relevant keywords and fix common SEO issues in social media marketing.",
+      image: "/images/blogs/blog-1.jpg",
+      category: "Social Media Marketing",
+      author: "Admin",
+      tags: "Information, Technology, Social Media, ICT, SEO",
+    },
+    {
+      title: "Top 10 SEO Strategies for Boosting Your Website Traffic",
+      slug: "top-10-seo-strategies-website-traffic",
+      shortDesc:
+        "Discover the best SEO strategies to improve your website ranking and increase organic traffic.",
+      image: "/images/blogs/blog-2.jpg",
+      category: "SEO",
+      author: "Admin",
+      tags: "Information, Technology, Social Media, ICT, SEO",
+    },
+    {
+      title: "The Future of Web Development: Trends You Need to Watch",
+      slug: "future-of-web-development-trends",
+      shortDesc:
+        "Stay ahead with the latest web development trends shaping the future of the industry.",
+      image: "/images/blogs/blog-3.jpg",
+      category: "Web Development",
+      author: "Admin",
+      tags: "Information, Technology, Social Media, ICT, SEO",
+    },
+    {
+      title: "Mastering Local SEO for Small Businesses in 2024",
+      slug: "mastering-local-seo-small-businesses-2024",
+      shortDesc:
+        "Learn how to optimize your business for local search and dominate your niche.",
+      image: "/images/blogs/Article_Image1.jpg",
+      category: "SEO",
+      author: "Admin",
+      tags: "Local SEO, Marketing, Business, Search Optimization",
+    },
+    {
+      title: "How AI is Changing Digital Marketing in 2024",
+      slug: "ai-changing-digital-marketing-2024",
+      shortDesc:
+        "Explore how AI is transforming digital marketing strategies and automation.",
+      image: "/images/blogs/Article_Image2.jpg",
+      category: "Digital Marketing",
+      author: "Admin",
+      tags: "AI, Marketing, Automation, Technology",
+    },
+    {
+      title: "Effective Content Marketing Strategies for 2024",
+      slug: "effective-content-marketing-strategies-2024",
+      shortDesc:
+        "Discover the best content marketing techniques to engage your audience.",
+      image: "/images/blogs/Article_Image3.jpg",
+      category: "Content Marketing",
+      author: "Admin",
+      tags: "Content Marketing, Blogging, SEO, Digital Strategy",
+    },
+    {
+      title: "Best Practices for E-Commerce SEO in 2024",
+      slug: "best-practices-ecommerce-seo-2024",
+      shortDesc:
+        "Optimize your e-commerce store for search engines and improve conversions.",
+      image: "/images/blogs/Article_Image.jpg",
+      category: "SEO",
+      author: "Admin",
+      tags: "E-Commerce, SEO, Online Store, Marketing",
+    },
+    {
+      title: "The Role of Influencer Marketing in 2024",
+      slug: "role-of-influencer-marketing-2024",
+      shortDesc:
+        "Learn how influencer marketing is evolving and how to leverage it for success.",
+      image: "/images/blogs/blog-1.jpg",
+      category: "Marketing",
+      author: "Admin",
+      tags: "Influencer Marketing, Social Media, Brand Growth",
+    },
+    {
+      title: "The Importance of Mobile-First Web Design",
+      slug: "importance-of-mobile-first-web-design",
+      shortDesc:
+        "Understand why mobile-first design is crucial for user experience and SEO.",
+      image: "/images/blogs/blog-3.jpg",
+      category: "Web Development",
+      author: "Admin",
+      tags: "Web Design, UX, Mobile Optimization, SEO",
+    },
+    {
+      title: "Building a Strong Brand Identity Online",
+      slug: "building-strong-brand-identity-online",
+      shortDesc:
+        "Find out how to create a powerful and recognizable brand identity for your business.",
+      image: "/images/blogs/blog-2.jpg",
+      category: "Branding",
+      author: "Admin",
+      tags: "Branding, Marketing, Business Growth, Online Presence",
+    },
+  ],
+  caseStudyData: [
+    {
+      title: "How We Tripled Engagement for Oakland Central’s Community Revival",
+      subTitle: "Non-Profit Social Media Case Study: 5,164 Followers & Sold-Out Events",
+      summery:"Tripled Oakland Central’s social impact – grew to 5k+ followers & 103% event capacity using hyperlocal strategies. 83+ biz partnerships forged.",
+      slug: "oakland-central-social-media-case-study",
+      metaTitle:"Oakland Non-Profit Social Media Success | Downtown Revival Strategy | Iillest Finds",
+      metaDescription: "See how our social strategies tripled engagement for Oakland Central - 5k+ followers & sold-out local events. Perfect for community orgs.",
+      category: "Social Media Marketing",
+      image: "/images/case-study/oakland-case-study.jpg",
+      client: "Tech Innovators",
+      address: "San Francisco, USA",
+      table:[
+        {
+          key:"Title",
+          value: "data",
+        },
+        {
+          key:"Title 2",
+          value: "data",
+        },
+        {
+          key:"Title 3",
+          value: "data",
+        }
+      ],
+      desc: caseForOckland.richContent,
+      serviceList: [
+        {
+          tabTitle: "Social Media Strategy",
+          tabSubTitle:
+            "Craft innovative strategies that resonate with your target audience, boost engagement, and position your brand as a local leader in Phoenix’s competitive market.",
+          slug: "social-media-strategy",
+          detail: {
+            title: "Social Media Strategy Services Phoenix",
+            subTitle:
+              "Empower your brand with a dynamic social media strategy designed to boost engagement, build community, and drive measurable results in Phoenix.",
+            metaTitle:
+              "Social Media Strategy Services Phoenix | Boost Your Brand's Engagement",
+            metaDescription:
+              "Elevate your online presence with our comprehensive Social Media Strategy services in Phoenix. We craft tailored strategies that boost engagement, increase followers, and drive conversions for lasting business growth.",
+            image: "",
+            onPage: socialMediaStrategyData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Content Creation",
+          tabSubTitle:
+            "Develop and manage high-quality, engaging content that builds your brand, drives audience interaction, and maintains consistency across your Phoenix social channels.",
+          slug: "content-creation-management",
+          detail: {
+            title: "Content Creation & Management Phoenix",
+            subTitle:
+              "Empower your brand with compelling, well-managed content that engages your audience, drives traffic, and converts visitors into loyal customers.",
+            metaTitle:
+              "Content Creation & Management Phoenix | Engage Your Audience with Creative Content",
+            metaDescription:
+              "Boost your brand’s engagement with our expert Content Creation & Management services in Phoenix. We craft and manage compelling content to drive traffic, build trust, and convert visitors.",
+            image: "",
+            onPage: contentCreationData.richContent,
+          },
+        },
+        {
+          tabTitle: "Social Media Advertising",
+          tabSubTitle:
+            "Launch targeted paid advertising campaigns on platforms like Facebook and Instagram to increase brand visibility and drive measurable results for your Phoenix business.",
+          slug: "social-media-advertising",
+          detail: {
+            title: "Social Media Advertising Phoenix",
+            subTitle:
+              "Transform your brand's reach with precision-targeted social media ads that drive engagement, conversions, and measurable ROI for Phoenix businesses.",
+            metaTitle:
+              "Social Media Advertising Phoenix | Targeted Ads for Maximum ROI",
+            metaDescription:
+              "Drive conversions and build your brand with our Social Media Advertising services in Phoenix. Our targeted ad campaigns reach your ideal audience and deliver measurable results.",
+            image: "",
+            onPage: socialMediaAdvertisingData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Community Engagement",
+          tabSubTitle:
+            "Foster authentic connections with your audience through interactive campaigns and personalized responses that build loyalty and drive local engagement.",
+          slug: "community-engagement",
+          detail: {
+            title: "Community Engagement Phoenix",
+            subTitle:
+              "Empower your brand by building a vibrant, engaged community that drives loyalty and growth for your business in Phoenix.",
+            metaTitle:
+              "Community Engagement Phoenix | Build a Thriving Online Community",
+            metaDescription:
+              "Enhance your brand’s reputation with our expert Community Engagement services in Phoenix. We foster genuine interactions and loyalty through strategic digital community-building.",
+            image: "",
+            onPage: communityEngagementData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Influencer Marketing",
+          tabSubTitle:
+            "Partner with local and industry influencers to amplify your message, enhance credibility, and expand your reach across Phoenix’s vibrant market.",
+          slug: "influencer-marketing",
+          detail: {
+            title: "Influencer Marketing Phoenix",
+            subTitle:
+              "Elevate your brand through strategic partnerships with top influencers—designed to boost credibility, reach, and conversions for Phoenix businesses.",
+            metaTitle:
+              "Influencer Marketing Phoenix | Amplify Your Brand with Top Influencers",
+            metaDescription:
+              "Boost your brand's reach and credibility with our Influencer Marketing services in Phoenix. We connect you with the right influencers to drive engagement, trust, and sales.",
+            image: "",
+            onPage: influencerMarketingData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Social Media Paid Marketing",
+          tabSubTitle:
+            "Implement strategic paid marketing campaigns to drive immediate traffic, generate leads, and boost conversions for your Phoenix-based business.",
+          slug: "social-media-paid-marketing",
+          detail: {
+            title: "Social Media Paid Marketing Phoenix",
+            subTitle:
+              "Amplify your brand's reach and drive measurable results with our targeted Social Media Paid Marketing strategies—specifically designed for Phoenix businesses.",
+            metaTitle:
+              "Social Media Paid Marketing Phoenix | Boost Your ROI with Targeted Ads",
+            metaDescription:
+              "Maximize your ad spend with our Social Media Paid Marketing services in Phoenix. We design and execute targeted ad campaigns that drive conversions, engagement, and measurable ROI.",
+            image: "",
+            onPage: socialMediaPaidMarketingData.richContent,
+          },
+        },
+      ],
+    },
+    {
+      title: "How We Sold Out a Cross-Country Karaoke Event in 30 Days",
+      subTitle: "Afro Karaoke Social Media Case Study: 200+ Attendees & Sponsorship Success",
+      summery:"Sold out Afro Karaoke’s Bay Area debut – 200+ attendees & 5 sponsors secured through geo-targeted social blitz. 18.7k reach achieved.",
+      slug: "afro-karaoke-event-marketing-case-study",
+      metaTitle:"National Event Promotion Success | Afro Karaoke Case Study | Iillest Finds",
+      metaDescription: "Discover how we sold out a Bay Area karaoke event in 4 weeks using social media magic + sponsor hunting. Perfect for touring entertainers.",
+      category: "Social Media Marketing",
+      image: "/images/case-study/afro-case-study.jpg",
+      client: "Tech Innovators",
+      address: "San Francisco, USA",
+      table:[
+        {
+          key:"Title",
+          value: "data",
+        },
+        {
+          key:"Title 2",
+          value: "data",
+        },
+        {
+          key:"Title 3",
+          value: "data",
+        }
+      ],
+      desc: caseForKarkaoke.richContent,
+      serviceList: [
+        {
+          tabTitle: "Social Media Strategy",
+          tabSubTitle:
+            "Craft innovative strategies that resonate with your target audience, boost engagement, and position your brand as a local leader in Phoenix’s competitive market.",
+          slug: "social-media-strategy",
+          detail: {
+            title: "Social Media Strategy Services Phoenix",
+            subTitle:
+              "Empower your brand with a dynamic social media strategy designed to boost engagement, build community, and drive measurable results in Phoenix.",
+            metaTitle:
+              "Social Media Strategy Services Phoenix | Boost Your Brand's Engagement",
+            metaDescription:
+              "Elevate your online presence with our comprehensive Social Media Strategy services in Phoenix. We craft tailored strategies that boost engagement, increase followers, and drive conversions for lasting business growth.",
+            image: "",
+            onPage: socialMediaStrategyData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Content Creation",
+          tabSubTitle:
+            "Develop and manage high-quality, engaging content that builds your brand, drives audience interaction, and maintains consistency across your Phoenix social channels.",
+          slug: "content-creation-management",
+          detail: {
+            title: "Content Creation & Management Phoenix",
+            subTitle:
+              "Empower your brand with compelling, well-managed content that engages your audience, drives traffic, and converts visitors into loyal customers.",
+            metaTitle:
+              "Content Creation & Management Phoenix | Engage Your Audience with Creative Content",
+            metaDescription:
+              "Boost your brand’s engagement with our expert Content Creation & Management services in Phoenix. We craft and manage compelling content to drive traffic, build trust, and convert visitors.",
+            image: "",
+            onPage: contentCreationData.richContent,
+          },
+        },
+        {
+          tabTitle: "Social Media Advertising",
+          tabSubTitle:
+            "Launch targeted paid advertising campaigns on platforms like Facebook and Instagram to increase brand visibility and drive measurable results for your Phoenix business.",
+          slug: "social-media-advertising",
+          detail: {
+            title: "Social Media Advertising Phoenix",
+            subTitle:
+              "Transform your brand's reach with precision-targeted social media ads that drive engagement, conversions, and measurable ROI for Phoenix businesses.",
+            metaTitle:
+              "Social Media Advertising Phoenix | Targeted Ads for Maximum ROI",
+            metaDescription:
+              "Drive conversions and build your brand with our Social Media Advertising services in Phoenix. Our targeted ad campaigns reach your ideal audience and deliver measurable results.",
+            image: "",
+            onPage: socialMediaAdvertisingData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Community Engagement",
+          tabSubTitle:
+            "Foster authentic connections with your audience through interactive campaigns and personalized responses that build loyalty and drive local engagement.",
+          slug: "community-engagement",
+          detail: {
+            title: "Community Engagement Phoenix",
+            subTitle:
+              "Empower your brand by building a vibrant, engaged community that drives loyalty and growth for your business in Phoenix.",
+            metaTitle:
+              "Community Engagement Phoenix | Build a Thriving Online Community",
+            metaDescription:
+              "Enhance your brand’s reputation with our expert Community Engagement services in Phoenix. We foster genuine interactions and loyalty through strategic digital community-building.",
+            image: "",
+            onPage: communityEngagementData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Influencer Marketing",
+          tabSubTitle:
+            "Partner with local and industry influencers to amplify your message, enhance credibility, and expand your reach across Phoenix’s vibrant market.",
+          slug: "influencer-marketing",
+          detail: {
+            title: "Influencer Marketing Phoenix",
+            subTitle:
+              "Elevate your brand through strategic partnerships with top influencers—designed to boost credibility, reach, and conversions for Phoenix businesses.",
+            metaTitle:
+              "Influencer Marketing Phoenix | Amplify Your Brand with Top Influencers",
+            metaDescription:
+              "Boost your brand's reach and credibility with our Influencer Marketing services in Phoenix. We connect you with the right influencers to drive engagement, trust, and sales.",
+            image: "",
+            onPage: influencerMarketingData.richContent,
+          },
+        },
+
+        {
+          tabTitle: "Social Media Paid Marketing",
+          tabSubTitle:
+            "Implement strategic paid marketing campaigns to drive immediate traffic, generate leads, and boost conversions for your Phoenix-based business.",
+          slug: "social-media-paid-marketing",
+          detail: {
+            title: "Social Media Paid Marketing Phoenix",
+            subTitle:
+              "Amplify your brand's reach and drive measurable results with our targeted Social Media Paid Marketing strategies—specifically designed for Phoenix businesses.",
+            metaTitle:
+              "Social Media Paid Marketing Phoenix | Boost Your ROI with Targeted Ads",
+            metaDescription:
+              "Maximize your ad spend with our Social Media Paid Marketing services in Phoenix. We design and execute targeted ad campaigns that drive conversions, engagement, and measurable ROI.",
+            image: "",
+            onPage: socialMediaPaidMarketingData.richContent,
+          },
+        },
+      ],
+    },
+    // {
+    //   title: "How We Boosted Greenwich Workshop’s Phoenix Art Sales with SEO (Real Results Inside)",
+    //   subTitle:
+    //     "A Phoenix-Based SEO Case Study for Art Galleries & Collectors",
+    //     summery:"Boosted Greenwich Workshop's art sales with 8.6K clicks (+230%) and #1 rankings for 'Phoenix giclée printing.' Proven AZ-local strategy for galleries & artists.",
+    //   slug: "greenwich-workshop-seo-case-study-phoenix-az",
+    //   metaTitle:"Greenwich Workshop SEO Success | Phoenix Art Marketing Results",
+    //   metaDescription: "Discover how we increased Phoenix art sales by 4,690+ clicks using SEO strategies for Greenwich Workshop. Perfect for AZ galleries & collectors.",
+    //   category: "Local SEO",
+    //   image: "/images/case-study/Greewich-Workshop.webp",
+    //   client: "Cameron",
+    //   address: "City, Country",
+    //   projectInfoTitle:"Statistics",
+    //   tableHeaders: ["Metric", "Before SEO", "After SEO"],
+    //   tableRows: [
+    //   ["Monthly Visitors", "890", "4,690"],
+    //   ["Phoenix Traffic %", "12%", "38%"],
+    //   ["Sales Inquiries", "20/mo", "67/mo"] 
+    //   ],
+    //   desc: caseStudy1.richContent,
+    //   serviceList: [
+    //     {
+    //       tabTitle: "On-Page SEO",
+    //       tabSubTitle:
+    //         "Optimize your website’s content, structure, and metadata to boost rankings, improve user experience, and drive targeted organic traffic—discover how every detail matters.",
+    //       slug: "on-page-seo",
+    //       parentSlug: "seo-services-phoenix",
+    //       detail: {
+    //         title: "On-Page SEO Services Phoenix",
+    //         subTitle:
+    //           "Unlock your website's potential with expert on-page SEO, giving Phoenix businesses a competitive edge.",
+    //         metaTitle:
+    //           "On-Page SEO Services Phoenix | Boost Your Website's Visibility",
+    //         metaDescription:
+    //           "Discover expert on-page SEO services in Phoenix that optimize your website’s content, structure, and metadata to drive organic traffic, improve rankings, and maximize ROI.",
+    //         image: "/images/services/seo.jpg",
+    //         onPage: onPageSEOData.richContent,
+    //       },
+    //     },
+    //     {
+    //       tabTitle: "Off-Page SEO",
+    //       tabSubTitle:
+    //         "Build and acquire high-quality backlinks to elevate your site's authority and trust—uncover the secret sauce to outperform your competitors.",
+    //       slug: "off-page-seo",
+    //       parentSlug: "seo-services-phoenix",
+    //       detail: {
+    //         title: "Off-Page SEO Services Phoenix",
+    //         subTitle:
+    //           "Transform your website's authority and organic traffic with our expert off‑page SEO solutions—designed especially for Phoenix businesses.",
+    //         metaTitle:
+    //           "Off-Page SEO Services Phoenix | Boost Your Authority & Organic Traffic",
+    //         metaDescription:
+    //           "Elevate your website's performance with expert off‑page SEO services in Phoenix. Our tailored link building, influencer outreach, and social media engagement strategies drive real, measurable growth.",
+    //         image: "/images/blogs/52-Blog.jpg",
+    //         onPage: offPageSEOData.richContent,
+    //       },
+    //     },
+    //     {
+    //       tabTitle: "Technical SEO",
+    //       tabSubTitle:
+    //         "Enhance your website’s speed, crawlability, mobile responsiveness, and security to ensure smooth indexing and superior performance—experience seamless optimization.",
+    //       slug: "technical-seo",
+    //       parentSlug: "seo-services-phoenix",
+    //       detail: {
+    //         title: "Technical SEO Services Phoenix",
+    //         subTitle:
+    //           "Supercharge your website’s performance with our Technical SEO services—designed to improve speed, accessibility, and overall user experience for Phoenix businesses.",
+    //         metaTitle:
+    //           "Technical SEO Services Phoenix | Optimize Your Website’s Performance",
+    //         metaDescription:
+    //           "Enhance your website’s performance with our expert Technical SEO services in Phoenix. From site speed to mobile optimization and secure coding, we ensure your site is primed for success.",
+    //         image: "/images/blogs/52-Blog.jpg",
+    //         onPage: technicalSEOData.richContent,
+    //       },
+    //     },
+    //     {
+    //       tabTitle: "Local SEO",
+    //       tabSubTitle:
+    //         "Harness tailored local strategies to capture nearby searches and boost your Phoenix market presence—find out how to dominate your local scene.",
+    //       slug: "local-seo",
+    //       parentSlug: "seo-services-phoenix",
+    //       detail: {
+    //         title: "Local SEO Services Phoenix",
+    //         subTitle:
+    //           "Empower your business to stand out locally and attract nearby customers with our tailored Local SEO solutions.",
+    //         metaTitle:
+    //           "Local SEO Services Phoenix | Dominate Your Local Market",
+    //         metaDescription:
+    //           "Boost your local online presence with our expert Local SEO services in Phoenix. Improve your Google My Business listing, local citations, and customer reviews to drive foot traffic and sales.",
+    //         image: "/images/blogs/52-Blog.jpg",
+    //         onPage: localSEOData.richContent,
+    //       },
+    //     },
+    //     {
+    //       tabTitle: "E-com SEO",
+    //       tabSubTitle:
+    //         "Revamp your ecommerce platform by optimizing product pages, streamlining navigation, and implementing conversion-focused tactics—get ready to skyrocket your sales.",
+    //       slug: "ecommerce-seo",
+    //       parentSlug: "seo-services-phoenix",
+    //       detail: {
+    //         title: "Ecommerce SEO Services Phoenix",
+    //         subTitle:
+    //           "Maximize your online store’s potential with our specialized Ecommerce SEO solutions—designed to drive traffic, improve conversions, and boost sales for Phoenix businesses.",
+    //         metaTitle:
+    //           "Ecommerce SEO Services Phoenix | Boost Your Online Store's Sales",
+    //         metaDescription:
+    //           "Optimize your online store with our expert Ecommerce SEO services in Phoenix. Increase visibility, drive traffic, and boost conversions with tailored strategies designed for ecommerce success.",
+    //         image: "/images/blogs/52-Blog.jpg",
+    //         onPage: ecommerceSEOData.richContent,
+    //       },
+    //     },
+    //     {
+    //       tabTitle: "GMP",
+    //       tabSubTitle:
+    //         "Optimize and manage your Google My Business profile to build local credibility and customer trust—step into the spotlight in Phoenix search results.",
+    //       slug: "gmp",
+    //       parentSlug: "seo-services-phoenix",
+    //       detail: {
+    //         title: "Google Business Profile (GMP) Services Phoenix",
+    //         subTitle:
+    //           "Put your business on the local map with our Google Business Profile services—designed to increase visibility, drive foot traffic, and boost customer engagement for Phoenix businesses.",
+    //         metaTitle:
+    //           "Google Business Profile (GMP) Services Phoenix | Boost Your Local Visibility",
+    //         metaDescription:
+    //           "Enhance your local presence with our expert Google Business Profile (GMP) services in Phoenix. Optimize your listing, gather positive reviews, and drive local traffic to your business.",
+    //         image: "/images/blogs/52-Blog.jpg",
+    //         onPage: googleBusinessProfileData.richContent,
+    //       },
+    //     },
+    //   ],
+    // },
+    {
+      title: "How We Helped Parkland Dental Dominate Red Deer Search Results (Canadian SEO Success)",
+      subTitle:
+        "Alberta Dental Marketing Case Study: 27,000 Clicks & Local Visibility Boost",
+        summery:"Drove local search dominance for Parkland Dental in Red Deer through Canadian dental SEO – 27k+ clicks & 320% patient growth.",
+      slug: "parkland-dental-seo-case-study-red-deer",
+      metaTitle:"Red Deer Dental SEO Success Story | Parkland Dental Case Study | iilest finds",
+      metaDescription: "See how our Alberta SEO strategies brought Parkland Dental 27,000+ clicks & #1 rankings in Red Deer. Perfect for Canadian dental practices.",
+      category: "SEO",
+      image: "/images/case-study/dental-case-study.jpg",
+      client: "B2B Software Corp",
+      address: "City, Country",
+      table:[
+        {
+          key:"Title",
+          value: "data",
+        },
+        {
+          key:"Title 2",
+          value: "data",
+        },
+        {
+          key:"Title 3",
+          value: "data",
+        }
+      ],
+      desc: caseForDental.richContent,
+      serviceList: [
+        {
+          tabTitle: "On-Page SEO",
+          tabSubTitle:
+            "Optimize your website’s content, structure, and metadata to boost rankings, improve user experience, and drive targeted organic traffic—discover how every detail matters.",
+          slug: "on-page-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "On-Page SEO Services Phoenix",
+            subTitle:
+              "Unlock your website's potential with expert on-page SEO, giving Phoenix businesses a competitive edge.",
+            metaTitle:
+              "On-Page SEO Services Phoenix | Boost Your Website's Visibility",
+            metaDescription:
+              "Discover expert on-page SEO services in Phoenix that optimize your website’s content, structure, and metadata to drive organic traffic, improve rankings, and maximize ROI.",
+            image: "",
+            onPage: onPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Off-Page SEO",
+          tabSubTitle:
+            "Build and acquire high-quality backlinks to elevate your site's authority and trust—uncover the secret sauce to outperform your competitors.",
+          slug: "off-page-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Off-Page SEO Services Phoenix",
+            subTitle:
+              "Transform your website's authority and organic traffic with our expert off‑page SEO solutions—designed especially for Phoenix businesses.",
+            metaTitle:
+              "Off-Page SEO Services Phoenix | Boost Your Authority & Organic Traffic",
+            metaDescription:
+              "Elevate your website's performance with expert off‑page SEO services in Phoenix. Our tailored link building, influencer outreach, and social media engagement strategies drive real, measurable growth.",
+            image: "",
+            onPage: offPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Technical SEO",
+          tabSubTitle:
+            "Enhance your website’s speed, crawlability, mobile responsiveness, and security to ensure smooth indexing and superior performance—experience seamless optimization.",
+          slug: "technical-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Technical SEO Services Phoenix",
+            subTitle:
+              "Supercharge your website’s performance with our Technical SEO services—designed to improve speed, accessibility, and overall user experience for Phoenix businesses.",
+            metaTitle:
+              "Technical SEO Services Phoenix | Optimize Your Website’s Performance",
+            metaDescription:
+              "Enhance your website’s performance with our expert Technical SEO services in Phoenix. From site speed to mobile optimization and secure coding, we ensure your site is primed for success.",
+            image: "",
+            onPage: technicalSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Local SEO",
+          tabSubTitle:
+            "Harness tailored local strategies to capture nearby searches and boost your Phoenix market presence—find out how to dominate your local scene.",
+          slug: "local-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Local SEO Services Phoenix",
+            subTitle:
+              "Empower your business to stand out locally and attract nearby customers with our tailored Local SEO solutions.",
+            metaTitle:
+              "Local SEO Services Phoenix | Dominate Your Local Market",
+            metaDescription:
+              "Boost your local online presence with our expert Local SEO services in Phoenix. Improve your Google My Business listing, local citations, and customer reviews to drive foot traffic and sales.",
+            image: "",
+            onPage: localSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "E-com SEO",
+          tabSubTitle:
+            "Revamp your ecommerce platform by optimizing product pages, streamlining navigation, and implementing conversion-focused tactics—get ready to skyrocket your sales.",
+          slug: "ecommerce-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Ecommerce SEO Services Phoenix",
+            subTitle:
+              "Maximize your online store’s potential with our specialized Ecommerce SEO solutions—designed to drive traffic, improve conversions, and boost sales for Phoenix businesses.",
+            metaTitle:
+              "Ecommerce SEO Services Phoenix | Boost Your Online Store's Sales",
+            metaDescription:
+              "Optimize your online store with our expert Ecommerce SEO services in Phoenix. Increase visibility, drive traffic, and boost conversions with tailored strategies designed for ecommerce success.",
+            image: "",
+            onPage: ecommerceSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "GMP",
+          tabSubTitle:
+            "Optimize and manage your Google My Business profile to build local credibility and customer trust—step into the spotlight in Phoenix search results.",
+          slug: "gmp",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Google Business Profile (GMP) Services Phoenix",
+            subTitle:
+              "Put your business on the local map with our Google Business Profile services—designed to increase visibility, drive foot traffic, and boost customer engagement for Phoenix businesses.",
+            metaTitle:
+              "Google Business Profile (GMP) Services Phoenix | Boost Your Local Visibility",
+            metaDescription:
+              "Enhance your local presence with our expert Google Business Profile (GMP) services in Phoenix. Optimize your listing, gather positive reviews, and drive local traffic to your business.",
+            image: "",
+            onPage: googleBusinessProfileData.richContent,
+          },
+        },
+      ],
+    },
+    {
+      title: "How Elbaz Construction Became Miami’s Go-To Remodeler with Local SEO",
+      subTitle:
+        "Florida Bathroom Renovation Case Study: 4.2K Clicks & 300% More Calls",
+        summery:"Delivered 4,236+ Miami remodel leads** for Elbaz Construction using tri-county SEO – dominated 'luxury bathroom renovations' searches across Dade, Broward & Palm Beach. 300% more calls!",
+      slug: "elbaz-construction-seo-case-study-miami",
+      metaTitle:"Miami Construction SEO Success | Elbaz Remodeling Results | Iillest Finds",
+      metaDescription: "See how our Florida SEO strategies drove Elbaz Construction 4,236+ clicks & 300% call growth. Perfect for tri-county contractors.",
+      category: "SEO",
+      image: "/images/case-study/elbaz-case-study.jpg",
+      client: "Cameron",
+      address: "City, Country",
+      desc: caseForConstruction.richContent,
+      table:[
+        {
+          key:"Title",
+          value: "data",
+        },
+        {
+          key:"Title 2",
+          value: "data",
+        },
+        {
+          key:"Title 3",
+          value: "data",
+        }
+      ],
+      serviceList: [
+        {
+          tabTitle: "On-Page SEO",
+          tabSubTitle:
+            "Optimize your website’s content, structure, and metadata to boost rankings, improve user experience, and drive targeted organic traffic—discover how every detail matters.",
+          slug: "on-page-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "On-Page SEO Services Phoenix",
+            subTitle:
+              "Unlock your website's potential with expert on-page SEO, giving Phoenix businesses a competitive edge.",
+            metaTitle:
+              "On-Page SEO Services Phoenix | Boost Your Website's Visibility",
+            metaDescription:
+              "Discover expert on-page SEO services in Phoenix that optimize your website’s content, structure, and metadata to drive organic traffic, improve rankings, and maximize ROI.",
+            image: "",
+            onPage: onPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Off-Page SEO",
+          tabSubTitle:
+            "Build and acquire high-quality backlinks to elevate your site's authority and trust—uncover the secret sauce to outperform your competitors.",
+          slug: "off-page-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Off-Page SEO Services Phoenix",
+            subTitle:
+              "Transform your website's authority and organic traffic with our expert off‑page SEO solutions—designed especially for Phoenix businesses.",
+            metaTitle:
+              "Off-Page SEO Services Phoenix | Boost Your Authority & Organic Traffic",
+            metaDescription:
+              "Elevate your website's performance with expert off‑page SEO services in Phoenix. Our tailored link building, influencer outreach, and social media engagement strategies drive real, measurable growth.",
+            image: "",
+            onPage: offPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Technical SEO",
+          tabSubTitle:
+            "Enhance your website’s speed, crawlability, mobile responsiveness, and security to ensure smooth indexing and superior performance—experience seamless optimization.",
+          slug: "technical-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Technical SEO Services Phoenix",
+            subTitle:
+              "Supercharge your website’s performance with our Technical SEO services—designed to improve speed, accessibility, and overall user experience for Phoenix businesses.",
+            metaTitle:
+              "Technical SEO Services Phoenix | Optimize Your Website’s Performance",
+            metaDescription:
+              "Enhance your website’s performance with our expert Technical SEO services in Phoenix. From site speed to mobile optimization and secure coding, we ensure your site is primed for success.",
+            image: "",
+            onPage: technicalSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Local SEO",
+          tabSubTitle:
+            "Harness tailored local strategies to capture nearby searches and boost your Phoenix market presence—find out how to dominate your local scene.",
+          slug: "local-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Local SEO Services Phoenix",
+            subTitle:
+              "Empower your business to stand out locally and attract nearby customers with our tailored Local SEO solutions.",
+            metaTitle:
+              "Local SEO Services Phoenix | Dominate Your Local Market",
+            metaDescription:
+              "Boost your local online presence with our expert Local SEO services in Phoenix. Improve your Google My Business listing, local citations, and customer reviews to drive foot traffic and sales.",
+            image: "",
+            onPage: localSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "E-com SEO",
+          tabSubTitle:
+            "Revamp your ecommerce platform by optimizing product pages, streamlining navigation, and implementing conversion-focused tactics—get ready to skyrocket your sales.",
+          slug: "ecommerce-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Ecommerce SEO Services Phoenix",
+            subTitle:
+              "Maximize your online store’s potential with our specialized Ecommerce SEO solutions—designed to drive traffic, improve conversions, and boost sales for Phoenix businesses.",
+            metaTitle:
+              "Ecommerce SEO Services Phoenix | Boost Your Online Store's Sales",
+            metaDescription:
+              "Optimize your online store with our expert Ecommerce SEO services in Phoenix. Increase visibility, drive traffic, and boost conversions with tailored strategies designed for ecommerce success.",
+            image: "",
+            onPage: ecommerceSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "GMP",
+          tabSubTitle:
+            "Optimize and manage your Google My Business profile to build local credibility and customer trust—step into the spotlight in Phoenix search results.",
+          slug: "gmp",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Google Business Profile (GMP) Services Phoenix",
+            subTitle:
+              "Put your business on the local map with our Google Business Profile services—designed to increase visibility, drive foot traffic, and boost customer engagement for Phoenix businesses.",
+            metaTitle:
+              "Google Business Profile (GMP) Services Phoenix | Boost Your Local Visibility",
+            metaDescription:
+              "Enhance your local presence with our expert Google Business Profile (GMP) services in Phoenix. Optimize your listing, gather positive reviews, and drive local traffic to your business.",
+            image: "",
+            onPage: googleBusinessProfileData.richContent,
+          },
+        },
+      ],
+    },
+    {
+      title: "How LYDB Became the #1 Life Coaching Resource Through Strategic SEO",
+      subTitle:
+        "Relationship & Self-Discovery Coaching Case Study: 72.5K Clicks & 6K Rankings",
+        summery:"Drove 72.5K coaching leads- for LYDB using emotional-intelligence SEO – ranked #1 for 'broken heart recovery' & 6k+ keywords. 210+ monthly inquiries secured!",
+      slug: "life-coaching-seo-case-study",
+      metaTitle:"Life Coach SEO Success | Let Your Dreams Begin Case Study | Iillest Finds",
+      metaDescription: "Discover how we drove 72,500+ organic clicks for certified life coach Mitzi Bockmann using relationship-focused SEO strategies.",
+      category: "SEO",
+      image: "/images/case-study/coaching-leads-case-study.jpg",
+      client: "Elite Fashions",
+      address: "New York, USA",
+      table:[
+        {
+          key:"Title",
+          value: "data",
+        },
+        {
+          key:"Title 2",
+          value: "data",
+        },
+        {
+          key:"Title 3",
+          value: "data",
+        }
+      ],
+      desc: caseForBockmann.richContent,
+      serviceList: [
+        {
+          tabTitle: "On-Page SEO",
+          tabSubTitle:
+            "Optimize your website’s content, structure, and metadata to boost rankings, improve user experience, and drive targeted organic traffic—discover how every detail matters.",
+          slug: "on-page-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "On-Page SEO Services Phoenix",
+            subTitle:
+              "Unlock your website's potential with expert on-page SEO, giving Phoenix businesses a competitive edge.",
+            metaTitle:
+              "On-Page SEO Services Phoenix | Boost Your Website's Visibility",
+            metaDescription:
+              "Discover expert on-page SEO services in Phoenix that optimize your website’s content, structure, and metadata to drive organic traffic, improve rankings, and maximize ROI.",
+            image: "",
+            onPage: onPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Off-Page SEO",
+          tabSubTitle:
+            "Build and acquire high-quality backlinks to elevate your site's authority and trust—uncover the secret sauce to outperform your competitors.",
+          slug: "off-page-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Off-Page SEO Services Phoenix",
+            subTitle:
+              "Transform your website's authority and organic traffic with our expert off‑page SEO solutions—designed especially for Phoenix businesses.",
+            metaTitle:
+              "Off-Page SEO Services Phoenix | Boost Your Authority & Organic Traffic",
+            metaDescription:
+              "Elevate your website's performance with expert off‑page SEO services in Phoenix. Our tailored link building, influencer outreach, and social media engagement strategies drive real, measurable growth.",
+            image: "",
+            onPage: offPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Technical SEO",
+          tabSubTitle:
+            "Enhance your website’s speed, crawlability, mobile responsiveness, and security to ensure smooth indexing and superior performance—experience seamless optimization.",
+          slug: "technical-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Technical SEO Services Phoenix",
+            subTitle:
+              "Supercharge your website’s performance with our Technical SEO services—designed to improve speed, accessibility, and overall user experience for Phoenix businesses.",
+            metaTitle:
+              "Technical SEO Services Phoenix | Optimize Your Website’s Performance",
+            metaDescription:
+              "Enhance your website’s performance with our expert Technical SEO services in Phoenix. From site speed to mobile optimization and secure coding, we ensure your site is primed for success.",
+            image: "",
+            onPage: technicalSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Local SEO",
+          tabSubTitle:
+            "Harness tailored local strategies to capture nearby searches and boost your Phoenix market presence—find out how to dominate your local scene.",
+          slug: "local-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Local SEO Services Phoenix",
+            subTitle:
+              "Empower your business to stand out locally and attract nearby customers with our tailored Local SEO solutions.",
+            metaTitle:
+              "Local SEO Services Phoenix | Dominate Your Local Market",
+            metaDescription:
+              "Boost your local online presence with our expert Local SEO services in Phoenix. Improve your Google My Business listing, local citations, and customer reviews to drive foot traffic and sales.",
+            image: "",
+            onPage: localSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "E-com SEO",
+          tabSubTitle:
+            "Revamp your ecommerce platform by optimizing product pages, streamlining navigation, and implementing conversion-focused tactics—get ready to skyrocket your sales.",
+          slug: "ecommerce-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Ecommerce SEO Services Phoenix",
+            subTitle:
+              "Maximize your online store’s potential with our specialized Ecommerce SEO solutions—designed to drive traffic, improve conversions, and boost sales for Phoenix businesses.",
+            metaTitle:
+              "Ecommerce SEO Services Phoenix | Boost Your Online Store's Sales",
+            metaDescription:
+              "Optimize your online store with our expert Ecommerce SEO services in Phoenix. Increase visibility, drive traffic, and boost conversions with tailored strategies designed for ecommerce success.",
+            image: "",
+            onPage: ecommerceSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "GMP",
+          tabSubTitle:
+            "Optimize and manage your Google My Business profile to build local credibility and customer trust—step into the spotlight in Phoenix search results.",
+          slug: "gmp",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Google Business Profile (GMP) Services Phoenix",
+            subTitle:
+              "Put your business on the local map with our Google Business Profile services—designed to increase visibility, drive foot traffic, and boost customer engagement for Phoenix businesses.",
+            metaTitle:
+              "Google Business Profile (GMP) Services Phoenix | Boost Your Local Visibility",
+            metaDescription:
+              "Enhance your local presence with our expert Google Business Profile (GMP) services in Phoenix. Optimize your listing, gather positive reviews, and drive local traffic to your business.",
+            image: "",
+            onPage: googleBusinessProfileData.richContent,
+          },
+        },
+      ],
+    },
+    {
+      title: "How We Built a Flutter-Powered Inventory Revolution for UK Auto Parts",
+      subTitle: "Paddock Dock Case Study: Cross-Platform Management Solution",
+      summery:"Built UK's first Flutter-based auto inventory system – 98.7% scan accuracy & real-time web/mobile sync. Reduced stock errors from 18% to 0.9%.",
+      slug: "paddock-dock-flutter-development-case-study",
+      metaTitle:"Flutter Auto Parts App Development | Paddock Dock Case Study | Iillest Finds",
+      metaDescription: "Discover how we built a barcode-scanning inventory system for UK auto businesses using Flutter. iOS/Android + Web sync included.  ",
+      category: "Website Development",
+      image: "/images/case-study/paddock-case-study.jpg",
+      client: "Tech Innovators",
+      address: "San Francisco, USA",
+      table:[
+        {
+          key:"Title",
+          value: "data",
+        },
+        {
+          key:"Title 2",
+          value: "data",
+        },
+        {
+          key:"Title 3",
+          value: "data",
+        }
+      ],
+      desc: caseForPaddock.richContent,
+      serviceList: [
+        {
+          tabTitle: "On-Page SEO",
+          tabSubTitle:
+            "Optimize your website’s content, structure, and metadata to boost rankings, improve user experience, and drive targeted organic traffic—discover how every detail matters.",
+          slug: "on-page-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "On-Page SEO Services Phoenix",
+            subTitle:
+              "Unlock your website's potential with expert on-page SEO, giving Phoenix businesses a competitive edge.",
+            metaTitle:
+              "On-Page SEO Services Phoenix | Boost Your Website's Visibility",
+            metaDescription:
+              "Discover expert on-page SEO services in Phoenix that optimize your website’s content, structure, and metadata to drive organic traffic, improve rankings, and maximize ROI.",
+            image: "",
+            onPage: onPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Off-Page SEO",
+          tabSubTitle:
+            "Build and acquire high-quality backlinks to elevate your site's authority and trust—uncover the secret sauce to outperform your competitors.",
+          slug: "off-page-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Off-Page SEO Services Phoenix",
+            subTitle:
+              "Transform your website's authority and organic traffic with our expert off‑page SEO solutions—designed especially for Phoenix businesses.",
+            metaTitle:
+              "Off-Page SEO Services Phoenix | Boost Your Authority & Organic Traffic",
+            metaDescription:
+              "Elevate your website's performance with expert off‑page SEO services in Phoenix. Our tailored link building, influencer outreach, and social media engagement strategies drive real, measurable growth.",
+            image: "",
+            onPage: offPageSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Technical SEO",
+          tabSubTitle:
+            "Enhance your website’s speed, crawlability, mobile responsiveness, and security to ensure smooth indexing and superior performance—experience seamless optimization.",
+          slug: "technical-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Technical SEO Services Phoenix",
+            subTitle:
+              "Supercharge your website’s performance with our Technical SEO services—designed to improve speed, accessibility, and overall user experience for Phoenix businesses.",
+            metaTitle:
+              "Technical SEO Services Phoenix | Optimize Your Website’s Performance",
+            metaDescription:
+              "Enhance your website’s performance with our expert Technical SEO services in Phoenix. From site speed to mobile optimization and secure coding, we ensure your site is primed for success.",
+            image: "",
+            onPage: technicalSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "Local SEO",
+          tabSubTitle:
+            "Harness tailored local strategies to capture nearby searches and boost your Phoenix market presence—find out how to dominate your local scene.",
+          slug: "local-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Local SEO Services Phoenix",
+            subTitle:
+              "Empower your business to stand out locally and attract nearby customers with our tailored Local SEO solutions.",
+            metaTitle:
+              "Local SEO Services Phoenix | Dominate Your Local Market",
+            metaDescription:
+              "Boost your local online presence with our expert Local SEO services in Phoenix. Improve your Google My Business listing, local citations, and customer reviews to drive foot traffic and sales.",
+            image: "",
+            onPage: localSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "E-com SEO",
+          tabSubTitle:
+            "Revamp your ecommerce platform by optimizing product pages, streamlining navigation, and implementing conversion-focused tactics—get ready to skyrocket your sales.",
+          slug: "ecommerce-seo",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Ecommerce SEO Services Phoenix",
+            subTitle:
+              "Maximize your online store’s potential with our specialized Ecommerce SEO solutions—designed to drive traffic, improve conversions, and boost sales for Phoenix businesses.",
+            metaTitle:
+              "Ecommerce SEO Services Phoenix | Boost Your Online Store's Sales",
+            metaDescription:
+              "Optimize your online store with our expert Ecommerce SEO services in Phoenix. Increase visibility, drive traffic, and boost conversions with tailored strategies designed for ecommerce success.",
+            image: "",
+            onPage: ecommerceSEOData.richContent,
+          },
+        },
+        {
+          tabTitle: "GMP",
+          tabSubTitle:
+            "Optimize and manage your Google My Business profile to build local credibility and customer trust—step into the spotlight in Phoenix search results.",
+          slug: "gmp",
+          parentSlug: "seo-services-phoenix",
+          detail: {
+            title: "Google Business Profile (GMP) Services Phoenix",
+            subTitle:
+              "Put your business on the local map with our Google Business Profile services—designed to increase visibility, drive foot traffic, and boost customer engagement for Phoenix businesses.",
+            metaTitle:
+              "Google Business Profile (GMP) Services Phoenix | Boost Your Local Visibility",
+            metaDescription:
+              "Enhance your local presence with our expert Google Business Profile (GMP) services in Phoenix. Optimize your listing, gather positive reviews, and drive local traffic to your business.",
+            image: "",
+            onPage: googleBusinessProfileData.richContent,
+          },
+        },
+      ],
+    },
+   
+  ],
+};
