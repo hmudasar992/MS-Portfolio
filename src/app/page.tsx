@@ -22,10 +22,8 @@ export const metadata = {
 
 import Banner from "./components/Banner";
 import AboutUs from "./components/AboutUs";
-import BookMeeting from "./components/BookMeeting";
 import OurServices from "./components/OurServices";
 // import Clients from "./components/Clients";
-import Pricing from "./components/OurPricing";
 import CaseStudy from "./components/CaseStudy";
 import Testimonials from "./components/Testimonials";
 import FAQs from "./components/FAQs";

@@ -1,9 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
-import Button from "./Button";
 import { usePathname } from "next/navigation";
 import { EmailWhite, LocationWhite, PhoneWhite } from "../SVG";
 import PrimaryButton from "./PrimaryButton";

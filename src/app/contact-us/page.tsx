@@ -11,7 +11,6 @@ import {
   UserName,
   YourEmail,
 } from "../SVG";
-import Button from "../components/Button";
 import PrimaryButton from "../components/PrimaryButton";
 
 export const metadata: Metadata = {
@@ -158,7 +157,7 @@ const ContactUs = () => {
                     <h6 className="dark:text-foreground text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
                       Your Name
                     </h6>
-                    <div className="dark:bg-box-dark dark:border-box-dark border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
+                    <div className="dark:bg-box-dark dark:border-[#ffffff0d] border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
                       <UserName />
                       <input
                         type="text"
@@ -171,7 +170,7 @@ const ContactUs = () => {
                     <h6 className="dark:text-foreground text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
                       Phone Number
                     </h6>
-                    <div className="dark:bg-box-dark dark:border-box-dark border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
+                    <div className="dark:bg-box-dark dark:border-[#ffffff0d] border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
                       <CallIcon />
                       <input
                         type="text"
@@ -185,7 +184,7 @@ const ContactUs = () => {
                   <h6 className="dark:text-foreground text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
                     Your Email
                   </h6>
-                  <div className="dark:bg-box-dark dark:border-box-dark border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
+                  <div className="dark:bg-box-dark dark:border-[#ffffff0d] border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
                     <YourEmail />
                     <input
                       type="text"
@@ -198,7 +197,7 @@ const ContactUs = () => {
                   <h6 className="dark:text-foreground text-base lg:text-[18px] leading-[32px] font-semibold mb-3">
                     Your Message
                   </h6>
-                  <div className="dark:bg-box-dark dark:border-box-dark border border-[#EBEAED] rounded-[10px] flex items-center hover:border-primary transition ease">
+                  <div className="dark:bg-box-dark dark:border-[#ffffff0d] border border-[#EBEAED] rounded-[10px] flex items-center hover:border-primary transition ease">
                     <textarea
                       placeholder="Type your message here"
                       className="dark:text-foreground w-full p-4 bg-transparent focus:outline-none"

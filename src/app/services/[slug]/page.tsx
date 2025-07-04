@@ -8,11 +8,9 @@ import {
 } from "@/app/SVG";
 import { data as staticData } from "../../data"; // Adjust the path if needed
 import { notFound } from "next/navigation";
-import Button from "@/app/components/Button";
 import Image from "next/image";
 import Counter from "@/app/components/Counter";
 import FAQs from "@/app/components/FAQs";
-import InteractiveCTA from "@/app/components/InteractiveCTA"; // Client Component for interactivity
 import PrimaryButton from "@/app/components/PrimaryButton";
 
 // Dynamic metadata generation for this service page

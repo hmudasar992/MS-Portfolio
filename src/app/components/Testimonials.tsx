@@ -1,7 +1,6 @@
 "use client";
 import React from "react";
 import Heading from "./Heading";
-import Image from "next/image";
 import { BlogBg, QouteIcon, Star } from "../SVG";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Mousewheel, Navigation } from "swiper/modules";
@@ -119,7 +118,9 @@ const Testimonials = () => {
                       <div className="absolute left-0 top-0 bottom-0 right-0">
                         <BlogBg
                           className="w-full h-full"
-                          fill={isActive && hexToRgba(data.color, 0.15)}
+                          fill={
+                            isActive ? hexToRgba(data.color, 0.15) : undefined
+                          }
                         />
                       </div>
                       <div

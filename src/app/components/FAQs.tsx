@@ -3,7 +3,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import Heading from "./Heading";
 import { Plus, Question } from "../SVG";
-import Button from "./Button";
 import PrimaryButton from "./PrimaryButton";
 
 interface FAQ {

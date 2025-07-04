@@ -13,10 +13,12 @@ const Banner = () => {
             <h1 className="dark:text-foreground relative text-black text-[24px] md:text-[30px] lg:text-[36px] xl:text-[40px] 2xl:text-[46px] font-bold leading-[30px] md:leading-[38px] lg:leading-[46px] xl:leading-[50px] 2xl:leading-[63px] mb-5">
               <span className="text-primary inline-block">Mirza Shafiq</span> –
               Your Growth Partner in Digital Success!
-              <img
+              <Image
                 src="/images/new/Subtract.png"
                 alt="subtract icon"
                 className="absolute -right-10 -top-10"
+                height={59}
+                width={59}
               />
             </h1>
 
@@ -68,10 +70,12 @@ const Banner = () => {
                 alt="banner"
                 priority={true}
               />
-              <img
+              <Image
                 src="/images/new/four-star.svg"
                 className="absolute left-[60%] top-5"
                 alt="four star"
+                height={54}
+                width={54}
               />
             </div>
           </div>

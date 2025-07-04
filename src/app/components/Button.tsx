@@ -15,7 +15,6 @@ const Button: React.FC<ButtonProps> = ({
   className = "",
   icon,
   path = "#",
-  onClick,
 }) => {
   return (
     <Link

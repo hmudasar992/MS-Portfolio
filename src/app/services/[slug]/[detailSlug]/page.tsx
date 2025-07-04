@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Breadcrumb from "@/app/components/Breadcrumb";
-import Button from "@/app/components/Button";
 import { data } from "@/app/data";
 import { AngleRightColor, DoubleChevronRight } from "@/app/SVG";
 import Image from "next/image";

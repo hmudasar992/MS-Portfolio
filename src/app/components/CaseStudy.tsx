@@ -3,13 +3,7 @@ import React from "react";
 import Heading from "./Heading";
 // import Image from "next/image";
 import Link from "next/link";
-import {
-  AngleRight,
-  AngleRight2,
-  LearnMoreIcon,
-  LearnMoreWhiteIcon,
-  TickIcon2,
-} from "../SVG";
+import { LearnMoreWhiteIcon, TickIcon2 } from "../SVG";
 import { data } from "../data";
 import { notFound } from "next/navigation";
 import ProgressiveImage from "./ProgressiveImage";

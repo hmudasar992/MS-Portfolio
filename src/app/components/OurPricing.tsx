@@ -1,10 +1,7 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
 import React from "react";
-import Heading from "./Heading"; // Ensure Heading outputs the correct tag (e.g., <h2>)
-import { TickBGFillIcon, TickIcon } from "../SVG";
-import Button from "./Button";
-import LinkTag from "./LinkTag";
+import { TickBGFillIcon } from "../SVG";
 import PrimaryButton from "./PrimaryButton";
 import PrimaryLink from "./PrimaryLink";
 

@@ -1,9 +1,7 @@
 "use client";
 
-import Image from "next/image";
-import Link from "next/link";
 import React from "react";
-import { BreifCase, BreifCaseBg, LearnMoreIcon, Location } from "../SVG";
+import { BreifCase, BreifCaseBg, Location } from "../SVG";
 import { data } from "../data";
 
 const OurWork = () => {
