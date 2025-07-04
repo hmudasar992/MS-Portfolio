@@ -2,6 +2,9 @@
 import Image from "next/image";
 import React, { useState } from "react";
 import { PlayIcon } from "../SVG";
+import Button from "./Button";
+import PrimaryButton from "./PrimaryButton";
+import SecondaryButton from "./SecondaryButton";
 
 const AboutUs = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,82 +13,48 @@ const AboutUs = () => {
     <React.Fragment>
       <section id="about-us" className="py-10 lg:py-16">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="flex flex-wrap lg:flex-nowrap lg:gap-12 xl:gap-16 2xl:gap-20">
+          <div className="flex flex-wrap items-center lg:flex-nowrap lg:gap-12 xl:gap-16 2xl:gap-20">
             <div className="w-full lg:w-5/12">
-              <div className="rounded-[14px] relative">
-                <div className="overflow-hidden h-full-w-full max-h-[529px] relative">
+              <div className="relative">
+                <div className="overflow-hidden relative">
                   <Image
-                    src="/images/about-us.png"
+                    src="/images/new/about-ms-portfolio.png"
                     height={600}
                     width={529}
                     alt="Our team at iillestfindsagency in action"
                     className="w-full h-full object-center object-cover"
                   />
-                  <button
-                    className="-ml-[52px] cursor-pointer z-[9] -mt-[52px] absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 bg-gradient rounded-[50%] h-[106px] w-[106px] flex items-center justify-center shadow-custom animate-pulse-effect group"
-                    aria-label="Play video about us"
-                    onClick={() => {
-                      console.log("click");  // Change comma to semicolon
-                      setIsOpen(true);
-                    }}
-                  >
-                    <span className="absolute h-full w-full bg-white opacity-30 rounded-full animate-ring-effect"></span>
-                    <PlayIcon />
-                  </button>
-                </div>
-                <div className="absolute -left-5 -bottom-5">
-                  <Image
-                    src="/images/video-vector.png"
-                    alt="Decorative video vector graphic"
-                    height={314}
-                    width={399}
-                    layout="intrinsic"
-                    className="2xl:w-[399px] lg:w-[300px] md:w-[250px] object-cover"
-                  />
                 </div>
               </div>
             </div>
 
-            <article className="w-full lg:w-7/12">
+            <article className="w-full lg:w-7/12 shadow-custom rounded-4 py-32 px-24">
               <header>
-                <p className="block text-[#A7A6A6] font-medium text-base lg:text-[18px] 2xl:text-[20px] leading-[25px] mb-6 flex">
-                  <span className="w-[30px] h-[2px] bg-gradient mt-2 me-3"></span>
-                  Get to Know Us
+                <p className="dark:text-foreground dark:bg-[#ffffff0a] dark:border-[#ffffff0a] dark:border-text-primary bg-[#F5F5F7] font-medium text-[14px] leading-[120%] mb-6 inline-flex items-center border-primary border-[0.5px] rounded-[42px] px-5 py-1">
+                  <span className="dark:bg-foreground w-[22px] h-[3px] bg-primary -ms-8 me-3"></span>
+                  About Me
                 </p>
-                <h2 className="text-[24px] lg:text-[30px] 2xl:text-[35px] font-bold leading-[28px] lg:leading-[38px] 2xl:leading-[45px] mb-3">
-                  Helping Businesses Thrive Online—Beyond Just a Website!
+                <h2 className="dark:text-foreground text-[24px] lg:text-[30px] 2xl:text-[35px] font-bold leading-[28px] lg:leading-[38px] 2xl:leading-[45px] mb-3">
+                  I am Professional Web/Mobile Developer
                 </h2>
               </header>
-              <p className="mb-6">
-                Success in the digital world requires more than just a{" "}
-                <b>great-looking website</b> or
-                <b>occasional social media posts</b>. It’s about{" "}
-                <b>strategy, execution, and measurable results</b>—and that’s
-                exactly what we deliver.
+              <p className="dark:text-foreground mb-6">
+                I design and develop services for customers specializing
+                creating stylish, modern websites, web services and online
+                stores. My passion is to design digital user experiences.
               </p>
-              <ul className="list-1 mb-6">
-                <li>
-                  Managed <b>multiple social media campaigns</b> that converted
-                  leads into loyal customers.
-                </li>
-                <li>
-                  Worked on <b>15+ SEO projects</b>, ranking websites on{" "}
-                  <b>Google’s</b> first page using <b>Local SEO, GBP & GMB</b>{" "}
-                  strategies.
-                </li>
-                <li>
-                  Built <b>20+ high-converting websites</b> that not only look
-                  great but also drive sales.
-                </li>
-              </ul>
-              <h3 className="text-[28px] font-bold leading-[45px] mb-3">
-                Our Mission
-              </h3>
-              <p>
-                We don’t just build websites or run ads—we create powerful
-                digital strategies that drive real results. Let’s strengthen
-                your brand identity and accelerate growth!
+              <p className="dark:text-foreground ">
+                I design and develop services for customers specializing
+                creating stylish, modern websites, web services.
               </p>
+              <div className="flex gap-5 mt-5">
+                <PrimaryButton text="My Projects" path="" />
+                <SecondaryButton
+                  text="Download CV"
+                  icon="DownloadIcon"
+                  path=""
+                />
+              </div>
             </article>
           </div>
         </div>

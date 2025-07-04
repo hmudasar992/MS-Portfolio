@@ -4,19 +4,21 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #000;
-  --gradientBackground: linear-gradient(180deg, #40254f 0%, #1a0e24 100%);
+  --foreground: #1d1d1e;
+  --gradientBackground: linear-gradient(180deg, #194bfd, #194bfd);
   --gradientLight: linear-gradient(
     180deg,
     rgba(215, 162, 244, 0.292) 0%,
     rgba(238, 208, 255, 0.1898) 48.5%,
     rgba(249, 249, 249, 0.73) 100%
   );
+  --blue-color: "#194BFD";
+  --prmary-color: "#2A3CB7";
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #000;
+    --background: #1d1d1e;
     --foreground: #ededed;
   }
 }
@@ -117,18 +119,18 @@ p {
 }
 .swiper .swiper-button-next,
 .swiper .swiper-button-prev {
-  height: 40px;
-  width: 40px;
+  height: 50px;
+  width: 50px;
   left: auto;
   right: auto;
   top: auto;
   bottom: 0;
-  left: 45%;
-  transform: translateX(-45%);
+  left: calc(50% - 30px);
+  transform: translateX(-50%);
 }
 .swiper .swiper-button-next {
-  left: 55%;
-  transform: translateX(-55%);
+  left: calc(50% + 30px);
+  transform: translateX(-50%);
 }
 
 .swiper .swiper-button-next:hover,
@@ -182,7 +184,7 @@ p {
 
 .services-swiper.swiper .swiper-button-next:hover,
 .services-swiper.swiper .swiper-button-prev:hover {
-  border-color: #40254f;
+  border-color: var(--primary-color);
   background-image: none;
 }
 
@@ -193,6 +195,14 @@ p {
 .services-swiper.swiper .swiper-button-next:hover:after,
 .services-swiper.swiper .swiper-button-prev:hover:after {
   background-image: url("/images/icons/arrow-right.svg");
+}
+.dark .services-swiper.swiper .swiper-button-next:after,
+.dark .services-swiper.swiper .swiper-button-prev:after {
+  background-image: url("/images/icons/arrow-right-white.svg");
+}
+.dark .services-swiper.swiper .swiper-button-next:hover:after,
+.dark .services-swiper.swiper .swiper-button-prev:hover:after {
+  background-image: url("/images/icons/arrow-right-white.svg");
 }
 
 .markdown-content h1 {
@@ -263,6 +273,27 @@ p {
   left: 0;
   width: 100%;
   height: 100%;
+}
+
+.dark .detail-content p,
+.dark .detail-content h1,
+.dark .detail-content h2,
+.dark .detail-content h3,
+.dark .detail-content h4,
+.dark .detail-content h5,
+.dark .detail-content h6,
+.dark .detail-content li {
+  color: #ededed;
+}
+.dark .detail-content td {
+  color: #ededed;
+}
+.dark .faqs svg path {
+  stroke: #ededed;
+}
+
+.dark .detail-content code {
+  background-color: #f4f4f429;
 }
 
 @media (width >= 1024px) {

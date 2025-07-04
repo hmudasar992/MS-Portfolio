@@ -54,7 +54,7 @@ function BlogLoading() {
 
                     {/* Content Skeleton */}
                     <div className="py-8 px-6 space-y-4">
-                      <div className="flex gap-5 items-center text-[#737588] mb-4">
+                      <div className="flex gap-5 items-center text-secondary mb-4">
                         <div className="flex gap-3 items-center w-full">
                           <div className="w-4 h-4 bg-gray-200 rounded-full" />
                           <div className="h-4 bg-gray-200 rounded w-1/4" />

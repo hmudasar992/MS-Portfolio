@@ -24,16 +24,12 @@ interface HeadingProps {
   tag?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
 }
 
-const Heading: React.FC<HeadingProps> = ({
-  text,
-  className = "",
-  tag = "h2",
-}) => {
+const Heading: React.FC<HeadingProps> = ({ text, className, tag = "h2" }) => {
   const Tag = tag as keyof JSX.IntrinsicElements;
   return (
-    <div className="inline-block flex-none mb-3 lg:mb-0">
+    <div className="inline-block flex-none mb-3">
       <Tag
-        className={`text-[24px] md:text-[30px] lg:text-[35px] font-bold leading-[51px] mb-3 mb-3 bg-[#F5F5F7] inline py-[2px] px-[6px] ${className}`}
+        className={`dark:bg-box-dark dark:text-foreground text-[24px] md:text-[30px] lg:text-[35px] font-bold leading-[51px] bg-[#F5F5F7] inline py-[2px] px-[6px] ${className}`}
       >
         {text}
       </Tag>

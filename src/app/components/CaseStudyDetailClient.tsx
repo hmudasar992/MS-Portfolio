@@ -79,7 +79,7 @@ const CaseStudyDetailClient = ({ slug }: CaseStudyDetailClientProps) => {
           <div className="container mx-auto px-4 md:px-6">
             <div className="mb-16">
               <h2 className="text-[28px] md:text-[36px] lg:text-[42px] leading-[60px] font-bold inline-block z-[9]">
-                Related Services
+                Related <span className="text-primary">Services</span>
               </h2>
             </div>
             <SwiperSlider>
@@ -91,7 +91,7 @@ const CaseStudyDetailClient = ({ slug }: CaseStudyDetailClientProps) => {
                         <div className="py-4 pe-8">
                           <header className="pb-4">
                             <div className="w-56">
-                              <h3 className="inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg-[#F4E1FF] group-hover:bg-[#F5F5F7] transition-all ease">
+                              <h3 className=" bg-[#EDEFFF] inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg:text-bg group-hover:bg-primary-bg transition-all ease">
                                 {data.tabTitle}
                               </h3>
                             </div>

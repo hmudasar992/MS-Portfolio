@@ -1,63 +1,70 @@
 import type { Metadata } from "next";
-import { Space_Grotesk } from "next/font/google";
+import { Sen } from "next/font/google";
 import { Suspense } from "react";
 import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ClientAnalytics from "./components/ClientAnalytics"; // Move GA tracking to Client Component
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
+const sen = Sen({
+  variable: "--font-sen",
   subsets: ["latin"],
 });
 
 const schemaData = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "name": "Iillest Finds",
-  "image": "https://lh5.googleusercontent.com/p/AF1QipOKwofuCFKgPt4YMXjhSGnLdOAG5aWBYDtoiikL=w360-h270-k-no",
+  name: "Iillest Finds",
+  image:
+    "https://lh5.googleusercontent.com/p/AF1QipOKwofuCFKgPt4YMXjhSGnLdOAG5aWBYDtoiikL=w360-h270-k-no",
   "@id": "https://iillestfindsmarketing.com/",
-  "url": "https://iillestfindsmarketing.com/",
-  "telephone": "+1 925-818-4494",
-  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJfZaU62ndv60RszfmLmhUWZQ",
-  "aggregateRating": {
+  url: "https://iillestfindsmarketing.com/",
+  telephone: "+1 925-818-4494",
+  hasMap:
+    "https://www.google.com/maps/place/?q=place_id:ChIJfZaU62ndv60RszfmLmhUWZQ",
+  aggregateRating: {
     "@type": "AggregateRating",
-    "ratingValue": "5",
-    "ratingCount": "2",
-    "bestRating": "5"
+    ratingValue: "5",
+    ratingCount: "2",
+    bestRating: "5",
   },
-  "address": {
+  address: {
     "@type": "PostalAddress",
-    "streetAddress": "Scottsdale, Greater Phoenix Area, Maricopa County, Arizona, USA"
+    streetAddress:
+      "Scottsdale, Greater Phoenix Area, Maricopa County, Arizona, USA",
   },
-  "makesOffer": [
+  makesOffer: [
     {
       "@type": "Offer",
-      "name": "Marketing agency"
+      name: "Marketing agency",
     },
     {
       "@type": "Offer",
-      "name": "Service establishment"
-    }
+      name: "Service establishment",
+    },
   ],
-  "sameAs": [
+  sameAs: [
     "https://www.facebook.com/share/1AEuGAPGKZ",
     "https://www.instagram.com/iillestfinds",
-    "https://www.tiktok.com/@faeezahlun"
+    "https://www.tiktok.com/@faeezahlun",
   ],
-  "geo": {
+  geo: {
     "@type": "GeoCoordinates",
-    "latitude": 33.5611935,
-    "longitude": -111.95235559999999
-  }
+    latitude: 33.5611935,
+    longitude: -111.95235559999999,
+  },
 };
 
 export const metadata: Metadata = {
-  title: "iillest Finds",
+  title: "MS-Potfolio",
   description: "Digital marketing and web development services in Phoenix.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html lang="en">
       <head>
@@ -67,28 +74,40 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
         />
       </head>
-      <body className={`${spaceGrotesk.variable} bg-white text-black font-space`}>
+      <body
+        className={`${sen.variable} dark:bg-background bg-white text-black font-space`}
+      >
         {/* Inject GA4 tracking via Client Component */}
         <ClientAnalytics />
 
         {/* Header with Suspense boundary */}
-        <Suspense fallback={<div className="h-[64px] md:h-[80px] lg:h-[148px] 2xl:h-[185px] bg-gray-100 animate-pulse" />}>
+        <Suspense
+          fallback={
+            <div className="h-[64px] md:h-[80px] lg:h-[148px] 2xl:h-[185px] bg-gray-100 animate-pulse" />
+          }
+        >
           <Header />
         </Suspense>
 
-        <main className="pt-[64px] md:pt-[80px] lg:pt-[148px] 2xl:pt-[185px]">
+        <main className="pt-[64px] md:pt-[80px] lg:pt-[148px] 2xl:pt-[196px]">
           {/* Main content with Suspense boundary */}
-          <Suspense fallback={
-            <div className="min-h-screen flex items-center justify-center">
-              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-purple-600"></div>
-            </div>
-          }>
+          <Suspense
+            fallback={
+              <div className="min-h-screen flex items-center justify-center">
+                <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-purple-600"></div>
+              </div>
+            }
+          >
             {children}
           </Suspense>
         </main>
 
         {/* Footer with Suspense boundary */}
-        <Suspense fallback={<div className="h-[200px] bg-gray-100 animate-pulse mt-8" />}>
+        <Suspense
+          fallback={
+            <div className="h-[200px] bg-gray-100 animate-pulse mt-8" />
+          }
+        >
           <Footer />
         </Suspense>
       </body>

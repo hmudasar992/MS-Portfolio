@@ -23,22 +23,22 @@ export default function RelatedServicesSlider({
       {serviceList.map((data, i) => (
         <SwiperSlide key={i}>
           <div className="w-full">
-            <div className="group block bg-[#797979] bg-opacity-50 hover:bg-gradient rounded-[14px] border p-[1px] transition-all delay-100">
-              <div className="bg-white shadow-button shadow box rounded-[12px] p-7 relative h-full w-full">
+            <div className="dark:bg-box-dark group block bg-white bg-opacity-50 hover:bg-primary rounded-[14px] border p-[1px] transition-all delay-100">
+              <div className="dark:bg-box-dark dark:shadow-none bg-white shadow-button shadow box rounded-[12px] p-7 relative h-full w-full">
                 <div className="py-4 pe-8">
                   <header className="pb-4">
                     <div className="w-56">
-                      <h3 className="inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg-[#F4E1FF] group-hover:bg-[#F5F5F7] transition-all ease">
+                      <h3 className="dark:bg-white dark:bg-opacity-[5%] dark:text-foreground bg-[#EDEFFF] inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg:text-bg group-hover:bg-primary-bg transition-all ease">
                         {data.tabTitle}
                       </h3>
                     </div>
                   </header>
-                  <p className="text-[18px] leading-[23px] font-[400] mb-10">
+                  <p className="dark:text-foreground text-[18px] leading-[23px] font-[400] mb-10">
                     {data.tabSubTitle}
                   </p>
                   <Link
                     href={`/services/${serviceSlug}/${data.slug}`}
-                    className="group flex items-center gap-5"
+                    className="dark:text-foreground group flex items-center gap-5"
                     aria-label={`Learn more about ${data.tabTitle}`}
                     prefetch
                   >

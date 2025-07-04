@@ -18,7 +18,7 @@ const Tags = ({ props }: { props: BlogPost[] }) => {
         {uniqueTags.map((hashTag, index) => (
           <div
             key={index}
-            className="border-[#E3E3E3] border rounded-[5px] bg-[#F8F9FC] text-[16px] leading-[28px] font-medium text-[#737588] py-1 px-3 hover:shadow-post hover:bg-white"
+            className="dark:text-foreground dark:bg-box-dark dark:border-[#ffffff47] border-[#E3E3E3] border rounded-[5px] bg-[#F8F9FC] text-[16px] leading-[28px] font-medium text-secondary py-1 px-3 hover:shadow-post hover:bg-white"
           >
             {hashTag}
           </div>

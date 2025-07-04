@@ -1,6 +1,8 @@
 // app/page.tsx
 // "Digital Marketing Agency Phoenix | SEO, Social Media & Web Design"
-{/* <title>Digital Marketing Agency Phoenix | SEO & Social Media | iillestfinds</title> */}
+{
+  /* <title>Digital Marketing Agency Phoenix | SEO & Social Media | iillestfinds</title> */
+}
 // "Top-rated Phoenix digital marketing agency: Drive growth with expert SEO, social media, & web development. Free consultation today! | iillestfinds"
 export const metadata = {
   title: "Digital Marketing Agency Phoenix | iillest finds – Faeezah Lun",
@@ -23,23 +25,24 @@ import AboutUs from "./components/AboutUs";
 import BookMeeting from "./components/BookMeeting";
 import OurServices from "./components/OurServices";
 // import Clients from "./components/Clients";
-import Pricing from "./components/Pricing";
+import Pricing from "./components/OurPricing";
 import CaseStudy from "./components/CaseStudy";
 import Testimonials from "./components/Testimonials";
 import FAQs from "./components/FAQs";
 import Blogs from "./components/Blogs";
 import { data } from "./data";
+import OurWork from "./components/OurWork";
+import OurPricing from "./components/OurPricing";
 
 export default function Home() {
   const faqsData = data.faqs;
   return (
-    <div className="bg-white" id="home">
+    <div id="home">
       <Banner />
       <AboutUs />
-      <BookMeeting />
       <OurServices />
-      {/* <Clients /> */}
-      <Pricing />
+      <OurPricing />
+      <OurWork />
       <CaseStudy />
       <Testimonials />
       <FAQs faqs={faqsData} />

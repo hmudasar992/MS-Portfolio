@@ -61,7 +61,7 @@ const Blogs = () => {
       <div className="container mx-auto px-4 md:px-6">
         <header className="w-[790px] max-w-full mb-10 mx-auto text-center">
           <Heading tag="h2" text="Expert Insights & Growth Strategies" />
-          <p className="mb-5 text-[18px] mt-3">
+          <p className="dark:text-foreground mb-5 text-[18px] mt-3">
             Stay ahead of the curve with our blogs featuring expert tips, SEO
             hacks, social media strategies, and website development insights.
           </p>
@@ -105,7 +105,7 @@ const Blogs = () => {
                 >
                   <Link
                     href={`/blog/${data?.slug}`}
-                    className="block shadow-blog border border-[#EBEAED] hover:shadow-blog-hover transition-all duration-300 p-6 rounded-[8.6px] w-full hover:-translate-y-2"
+                    className="dark:bg-box-dark dark:border-box-dark dark:shadow-none block shadow-blog border border-[#EBEAED] hover:shadow-blog-hover transition-all duration-300 p-6 rounded-[8.6px] w-full hover:-translate-y-2"
                     prefetch
                   >
                     <div className="rounded-[8.6px] overflow-hidden mb-5">
@@ -139,19 +139,19 @@ const Blogs = () => {
                         />
                       )}
                     </div>
-                    <h2 className="text-[#040503] text-[18px] lg:text-[24px] 2xl:text-[28px] leading-[24px] lg:leading-[30px] 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
+                    <h2 className="dark:text-foreground text-secondary text-[18px] lg:text-[24px] 2xl:text-[28px] leading-[24px] lg:leading-[30px] 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
                       {capitalizeFirst(data?.title)}
                     </h2>
-                    <p className="text-[14px] lg:text-base 2xl:text-[18px] leading-[18px] lg:leading-[20px] 2xl:leading-[23px] font-medium text-truncate-4">
+                    <p className="dark:text-foreground text-[14px] lg:text-base 2xl:text-[18px] leading-[18px] lg:leading-[20px] 2xl:leading-[23px] font-medium text-truncate-4">
                       {capitalizeFirst(data?.description)}
                     </p>
 
                     <footer className="flex gap-5 items-center mt-5">
                       <div>
-                        <h6 className="text-[11.47px] font-bold leading-[14px] mb-2">
+                        <h6 className="dark:text-foreground text-[11.47px] font-bold leading-[14px] mb-2">
                           {data?.author?.name}
                         </h6>
-                        <p className="text-[9px] leading-[11.5px] text-[#2B2C34] flex items-center">
+                        <p className="dark:text-foreground text-[9px] leading-[11.5px] text-[#2B2C34] flex items-center">
                           {data?.author?.updatedAt
                             ? formatDate(data.author.updatedAt)
                             : "N/A"}

@@ -34,8 +34,6 @@ import { data as staticData } from "../data";
 //   };
 // }
 
-
-
 // Export page-specific metadata (Server Component)
 export const metadata: Metadata = {
   title: "Our Services | Digital Marketing & Web Development Phoenix",
@@ -75,39 +73,50 @@ export default function Services() {
         <div className="container px-6 mx-auto">
           {services.map((service, i) => (
             <div key={i} className="pb-20">
-              <h2 className="text-[#040503] text-[24px] lg:text-[35px] font-bold mb-5">
+              <h2 className="dark:text-foreground text-secondary text-[24px] lg:text-[35px] font-bold mb-5">
                 {service.title}
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-16 md:justify-center">
                 {service?.serviceList?.map((data, index) => (
-                  <div className="w-full" key={index}>
-                    <div className="group block bg-white hover:bg-gradient rounded-[14px] shadow-button shadow-box p-[2px] transition-all delay-100">
-                      <div className="bg-white shadow-button shadow-box rounded-[12px] p-7 relative h-full w-full">
-                        <div className="py-4 pe-8">
-                          <div className="pb-4">
-                            <div className="w-56">
-                              <h3 className="inline text-[18px] md:text-[20px] lg:text-[22px] xl:text-[26px] 2xl:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[32px] bg-[#F4E1FF] group-hover:bg-[#F5F5F7] transition-all ease">
-                                {data.tabTitle}
-                              </h3>
-                            </div>
-                          </div>
-                          <p className="text-[14px] lg:text-base 2xl:text-[14px] lg:text-base leading-normal font-medium text-truncate-4 mb-10">
-                            {data.tabSubTitle}
-                          </p>
-                          <Link
-                            href={`/services/${service.slug}/${data.slug}`}
-                            className="group flex items-center gap-5"
-                            prefetch
-                          >
-                            <LearnMoreIcon className="transition-all delay-100 group-hover:rotate-[30deg]" />
-                            <span className="group-hover:font-bold transition-all delay-100">
-                              Learn More
-                            </span>
-                          </Link>
+                  <article
+                    className="relative mb-5 w-full"
+                    key={index}
+                    aria-label={`Service: ${data.tabTitle}`}
+                  >
+                    <div className="flex justify-end">
+                      <div className="h-[5px] w-[45%] bg-[#194BFD]"></div>
+                      <div className="dark:bg-foreground h-[5px] w-[25%] bg-black"></div>
+                    </div>
+                    <div className="group dark:bg-box-dark bg-white rounded-tr-none rounded-[12px] p-7 pb-20 relative h-full w-full">
+                      <header className="pb-4 text-center">
+                        <div className="w-56 mx-auto">
+                          <h3 className="dark:bg-[#ffffff0d] dark:text-foreground px-2 bg-[#EDEFFF] inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg:text-bg group-hover:bg-primary-bg transition-all ease">
+                            {data.tabTitle}
+                          </h3>
+                        </div>
+                      </header>
+                      <div className="flex justify-center my-4">
+                        <div className="flex justify-center gap-1">
+                          <span className="inline-block h-[2px] w-[20px] rounded-[5px] bg-primary"></span>
+                          <span className="inline-block h-[2px] w-[8px] rounded-[5px] bg-primary"></span>
                         </div>
                       </div>
+                      <p className="text-center dark:text-foreground text-base leading-normal font-medium text-truncate-4 mb-10">
+                        {data.tabSubTitle}
+                      </p>
+
+                      <footer className=" absolute -bottom-10 left-1/2 -translate-x-1/2 transform">
+                        <Link
+                          href={`/services/${service.slug}/${data.slug}`}
+                          className="dark:bg-[#ffffff0d] mx-auto h-[100px] w-[100px] bg-white rounded-full relative overflow-hidden flex justify-center items-center"
+                          aria-label={`Learn more about ${data.tabTitle}`}
+                          prefetch
+                        >
+                          <LearnMoreIcon className="transition-all delay-100 group-hover:rotate-[30deg] w-[53px] h-[53px]" />
+                        </Link>
+                      </footer>
                     </div>
-                  </div>
+                  </article>
                 ))}
               </div>
             </div>

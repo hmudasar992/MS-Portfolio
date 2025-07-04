@@ -1,18 +1,12 @@
 // app/blog/[slug]/loading.tsx
 import Breadcrumb from "@/app/components/Breadcrumb";
 
-
 export default function Loading() {
   return (
     <div className="services">
       <div>
-        <Breadcrumb 
-          loading 
-          heading="" 
-          slugin="" 
-          pageName=""
-        />
-        
+        <Breadcrumb loading heading="" slugin="" pageName="" />
+
         <div className="py-16">
           <div className="container mx-auto px-4 md:px-6">
             <div className="border border-[#E3E3E3] rounded-[10px] p-4 animate-pulse">
@@ -20,7 +14,7 @@ export default function Loading() {
               <div className="w-full h-[300px] md:[400px] lg:h-[500px] xl:h-[589px] rounded-[10px] overflow-hidden mb-6 bg-gray-200" />
 
               {/* Author/Category Skeleton */}
-              <div className="flex gap-5 items-center text-[#737588] mb-4">
+              <div className="flex gap-5 items-center text-secondary mb-4">
                 <div className="flex gap-3 items-center">
                   <div className="w-6 h-6 bg-gray-200 rounded-full" />
                   <div className="h-4 bg-gray-200 rounded w-24" />

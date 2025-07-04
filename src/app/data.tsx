@@ -32,21 +32,20 @@ import {
 export const data = {
   services: [
     {
-      metaTitle: "SEO Services in Phoenix | Your Trusted Local SEO Agency",
+      metaTitle: "Native Android App Development",
       metaDescription:
-        "Enhance your online presence with expert SEO services tailored for businesses in Phoenix and nearby areas. From on-page and off-page to technical and local SEO, we deliver measurable results.",
-      slug: "seo-services-phoenix",
-      tabTitle: "Search Engine Optimization",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
+      slug: "native-andriod-app-development",
+      tabTitle: "Native Android App Development",
       tabDescription:
-        "We provide comprehensive SEO strategies, including website audits, local SEO, and GBP optimization, ensuring your business stands out in Phoenix, AZ.",
-      title: "SEO Services",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
+      title: "Native Android App Development",
       subTitle:
-        "Expert SEO solutions designed to boost your visibility and drive organic growth across Phoenix and neighboring cities.",
-      icon: "/images/service-seo.png",
-      image: "/images/services/single-seo.png",
-      aboutTitle: "About Our SEO Services",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
+      image: "/images/new/services/Android-App.png",
+      aboutTitle: "About Our Native Android App Development",
       aboutService:
-        "Our SEO solutions help businesses in Phoenix and nearby areas improve their website visibility and attract the right audience. We craft personalized strategies aligned with your goals to maximize online success.",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
       keyBenefits: [
         "Comprehensive website audits & keyword research",
         "Tailored on-page and off-page optimization strategies",
@@ -191,22 +190,20 @@ export const data = {
     },
 
     {
-      metaTitle:
-        "Social Media Marketing in Phoenix | Expert SMM Agency in Arizona",
+      metaTitle: "Native IOS App Development",
       metaDescription:
-        "Boost your brand with expert social media marketing services in Phoenix and surrounding areas. From content management to paid campaigns, we drive engagement, growth, and ROI.",
-      slug: "social-media-marketing-phoenix",
-      tabTitle: "Social Media Marketing",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
+      slug: "native-ios-app-development",
+      tabTitle: "Native IOS App Development",
       tabDescription:
-        "We create high-impact social media strategies that build trust, increase engagement, and generate leads on platforms like Facebook, Instagram, X, LinkedIn, and TikTok.",
-      title: "Social Media Marketing",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
+      title: "Native IOS App Development",
       subTitle:
-        "Amplify your brand’s presence with dynamic, data-driven social media strategies designed to connect with your audience.",
-      icon: "/images/service-social-media.png",
-      image: "/images/services/social-media.jpg",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
+      image: "/images/new/services/Flutter-App.png",
       aboutTitle: "About Our Social Media Marketing Services",
       aboutService:
-        "Our social media marketing services help businesses in Phoenix and beyond establish a strong digital presence. By blending creativity with data-driven insights, we deliver measurable results tailored to your brand.",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
       keyBenefits: [
         "Customized social media strategy aligned with your brand identity.",
         "Engaging content creation and consistent channel management.",
@@ -360,22 +357,21 @@ export const data = {
       },
     },
     {
-      metaTitle:
-        "Website Development in Phoenix | Expert Web Development Services",
+      metaTitle: "Flutter Mobile App Development",
       metaDescription:
-        "Build a strong online presence with our website development services in Phoenix and nearby areas. From custom websites to e-commerce solutions, we drive growth and conversions.",
-      slug: "website-development-phoenix",
-      tabTitle: "Web Development",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
+      slug: "flutter-mobile-app-development",
+      tabTitle: "Flutter Mobile App Development",
       tabDescription:
-        "We craft high-performance websites that captivate visually, deliver seamless user experiences, enhance brand credibility, and drive real business growth.",
-      title: "Website Development",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
+      title: "Flutter Mobile App Development",
       subTitle:
-        "Create a lasting digital impact with custom web solutions designed for growth, performance, and conversion.",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
       icon: "/images/service-web-dev.png",
-      image: "/images/services/web-development.jpg",
+      image: "/images/new/services/Flutter-App.png",
       aboutTitle: "About Our Web Development Services",
       aboutService:
-        "Our web development solutions are built to help businesses in Phoenix and surrounding areas establish a strong digital presence. We design custom, high-performing websites tailored to your business needs, ensuring an exceptional user experience and measurable growth.",
+        "There are many variations of passages of lorem im available, but majority suffered. There are many variations of passages of lorem im available, but majority suffered.",
       keyBenefits: [
         "Custom design tailored to your brand identity.",
         "Mobile-friendly and responsive for seamless usability.",
@@ -576,6 +572,11 @@ export const data = {
       image: "/images/case-study/oakland-case-study.jpg",
       client: "Tech Innovators",
       address: "San Francisco, USA",
+      shortDesc:
+        "Yet preference connection unpleasant yet melancholy but end appearance. And excellence partiality estimating terminated day everything.",
+      userImage: "/images/user.png",
+      userName: "Sam",
+      userDesignation: "Founder @ Migelko",
       table: [
         {
           key: "Title",
@@ -722,6 +723,11 @@ export const data = {
       image: "/images/case-study/afro-case-study.jpg",
       client: "Tech Innovators",
       address: "San Francisco, USA",
+      shortDesc:
+        "Yet preference connection unpleasant yet melancholy but end appearance. And excellence partiality estimating terminated day everything.",
+      userImage: "/images/user.png",
+      userName: "Sam",
+      userDesignation: "Founder @ Migelko",
       table: [
         {
           key: "Title",
@@ -999,6 +1005,11 @@ export const data = {
       image: "/images/case-study/dental-case-study.jpg",
       client: "B2B Software Corp",
       address: "City, Country",
+      shortDesc:
+        "Yet preference connection unpleasant yet melancholy but end appearance. And excellence partiality estimating terminated day everything.",
+      userImage: "/images/user.png",
+      userName: "Sam",
+      userDesignation: "Founder @ Migelko",
       table: [
         {
           key: "Title",
@@ -1139,6 +1150,11 @@ export const data = {
       image: "/images/case-study/elbaz-case-study.jpg",
       client: "Cameron",
       address: "City, Country",
+      shortDesc:
+        "Yet preference connection unpleasant yet melancholy but end appearance. And excellence partiality estimating terminated day everything.",
+      userImage: "/images/user.png",
+      userName: "Sam",
+      userDesignation: "Founder @ Migelko",
       desc: caseForConstruction.richContent,
       table: [
         {
@@ -1279,6 +1295,11 @@ export const data = {
       image: "/images/case-study/coaching-leads-case-study.jpg",
       client: "Elite Fashions",
       address: "New York, USA",
+      shortDesc:
+        "Yet preference connection unpleasant yet melancholy but end appearance. And excellence partiality estimating terminated day everything.",
+      userImage: "/images/user.png",
+      userName: "Sam",
+      userDesignation: "Founder @ Migelko",
       table: [
         {
           key: "Title",
@@ -1418,6 +1439,11 @@ export const data = {
       image: "/images/case-study/paddock-case-study.jpg",
       client: "Tech Innovators",
       address: "San Francisco, USA",
+      shortDesc:
+        "Yet preference connection unpleasant yet melancholy but end appearance. And excellence partiality estimating terminated day everything.",
+      userImage: "/images/user.png",
+      userName: "Sam",
+      userDesignation: "Founder @ Migelko",
       table: [
         {
           key: "Title",
@@ -1546,6 +1572,38 @@ export const data = {
           },
         },
       ],
+    },
+  ],
+  workExperience: [
+    {
+      title: "Mobile Application Developer",
+      company: "Cloud Solutions [2021 - 2024]",
+      startDate: "2021",
+      endDate: "2024",
+      location: "dubai",
+      programmingLanguages: ["JavaScript", "Python", "Java"],
+      description:
+        "Worked as mobile application developer for 3 years. I served in multiple projects. I converted multiple apps from native to cross platform using flutter.",
+    },
+    {
+      title: "Mobile Application Developer",
+      company: "Cloud Solutions [2021 - 2024]",
+      startDate: "2021",
+      endDate: "2024",
+      location: "dubai",
+      programmingLanguages: ["JavaScript", "Python", "Java"],
+      description:
+        "Worked as mobile application developer for 3 years. I served in multiple projects. I converted multiple apps from native to cross platform using flutter.",
+    },
+    {
+      title: "Mobile Application Developer",
+      company: "Cloud Solutions [2021 - 2024]",
+      startDate: "2021",
+      endDate: "2024",
+      location: "dubai",
+      programmingLanguages: ["JavaScript", "Python", "Java"],
+      description:
+        "Worked as mobile application developer for 3 years. I served in multiple projects. I converted multiple apps from native to cross platform using flutter.",
     },
   ],
 };

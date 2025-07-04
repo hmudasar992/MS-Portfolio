@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import Breadcrumb from "../components/Breadcrumb";
 import ProgressiveImage from "../components/ProgressiveImage";
-import { notFound } from "next/navigation";
 import Image from "next/image";
 import { ChevronRight, FolderOpen, LearnMoreIcon, User } from "../SVG";
 import Link from "next/link";
@@ -28,8 +27,12 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
       setCurrentPage(page);
     }
   };
-
-  if (!blogs.length) return notFound();
+  if (!blogs.length)
+    return (
+      <div className="text-center py-20">
+        <h2 className="text-xl font-bold">No blogs found.</h2>
+      </div>
+    );
 
   return (
     <div className="blogs">
@@ -43,7 +46,7 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
 
       <div className="py-16 md:py-18 lg:py-20 pb-0">
         <div className="container px-6 mx-auto">
-          <div className="flex gap-10 flex-wrap lg:flex-nowrap">
+          <div className="flex space-x-16 flex-wrap lg:flex-nowrap">
             {/* Main Content */}
             <div className="w-full lg:w-9/12 relative">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -54,7 +57,7 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
                     className="group overflow-hidden rounded-[15px] shadow-custom"
                     prefetch
                   >
-                    <div className="bg-[#F8F9FC]">
+                    <div className="dark:bg-box-dark bg-[#F8F9FC]">
                       {data?.cover?.url ? (
                         <ProgressiveImage
                           src={
@@ -87,26 +90,26 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
                     </div>
 
                     <div className="py-8 px-6">
-                      <div className="flex gap-5 items-center text-[#737588] mb-4">
-                        <div className="flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
+                      <div className="flex gap-5 items-center text-secondary mb-4">
+                        <div className="dark:text-foreground flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
                           <User />
                           <span>{data.author?.name}</span>
                         </div>
-                        <div className="flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
+                        <div className="dark:text-foreground flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
                           <FolderOpen />
                           <span>{data.category?.name}</span>
                         </div>
                       </div>
 
-                      <h2 className="text-[#040503] text-[18px] lg:text-[20px] 2xl:text-[28px] leading-normal 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
+                      <h2 className="dark:text-foreground text-secondary text-[18px] lg:text-[20px] 2xl:text-[28px] leading-normal 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
                         {capitalizeFirst(data.title)}
                       </h2>
 
-                      <p className="text-[14px] lg:text-base leading-normal font-medium text-truncate-4">
+                      <p className="dark:text-foreground text-[14px] lg:text-base leading-normal font-medium text-truncate-4">
                         {capitalizeFirst(data.description)}
                       </p>
 
-                      <div className="group flex items-center gap-5 mt-5">
+                      <div className="dark:text-foreground group flex items-center gap-5 mt-5">
                         <LearnMoreIcon className="transition-all delay-100 group-hover:rotate-[30deg]" />
                         <span className="group-hover:font-bold transition-all delay-100">
                           Learn More

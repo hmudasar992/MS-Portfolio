@@ -12,6 +12,7 @@ import {
   YourEmail,
 } from "../SVG";
 import Button from "../components/Button";
+import PrimaryButton from "../components/PrimaryButton";
 
 export const metadata: Metadata = {
   title: "Contact Us | Digital Marketing Agency Phoenix",
@@ -67,16 +68,16 @@ const ContactUs = () => {
   return (
     <div>
       <Breadcrumb
-  slugin="Let&rsquo;s Connect & Create Something Amazing"
-  heading="Contact"
-  pageName="Contact"
-  bgImage="contact-us-banner.jpg"
-/>
+        slugin="Let&rsquo;s Connect & Create Something Amazing"
+        heading="Contact"
+        pageName="Contact"
+        bgImage="contact-us-banner.jpg"
+      />
       <div className="py-16 md:py-18 lg:py-20 mb-0">
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-wrap lg:flex-nowrap gap-10 lg:gap-12 xl:gap-16 2xl:gap-20">
             <div className="w-full lg:w-5/12">
-              <div className="bg-gradient rounded-[10px] h-full px-6 py-4 2xl:py-8">
+              <div className="bg-primary rounded-[10px] h-full px-6 py-4 2xl:py-8">
                 <h2 className="font-bold text-[24px] lg:text-[30px] leading-[65px] text-white">
                   Contact Information
                 </h2>
@@ -90,7 +91,7 @@ const ContactUs = () => {
                   {contactUsData.map((data, i) => (
                     <div className="flex gap-6 items-center mb-4" key={i}>
                       <div className="h-[50px] w-[50px] lg:h-[60px] lg:w-[60px] 2xl:h-[70px] 2xl:w-[70px] bg-white rounded-[50%] p-1 flex-none">
-                        <div className="w-full h-full rounded-[50%] border-[#40254F] border border-dashed flex items-center justify-center">
+                        <div className="w-full h-full rounded-[50%] border-[#2A3CB7] border border-dashed flex items-center justify-center">
                           <Image
                             src={data.icon}
                             alt={data.name}
@@ -128,7 +129,7 @@ const ContactUs = () => {
                       <li key={i}>
                         <a
                           href={item.path}
-                          className="flex items-center justify-center rounded-[5px] h-[30px] w-[30px] bg-[#491F61]"
+                          className="flex items-center justify-center rounded-[5px] h-[30px] w-[30px] border border-white"
                           aria-label={`Follow us on ${
                             item.icon.type.name || "Social Media"
                           }`}
@@ -143,71 +144,70 @@ const ContactUs = () => {
             </div>
             <div className="w-full lg:w-7/12">
               <div className="mb-5">
-                <h2 className="text-[24px] md:text-[32px] lg:text-[40px] font-bold leading-[46px] md:leading-[42px] lg:leading-[51px] mb-3 bg-[#F5F5F7] inline py-[2px] px-[6px] text-center flex-none">
+                <h2 className="dark:bg-box-dark dark:text-foreground text-[24px] md:text-[32px] lg:text-[40px] font-bold leading-[46px] md:leading-[42px] lg:leading-[51px] mb-3 bg-[#F5F5F7] inline py-[2px] px-[6px] text-center flex-none">
                   Ready To Get Started ?
                 </h2>
               </div>
-              <p className="text-base leading-[23px]">
-  Ready to transform your digital presence? Let&rsquo;s join forces and
-  elevate your business to new heights.
-</p>
+              <p className="dark:text-foreground text-base leading-[23px]">
+                Ready to transform your digital presence? Let&rsquo;s join
+                forces and elevate your business to new heights.
+              </p>
               <form className="pt-5">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-3">
                   <div className="w-full">
-                    <h6 className="text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
+                    <h6 className="dark:text-foreground text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
                       Your Name
                     </h6>
-                    <div className="border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-[#491F61] transition ease">
+                    <div className="dark:bg-box-dark dark:border-box-dark border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
                       <UserName />
                       <input
                         type="text"
                         placeholder="Full name here"
-                        className="w-full p-4 pl-2 bg-transparent focus:outline-none"
+                        className="dark:text-foreground w-full p-4 pl-2 bg-transparent focus:outline-none"
                       />
                     </div>
                   </div>
                   <div className="w-full">
-                    <h6 className="text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
+                    <h6 className="dark:text-foreground text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
                       Phone Number
                     </h6>
-                    <div className="border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-[#491F61] transition ease">
+                    <div className="dark:bg-box-dark dark:border-box-dark border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
                       <CallIcon />
                       <input
                         type="text"
                         placeholder="Number here"
-                        className="w-full p-4 pl-2 bg-transparent focus:outline-none"
+                        className="dark:text-foreground w-full p-4 pl-2 bg-transparent focus:outline-none"
                       />
                     </div>
                   </div>
                 </div>
                 <div className="mb-3">
-                  <h6 className="text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
+                  <h6 className="dark:text-foreground text-base lg:text-[18px] leading-[32px] font-semibold mb-2">
                     Your Email
                   </h6>
-                  <div className="border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-[#491F61] transition ease">
+                  <div className="dark:bg-box-dark dark:border-box-dark border border-[#EBEAED] rounded-[10px] flex items-center gap-4 px-4 hover:border-primary transition ease">
                     <YourEmail />
                     <input
                       type="text"
                       placeholder="Number here"
-                      className="w-full p-4 pl-2 bg-transparent focus:outline-none"
+                      className="dark:text-foreground w-full p-4 pl-2 bg-transparent focus:outline-none"
                     />
                   </div>
                 </div>
                 <div className="mb-3">
-                  <h6 className="text-base lg:text-[18px] leading-[32px] font-semibold mb-3">
+                  <h6 className="dark:text-foreground text-base lg:text-[18px] leading-[32px] font-semibold mb-3">
                     Your Message
                   </h6>
-                  <div className="border border-[#EBEAED] rounded-[10px] flex items-center hover:border-[#491F61] transition ease">
+                  <div className="dark:bg-box-dark dark:border-box-dark border border-[#EBEAED] rounded-[10px] flex items-center hover:border-primary transition ease">
                     <textarea
                       placeholder="Type your message here"
-                      className="w-full p-4 bg-transparent focus:outline-none"
+                      className="dark:text-foreground w-full p-4 bg-transparent focus:outline-none"
                       rows={6}
                     />
                   </div>
                 </div>
-                <Button
+                <PrimaryButton
                   className="text-[24px] leading-[30px] font-semibold bg-[#F5F5F7] py-4"
-                  varient="secondary"
                   text="Send Message"
                 />
               </form>

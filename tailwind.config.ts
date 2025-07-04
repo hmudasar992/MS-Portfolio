@@ -1,6 +1,7 @@
 import type { Config } from "tailwindcss";
 
 export default {
+  darkMode: "class",
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -12,17 +13,25 @@ export default {
         background: "var(--background)",
         foreground: "var(--foreground)",
         border: "#EBEAED",
-        primary: "#040503",
+        primary: "#2A3CB7",
+        secondary: "#191A15",
+        grey: "#6B7280",
+        gray: "#3C3C3C",
+        "light-gray": "#425466",
+        "primary-bg": "#6EBFF439",
+        paragraph: "#40254F",
+        "bg-text": "#EDEFFF",
+        "box-dark": "#222223",
       },
       backgroundImage: {
-        gradient: "var(--gradientBackground)",
-        "gradient-light": "var(--gradientLight)",
+        gradient:
+          "radial-gradient(50% 50% at 50% 50%,rgba(110, 190, 244, 0.23) 0%, rgba(110, 191, 244, 0) 100%)",
       },
       fontFamily: {
-        space: ["var(--font-space-grotesk)", "sans-serif"],
+        space: ["var(--font-sen)", "sans-serif"],
       },
       boxShadow: {
-        custom: "0px 4px 24px 0px rgba(35, 57, 94, 0.29)",
+        custom: "0px 36px 105px 0px #2B384C1A",
         blog: "2.87px 4.3px 9.32px 0px #D7D7D740",
         "blog-hover": "2.87px 4.3px 24.32px 0px rgba(0, 0, 0, 0.30)",
       },

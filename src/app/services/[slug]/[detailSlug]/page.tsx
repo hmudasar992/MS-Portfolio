@@ -11,6 +11,7 @@ import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import styles from "@/app/Markdown.module.css";
 import RelatedServicesSlider from "@/app/components/RelatedServicesSlider";
+import SecondaryButton from "@/app/components/SecondaryButton";
 
 interface ServiceDetail {
   title: string;
@@ -49,10 +50,8 @@ export async function generateMetadata({
   const metaTitle = content?.metaTitle || "Service Page";
   const metaDescription = content?.metaDescription || "";
   const canonicalUrl = `https://iillestfindsagency.com/services/${
-    (service?.slug || "") +"/"+ (singleService?.slug || "")
+    (service?.slug || "") + "/" + (singleService?.slug || "")
   }`;
-
-  
 
   return {
     title: metaTitle,
@@ -121,7 +120,7 @@ export default async function ServiceDetail({
                 </div>
               )}
               {content && (
-                <div className="py-10 lg:py-16">
+                <div className="detail-content pb-20">
                   <div className={styles.markdownReset}>
                     <ReactMarkdown
                       remarkPlugins={[remarkGfm]}
@@ -134,10 +133,10 @@ export default async function ServiceDetail({
               )}
             </div>
             <aside className="w-full lg:w-4/12">
-              <div className="bg-[#F5F5F7] py-[30px] px-[20px] rounded-[10px] mb-6">
+              <div className="dark:bg-box-dark bg-[#F5F5F7] py-[30px] px-[20px] rounded-[10px] mb-6">
                 <div className="flex items-center gap-4 mb-[20px]">
                   <AngleRightColor />
-                  <h4 className="text-[20px] leading-[26px] text-[#1C1C1C] font-bold">
+                  <h4 className="dark:text-foreground text-[20px] leading-[26px] text-[#1C1C1C] font-bold">
                     All Service Lists
                   </h4>
                 </div>
@@ -145,11 +144,11 @@ export default async function ServiceDetail({
                   {services.map((list, i) => (
                     <li
                       key={i}
-                      className="group hover:border-0 [&:not(:last-child)]:border-b border-[#e3e3e3]"
+                      className="group hover:border-0 [&:not(:last-child)]:border-b dark:border-[#ffffff0d] border-[#e3e3e3]"
                     >
                       <Link
                         href={`/services/${list.slug}`}
-                        className="hover:bg-gradient hover:text-white rounded-[10px] text-[#737588] block text-base font-bold leading-[25px] py-[10px] px-[20px] transition-all duration-300 ease"
+                        className="dark:text-foreground hover:bg-primary hover:text-white rounded-[10px] text-secondary block text-base font-bold leading-[25px] py-[10px] px-[20px] transition-all duration-300 ease"
                         prefetch
                       >
                         {list.title}
@@ -177,21 +176,21 @@ export default async function ServiceDetail({
                   </a>
                 </div>
               </div>
-              <div className="bg-[#F5F5F7] py-[30px] px-[20px] rounded-[10px] mb-6">
+              <div className="dark:bg-box-dark bg-[#F5F5F7] py-[30px] px-[20px] rounded-[10px] mb-6">
                 <div className="flex items-center gap-4 mb-[20px]">
                   <AngleRightColor />
-                  <h4 className="text-[20px] leading-[26px] text-[#1C1C1C] font-bold">
+                  <h4 className="text-foreground text-[20px] leading-[26px] text-[#1C1C1C] font-bold">
                     Download
                   </h4>
                 </div>
                 <a
                   href=""
-                  className="group relative bg-white rounded-[10px] flex items-center justify-between text-base font-bold leading-[28px] py-[10px] px-[20px] transition-all duration-300 ease"
+                  className="dark:bg-[#ffffff0d] group relative bg-white rounded-[10px] flex items-center justify-between text-base font-bold leading-[28px] py-[10px] px-[20px] transition-all duration-300 ease"
                 >
-                  <span className="group-hover:gradient-text text-[#737588] block">
+                  <span className=" dark:text-foreground group-hover:text-primary text-secondary block">
                     Company Profile
                   </span>
-                  <span className="flex items-center justify-center h-[30px] w-[30px] rounded-full bg-[#806DF4] bg-opacity-20">
+                  <span className="flex items-center justify-center h-[30px] w-[30px] rounded-full bg-[#ffffff] bg-opacity-40">
                     <DoubleChevronRight />
                   </span>
                 </a>
@@ -202,14 +201,14 @@ export default async function ServiceDetail({
       </section>
 
       {/* CTA Section */}
-      <section className="bg-gradient" aria-label="Call to Action">
+      <section className="bg-primary" aria-label="Call to Action">
         <div className="container mx-auto px-4 md:px-6">
           <div className="py-14 flex flex-wrap lg:flex-nowrap gap-16 md:gap-20 lg:gap-24 items-center justify-center lg:justify-between">
             <h2 className="text-white lg:text-left text-center text-[24px] lg:text-[35px] font-bold px-3">
               Would you like recommendations for Off-Page SEO tools or specific
               strategies for your website?
             </h2>
-            <Button
+            <SecondaryButton
               text="Contact Us Now!"
               className="py-2 lg:py-4 flex-none"
               path="/contact-us"
@@ -225,8 +224,8 @@ export default async function ServiceDetail({
       >
         <div className="container mx-auto px-4 md:px-6">
           <div className="mb-16">
-            <h2 className="text-[24px] md:text-[36px] lg:text-[42px] 2xl:text-[50px] leading-[64px] font-bold inline-block z-[9]">
-              Related Services
+            <h2 className="dark:text-foreground text-[24px] md:text-[36px] lg:text-[42px] 2xl:text-[50px] leading-[64px] font-bold inline-block z-[9]">
+              Related <span className="text-primary">Services</span>
             </h2>
           </div>
           {service && (

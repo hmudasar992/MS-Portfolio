@@ -50,8 +50,6 @@ export default function ProgressiveImage({
         fill
         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 276px"
         className={`
-          transition-opacity 
-          duration-300 
           ${className} 
           ${isLoaded ? "opacity-100" : "opacity-0"}
         `}

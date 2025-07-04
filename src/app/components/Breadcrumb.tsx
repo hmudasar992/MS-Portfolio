@@ -31,7 +31,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
         aria-label="Breadcrumb Loading"
         className="py-6 min-h-[334px] flex items-center relative animate-pulse"
       >
-        <div className="bg-gray-200 absolute top-0 left-0 w-full h-full rounded-lg" />
+        <div className="bg-gray-400 absolute top-0 left-0 w-full h-full rounded-lg" />
         <div className="container mx-auto px-4 md:px-6 relative">
           <div className="h-[45px] bg-gray-300 rounded-[7px] w-[200px] mb-4" />
           <div className="h-[42px] bg-gray-300 rounded w-3/4 mb-4" />
@@ -60,7 +60,7 @@ const Breadcrumb: React.FC<BreadcrumbProps> = ({
       <div className="bg-black bg-opacity-30 absolute top-0 left-0 w-full h-full"></div>
       <div className="container mx-auto px-4 md:px-6 relative">
         {heading && (
-          <h2 className="bg-[#806DF4] rounded-[7px] px-3 text-white font-bold leading-[45px] text-[18px] lg:text-[24px] mb-4 inline-block">
+          <h2 className="bg-primary rounded-[7px] px-3 text-white font-bold leading-[45px] text-[18px] lg:text-[24px] mb-4 inline-block">
             {heading}
           </h2>
         )}

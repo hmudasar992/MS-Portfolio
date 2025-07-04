@@ -2,6 +2,7 @@ import { BlogListClient } from "./BlogListClient";
 import type { BlogPost } from "../types/blog";
 import axios from "axios";
 import { apiURL, authToken } from "../utils/constent";
+import { notFound } from "next/navigation";
 
 export default async function BlogListServer() {
   try {
@@ -12,6 +13,8 @@ export default async function BlogListServer() {
     });
 
     const posts: BlogPost[] = response.data.data || [];
+
+    if (!posts.length) return notFound(); // ✅ moved to server
 
     return <BlogListClient initialPosts={posts} />;
   } catch (error) {

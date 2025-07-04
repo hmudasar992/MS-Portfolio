@@ -1,50 +1,32 @@
 import React from "react";
-import { WhatsAppIcon } from "../SVG";
+import { DownloadIcon, WhatsAppIcon } from "../SVG";
 import Link from "next/link";
 
-// ✅ Define props type explicitly
 interface ButtonProps {
-  varient?: "primary" | "secondary" | "default"; // Restrict to specific values
   text: string;
   className?: string;
   icon?: string;
   path?: string;
-  onClick?: () => void;  // Add onClick handler prop
+  onClick?: () => void;
 }
 
-const Button: React.FC<ButtonProps> = ({ varient = "default", text, className = "", icon, path = "#", onClick }) => {
-  // If onClick is provided, use button element
-  if (onClick) {
-    return (
-      <button 
-        onClick={onClick}
-        className={`bg-gradient text-white text-[14px] inline-flex items-center justify-center py-4 px-[50px] rounded-[10px] ${className || ''}`}
-      >
-        {text}
-      </button>
-    );
-  }
-
+const Button: React.FC<ButtonProps> = ({
+  text,
+  className = "",
+  icon,
+  path = "#",
+  onClick,
+}) => {
   return (
     <Link
-      className={`py-2 lg:py-3 px-4 lg:px-5 xl:px-7 relative inline-flex items-center justify-center overflow-hidden group rounded-[14px] font-bold transition ease text-[14px] lg:text-base xl:text-[18px] 2xl:text-[20px] ${
-        varient === "primary"
-          ? "bg-gradient text-white"
-          : varient === "secondary"
-          ? "bg-[#f5f5f7]"
-          : "bg-white"
-      } ${className}`}
+      className={`py-2 lg:py-3 px-4 lg:px-5 xl:px-7 relative inline-flex items-center justify-center overflow-hidden group rounded-[10px] font-bold transition ease text-[14px] lg:text-base xl:text-[18px] 2xl:text-[20px] ${
+        className || ""
+      }`}
       href={path}
       prefetch
     >
       <span
-        className={`duration-400 ease absolute left-0 top-1/2 block h-0 w-full ${
-          varient === "primary"
-            ? "bg-gradient"
-            : varient === "secondary"
-            ? "bg-[#f5f5f7]"
-            : "bg-white"
-        } opacity-100 transition-all group-hover:top-0 group-hover:h-full`}
+        className={`duration-400 ease absolute left-0 top-1/2 block h-0 w-full opacity-100 transition-all group-hover:top-0 group-hover:h-full`}
       ></span>
       <span className="relative">
         <span className="ease absolute right-0 top-1/2 -translate-y-1/2 flex h-5 w-6 translate-x-2 opacity-0 group-hover:opacity-[1] transform items-center justify-start duration-500 group-hover:translate-x-full">
@@ -64,11 +46,12 @@ const Button: React.FC<ButtonProps> = ({ varient = "default", text, className = 
           </svg>
         </span>
         <span
-          className={`relative ${varient !== "primary" && " gradient-text"} ${
+          className={`relative ${
             icon && "gap-3"
           } transform ease transform duration-700 group-hover:-translate-x-3 flex items-center`}
         >
           {icon === "WhatsAppIcon" && <WhatsAppIcon />}
+          {icon === "DownloadIcon" && <DownloadIcon />}
           {text}
         </span>
       </span>

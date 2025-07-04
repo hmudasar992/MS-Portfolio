@@ -64,7 +64,7 @@ export default function BlogDetail({ blog }: { blog: Blog }) {
         />
         <div className="py-16">
           <div className="container mx-auto px-4 md:px-6">
-            <div className="border border-[#E3E3E3] rounded-[10px] p-4">
+            <div className="dark:border-[#ffffff47] border border-[#E3E3E3] rounded-[10px] p-4">
               {blog.cover?.url && (
                 <div className="w-full h-full rounded-[10px] overflow-hidden mb-6">
                   <ProgressiveImage
@@ -80,7 +80,7 @@ export default function BlogDetail({ blog }: { blog: Blog }) {
                   />
                 </div>
               )}
-              <div className="flex gap-5 items-center text-[#737588] mb-4">
+              <div className="dark:text-foreground flex gap-5 items-center text-secondary mb-4">
                 <div className="flex gap-3 items-center">
                   <User />
                   <span>{blog.author?.name}</span>
@@ -91,7 +91,7 @@ export default function BlogDetail({ blog }: { blog: Blog }) {
                 </div>
               </div>
               {blog.body && (
-                <div className="pb-10">
+                <div className="detail-content pb-10">
                   <div className={styles.markdownReset}>
                     <ReactMarkdown
                       remarkPlugins={[remarkGfm]}
@@ -106,7 +106,7 @@ export default function BlogDetail({ blog }: { blog: Blog }) {
             <div className="py-16 md:py-18 lg:py-20">
               <div className="container mx-auto px-4 md:px-6">
                 <div className="mb-16">
-                  <h2 className="text-[28px] md:text-[36px] lg:text-[42px] leading-[60px] font-bold inline-block z-[9]">
+                  <h2 className="dark:text-foreground text-[28px] md:text-[36px] lg:text-[42px] leading-[60px] font-bold inline-block z-[9]">
                     Related Blogs
                   </h2>
                 </div>

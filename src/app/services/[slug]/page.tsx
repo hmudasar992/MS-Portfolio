@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import Breadcrumb from "@/app/components/Breadcrumb";
 import Link from "next/link";
-import { LearnMoreIcon } from "@/app/SVG";
+import {
+  HeadphoneRoundDashedIcon,
+  LearnMoreIcon,
+  PhoneRoundDashedIcon,
+} from "@/app/SVG";
 import { data as staticData } from "../../data"; // Adjust the path if needed
 import { notFound } from "next/navigation";
 import Button from "@/app/components/Button";
@@ -9,6 +13,7 @@ import Image from "next/image";
 import Counter from "@/app/components/Counter";
 import FAQs from "@/app/components/FAQs";
 import InteractiveCTA from "@/app/components/InteractiveCTA"; // Client Component for interactivity
+import PrimaryButton from "@/app/components/PrimaryButton";
 
 // Dynamic metadata generation for this service page
 export async function generateMetadata({
@@ -48,7 +53,7 @@ interface Service {
   tabDescription: string;
   title: string;
   subTitle: string;
-  icon: string;
+  icon?: string;
   image: string;
   aboutTitle: string;
   aboutService: string;
@@ -106,38 +111,42 @@ export default async function ServicePage({
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-16 md:justify-center">
             {service?.serviceList?.map((data, i) => (
               <article
-                className="w-full"
+                className="relative mb-5 w-full"
                 key={i}
                 aria-label={`Service: ${data.tabTitle}`}
               >
-                <div className="group block bg-white hover:bg-gradient rounded-[14px] shadow-button shadow-box p-[2px] transition-all delay-100">
-                  <div className="bg-white rounded-[12px] p-7 relative h-full w-full">
-                    <div className="py-4 pe-8">
-                      <header className="pb-4">
-                        <div className="w-56">
-                          <h3 className="inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg-[#F4E1FF] group-hover:bg-[#F5F5F7] transition-all ease">
-                            {data.tabTitle}
-                          </h3>
-                        </div>
-                      </header>
-                      <p className="text-[14px] lg:text-base 2xl:text-[14px] lg:text-base leading-normal font-medium text-truncate-4 mb-10">
-                        {data.tabSubTitle}
-                      </p>
-                      <footer>
-                        <Link
-                          href={`/services/${service.slug}/${data.slug}`}
-                          className="group flex items-center gap-5"
-                          aria-label={`Learn more about ${data.tabTitle}`}
-                          prefetch
-                        >
-                          <LearnMoreIcon className="transition-all delay-100 group-hover:rotate-[30deg]" />
-                          <span className="group-hover:font-bold transition-all delay-100">
-                            Learn More
-                          </span>
-                        </Link>
-                      </footer>
+                <div className="flex justify-end">
+                  <div className="h-[5px] w-[45%] bg-[#194BFD]"></div>
+                  <div className="dark:bg-foreground h-[5px] w-[25%] bg-black"></div>
+                </div>
+                <div className="group dark:bg-box-dark bg-white rounded-tr-none rounded-[12px] p-7 pb-20 relative h-full w-full">
+                  <header className="pb-4 text-center">
+                    <div className="w-56 mx-auto">
+                      <h3 className="dark:bg-[#ffffff0d] dark:text-foreground px-2 bg-[#EDEFFF] inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg:text-bg group-hover:bg-primary-bg transition-all ease">
+                        {data.tabTitle}
+                      </h3>
+                    </div>
+                  </header>
+                  <div className="flex justify-center my-4">
+                    <div className="flex justify-center gap-1">
+                      <span className="inline-block h-[2px] w-[20px] rounded-[5px] bg-primary"></span>
+                      <span className="inline-block h-[2px] w-[8px] rounded-[5px] bg-primary"></span>
                     </div>
                   </div>
+                  <p className="text-center dark:text-foreground text-base leading-normal font-medium text-truncate-4 mb-10">
+                    {data.tabSubTitle}
+                  </p>
+
+                  <footer className=" absolute -bottom-10 left-1/2 -translate-x-1/2 transform">
+                    <Link
+                      href={`/services/${service.slug}/${data.slug}`}
+                      className="dark:bg-[#ffffff0d] mx-auto h-[100px] w-[100px] bg-white rounded-full relative overflow-hidden flex justify-center items-center"
+                      aria-label={`Learn more about ${data.tabTitle}`}
+                      prefetch
+                    >
+                      <LearnMoreIcon className="transition-all delay-100 group-hover:rotate-[30deg] w-[53px] h-[53px]" />
+                    </Link>
+                  </footer>
                 </div>
               </article>
             ))}
@@ -146,13 +155,14 @@ export default async function ServicePage({
       </section>
 
       {/* CTA Section */}
-      <section className="bg-gradient" aria-label="Call to Action">
+      <section className="bg-primary" aria-label="Call to Action">
         <div className="container mx-auto px-4 md:px-6">
           <div className="py-14 flex flex-wrap lg:flex-nowrap gap-6 items-center justify-center lg:justify-between">
+            <HeadphoneRoundDashedIcon />
             <h2 className="text-white lg:text-left text-center text-[24px] lg:text-[35px] font-bold px-3">
               Got a Project in Mind? Let’s Make It Happen!
             </h2>
-            <InteractiveCTA />
+            <PhoneRoundDashedIcon />
           </div>
         </div>
       </section>
@@ -172,28 +182,31 @@ export default async function ServicePage({
             </div>
             <div>
               <header>
-                <h1 className="text-[#040503] text-[24px] lg:text-[35px] font-bold mb-5">
+                <h1 className="dark:text-foreground text-secondary text-[24px] lg:text-[35px] font-bold mb-5">
                   {service.title}
                 </h1>
-                <h2 className="text-[28px] font-bold mb-4">
+                <h2 className="dark:text-foreground text-[28px] font-bold mb-4">
                   {service.aboutTitle}
                 </h2>
               </header>
-              <p className="text-[20px] leading-[34px] font-medium mb-5">
+              <p className="dark:text-foreground text-[20px] leading-[34px] font-medium mb-5">
                 {service.aboutService}
               </p>
               <ul className="mb-5 list-disc pl-5">
                 {service.keyBenefits?.map((point, index) => (
-                  <li key={index} className="text-[16px] leading-[26px]">
+                  <li
+                    key={index}
+                    className="dark:text-foreground text-[16px] leading-[26px]"
+                  >
                     {point}
                   </li>
                 ))}
               </ul>
               <footer>
-                <p className="text-[18px] leading-[28px] font-bold mb-4">
+                <p className="dark:text-foreground text-[18px] leading-[28px] font-bold mb-4">
                   {service.cta}
                 </p>
-                <Button text="Let's Dive into Your Project" varient="primary" />
+                <PrimaryButton text="Let's Dive into Your Project" />
               </footer>
             </div>
           </div>

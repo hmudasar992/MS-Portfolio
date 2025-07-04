@@ -85,7 +85,7 @@ export default function RelatedBlogsSlider({
         <SwiperSlide key={i}>
           <Link
             href={`/blog/${data.slug}`}
-            className="block overflow-hidden rounded-[15px] shadow-custom"
+            className="dark:border-[#ffffff47] dark:bg-box-dark block overflow-hidden rounded-[15px] border border-[#EBEAED] hover:shadow-blog-hover transition-all duration-300 p-6 h-full"
             prefetch
           >
             <div className="h-[211px]">
@@ -104,7 +104,7 @@ export default function RelatedBlogsSlider({
                   />
                 </div>
               ) : (
-                <div className="w-full h-full bg-gradient-to-r from-[#241431] to-[#3E1A5F] animate-shimmer">
+                <div className="w-full h-full animate-shimmer">
                   <Image
                     src="/images/related-blog-1.jpg"
                     height={175}
@@ -117,7 +117,7 @@ export default function RelatedBlogsSlider({
             </div>
             <div className="py-8 px-6">
               {(data.author?.name || data.category?.name) && (
-                <div className="flex gap-5 items-center text-[#737588] mb-4">
+                <div className="dark:text-foreground flex gap-5 items-center text-secondary mb-4">
                   {data.author?.name && (
                     <div className="flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
                       <User />
@@ -132,13 +132,13 @@ export default function RelatedBlogsSlider({
                   )}
                 </div>
               )}
-              <h2 className="text-[#040503] text-[18px] lg:text-[20px] 2xl:text-[28px] leading-normal 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
+              <h2 className="dark:text-foreground text-secondary text-[18px] lg:text-[20px] 2xl:text-[28px] leading-normal 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
                 {capitalizeFirst(data.title)}
               </h2>
-              <p className="text-[14px] lg:text-base leading-normal font-medium text-truncate-4">
+              <p className="dark:text-foreground text-[14px] lg:text-base leading-normal font-medium text-truncate-4">
                 {capitalizeFirst(data.description)}
               </p>
-              <div className="group flex items-center gap-5 mt-5">
+              <div className="dark:text-foreground group flex items-center gap-5 mt-5">
                 <LearnMoreIcon className="transition-all delay-100 group-hover:rotate-[30deg] text-current" />
                 <span className="group-hover:font-bold transition-all delay-100">
                   Learn More

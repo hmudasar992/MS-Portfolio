@@ -12,66 +12,65 @@ const OurServices = () => {
   return (
     <section
       id="our-services"
-      className="py-10 lg:py-16"
+      className="dark:bg-white dark:bg-opacity-[5%] py-10 lg:py-16"
       aria-label="Our Services – Digital Growth, Simplified"
     >
       <div className="container mx-auto px-4 md:px-6">
-        <div className="w-full lg:w-9/12 mb-10">
-          <div className="inline-block flex-none mb-3">
-            <h2 className="text-[24px] md:text-[30px] lg:text-[35px] font-bold leading-[51px] mb-3 mb-3 bg-[#F5F5F7] inline py-[2px] px-[6px] flex-none">
-              Our Services – Digital Growth, Simplified!
-            </h2>
+        <div className="">
+          <div className="w-full lg:max-w-[979px] mb-10 text-center mx-auto">
+            <div className="inline-block flex-none mb-3">
+              <h2 className="dark:bg-box-dark dark:text-foreground text-[24px] md:text-[30px] lg:text-[35px] font-bold leading-[51px] mb-3 mb-3 bg-[#F5F5F7] inline py-[2px] px-[6px] flex-none">
+                Our Services – Digital Growth, Simplified!
+              </h2>
+            </div>
+            <p className=" dark:text-foreground mb-5 text-left">
+              We don’t just offer services—we deliver real results that grow
+              your business. Whether you need brand awareness, higher rankings,
+              or a high-converting website, we’ve got you covered!
+            </p>
+            <p className="dark:text-foreground mb-6">
+              <strong>Click on the service below to learn more!</strong>
+            </p>
           </div>
-          <p className="mb-5">
-            We offer <b>strategic marketing solutions</b> tailored for
-            businesses looking to <b>grow, rank, and convert</b>. Whether you
-            need <b>more traffic, better engagement, or a website that sells</b>
-            , we’ve got the expertise to help.
-          </p>
-          <p className="mb-6">
-            <strong>Click on the service below to learn more!</strong>
-          </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-16 md:justify-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 xl:gap-10 md:justify-center">
           {services.map((service, i) => (
-            <article className="" key={i} aria-label={service.title}>
-              <div className="group block bg-white hover:bg-gradient rounded-[14px] shadow-button shadow-box p-[2px] transition-all delay-100">
-                <div className="bg-white rounded-[12px] p-7 relative h-full w-full">
+            <Link
+              href={`/services/${service.slug}`}
+              key={i}
+              aria-label={`Learn more about ${service.title}`}
+              prefetch
+            >
+              <div className="dark:bg-box-dark group block bg-white hover:bg-primary rounded-[14px] shadow-button shadow-box p-[2px] transition-all delay-100">
+                <div className="dark:bg-box-dark bg-white rounded-[12px] p-7 relative h-full w-full">
                   <div className="flex justify-end">
                     <Image
-                      src={service.icon}
-                      height={91}
-                      width={105}
+                      src={service.image}
+                      height={191}
+                      width={347}
                       alt={`${service.title} Icon`}
-                      className="h-auto w-auto"
+                      className="h-auto w-full"
                     />
                   </div>
                   <div className="py-4 pe-8">
                     <div className="pb-4">
-                      <div className="w-56">
-                        <h3 className="inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px]   md:leading-[27px] lg:leading-[36px] bg-[#F4E1FF] group-hover:bg-[#F5F5F7] transition-all ease">
-                          {service.tabTitle}
-                        </h3>
-                      </div>
+                      <h3 className="dark:bg-white dark:bg-opacity-[5%] px-2 dark:text-foreground text-[20px] font-bold bg-[#F5F5F7] transition-all ease rounded-[7px]">
+                        {service.tabTitle}
+                      </h3>
                     </div>
-                    <p className="text-[14px] lg:text-base 2xl:text-[14px] lg:text-base leading-normal font-medium text-truncate-4 mb-10">
+                    <p className=" dark:text-foreground text-[14px] lg:text-base leading-normal font-medium text-truncate-4 mb-10">
                       {service.tabDescription}
                     </p>
-                    <Link
-                      href={`/services/${service.slug}`}
-                      className="group flex items-center gap-5"
-                      aria-label={`Learn more about ${service.title}`}
-                      prefetch
-                    >
+                    <div className="group flex items-center gap-5">
                       <LearnMoreIcon className="transition-all delay-100 group-hover:rotate-[30deg]" />
-                      <span className="group-hover:font-bold transition-all delay-100">
+                      <span className=" dark:text-foreground group-hover:font-bold transition-all delay-100">
                         Learn More
                       </span>
-                    </Link>
+                    </div>
                   </div>
                 </div>
               </div>
-            </article>
+            </Link>
           ))}
         </div>
       </div>

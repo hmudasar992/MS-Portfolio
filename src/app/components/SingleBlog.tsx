@@ -55,7 +55,7 @@ const SingleBlog = ({ data }: Props) => {
         )}
       </div>
       <div className="py-8 px-6">
-        <div className="flex gap-5 items-center text-[#737588] mb-4">
+        <div className="flex gap-5 items-center text-secondary mb-4">
           <div className="flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
             <User />
             <span>{data.author?.name}</span>
@@ -65,7 +65,7 @@ const SingleBlog = ({ data }: Props) => {
             <span>{data.category?.name}</span>
           </div>
         </div>
-        <h2 className="text-[#040503] text-[18px] lg:text-[20px] 2xl:text-[28px] leading-normal 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
+        <h2 className="text-secondary text-[18px] lg:text-[20px] 2xl:text-[28px] leading-normal 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
           {capitalizeFirst(data.title)}
         </h2>
         <p className="text-[14px] lg:text-base leading-normal font-medium text-truncate-4">

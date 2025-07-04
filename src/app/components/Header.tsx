@@ -6,11 +6,14 @@ import React, { useEffect, useState } from "react";
 import Button from "./Button";
 import { usePathname } from "next/navigation";
 import { EmailWhite, LocationWhite, PhoneWhite } from "../SVG";
+import PrimaryButton from "./PrimaryButton";
+import ThemeToggle from "./ThemeToggle";
 
 const headerMenu = [
   { name: "Home", path: "/" },
+  { name: "About", path: "/about" },
   { name: "Services", path: "/services" },
-  { name: "Case Study", path: "/case-study" },
+  { name: "Pricing", path: "/pricing" },
   { name: "Blog", path: "/blog" },
 ];
 
@@ -49,30 +52,28 @@ const Header = () => {
     <React.Fragment>
       <header
         className={`fixed w-full top-0 left-0 z-50 transition-all duration-300 ${
-          isScrolled ? "lg:-translate-y-[44px] lg:-translate-y-[48px] 2xl:-translate-y-[65px]" : ""
+          isScrolled
+            ? "lg:-translate-y-[44px] lg:-translate-y-[48px] 2xl:-translate-y-[65px]"
+            : ""
         }`}
       >
-        <div className={`bg-gradient hidden lg:block`}>
+        <div className="bg-primary hidden lg:block">
           <div className="container mx-auto px-4 md:px-6">
             <ul className="flex gap-2 items-center justify-evenly">
               <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[18px] font-[400] leading-[20px] 2xl:leading-[25px] text-white md:py-2 lg:py-3 2xl:py-5">
                 <EmailWhite />
-                <a href="mailto:faeezahlun@iillestfinds.com">
-                  faeezahlun@iillestfinds.com
+                <a href="mailto:support@youragency.com">
+                  support@youragency.com
                 </a>
               </li>
               <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[18px] font-[400] leading-[20px] 2xl:leading-[25px] text-white md:py-2 lg:py-3 2xl:py-5">
                 <PhoneWhite />
-                <a href="tel:+19258184494">(+1) 925-818-4494</a>
+                <a href="tel:+888123456765">(+888) 123 456 765</a>
               </li>
               <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[18px] font-[400] leading-[20px] 2xl:leading-[25px] text-white md:py-2 lg:py-3 2xl:py-5">
                 <LocationWhite />
-                <a
-                  href="https://www.google.com/maps/place/Iillest+Finds/@33.5611935,-111.9523555,10z/data=!3m1!4b1!4m6!3m5!1s0xadbfdd69eb94967d:0x945954682ee637b3!8m2!3d33.5611935!4d-111.9523556!16s%2Fg%2F11wwp9nh48?entry=ttu&g_ep=EgoyMDI1MDMxMi4wIKXMDSoASAFQAw%3D%3D"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Scottsdale, Greater Phoenix Area, Arizona
+                <a href="#" target="_blank">
+                  Your City, Country
                 </a>
               </li>
             </ul>
@@ -81,21 +82,18 @@ const Header = () => {
         <div
           className={`transition-all duration-300 ${
             isScrolled
-              ? "bg-white shadow-custom py-2 lg:py-3"
-              : "py-3 md:py-5 lg:py-7 2xl:py-9"
+              ? "dark:bg-background bg-white shadow-custom py-2 lg:py-3"
+              : "py-3 md:py-5 lg:py-7"
           }`}
         >
           <div className="container mx-auto px-4 md:px-6">
             <div className="flex justify-between items-center">
               <div className="logo">
-                <Link href="/" prefetch>
-                  <Image
-                    src="/images/logo-text.png"
-                    height={38}
-                    width={312}
-                    alt="logo"
-                    className={`ransition-all duration-300 w-[170px] h-auto lg:w-[312px]`}
-                  />
+                <Link
+                  href="/"
+                  className="dark:text-white text-black text-[50px] font-bold"
+                >
+                  MS-Portfolio
                 </Link>
               </div>
               <div className="header-right-side inline-flex items-center gap-4 lg:gap-8">
@@ -115,7 +113,7 @@ const Header = () => {
                                 isActive
                                   ? "text-[20px] font-semibold"
                                   : "text-base font-[400]"
-                              }  transition-all duration-300 hover:gradient-text"
+                              } dark:text-white text-secondary transition-all duration-300 hover:gradient-text"
                       `}
                               prefetch
                             >
@@ -127,7 +125,7 @@ const Header = () => {
                     </ul>
                   </nav>
                 </div>
-                <Button varient="primary" text="Contact" path="/contact-us" />
+                <PrimaryButton text="Contact" path="/contact-us" />
                 <button
                   className="h-[30px] w-[35px] flex-none relative z-[999] lg:hidden"
                   onClick={handleShowMenu}
@@ -136,12 +134,12 @@ const Header = () => {
                   <span className="h-[3px] bg-gradient rounded-[3px] block mb-2"></span>
                   <span className="h-[3px] bg-gradient rounded-[3px] block w-[80%] ms-auto"></span>
                 </button>
+                <ThemeToggle />
               </div>
             </div>
           </div>
         </div>
       </header>
-
       <div
         className={`mobile-menu fixed top-0 ${
           showMenu ? "open" : ""
