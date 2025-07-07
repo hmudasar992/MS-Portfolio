@@ -55,25 +55,25 @@ const SingleBlog = ({ data }: Props) => {
         )}
       </div>
       <div className="py-8 px-6">
-        <div className="flex gap-5 items-center text-secondary mb-4">
-          <div className="flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
+        <div className="flex flex-wrap lg:flex-nowrap gap-5 items-center text-secondary mb-4">
+          <div className="dark:text-foreground flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
             <User />
             <span>{data.author?.name}</span>
           </div>
-          <div className="flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
+          <div className="dark:text-foreground flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
             <FolderOpen />
             <span>{data.category?.name}</span>
           </div>
         </div>
-        <h2 className="text-secondary text-[18px] lg:text-[20px] 2xl:text-[28px] leading-normal 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
+        <h2 className="dark:text-foreground text-secondary text-[18px] lg:text-[20px] 2xl:text-[28px] leading-normal 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
           {capitalizeFirst(data.title)}
         </h2>
-        <p className="text-[14px] lg:text-base leading-normal font-medium text-truncate-4">
+        <p className="dark:text-foreground text-[14px] lg:text-base leading-normal font-medium text-truncate-4">
           {capitalizeFirst(data.description)}
         </p>
         <div className="group flex items-center gap-5 mt-5">
           <LearnMoreIcon className="transition-all delay-100 group-hover:rotate-[30deg]" />
-          <span className="group-hover:font-bold transition-all delay-100">
+          <span className="dark:text-foreground group-hover:font-bold transition-all delay-100">
             Learn More
           </span>
         </div>

@@ -70,7 +70,7 @@ export default function Services() {
         pageName="Services"
       />
       <div className="pt-20 pb-0">
-        <div className="container px-6 mx-auto">
+        <div className="container mx-auto px-4 md:px-6">
           {services.map((service, i) => (
             <div key={i} className="pb-20">
               <h2 className="dark:text-foreground text-secondary text-[24px] lg:text-[35px] font-bold mb-5">
@@ -79,7 +79,7 @@ export default function Services() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-16 md:justify-center">
                 {service?.serviceList?.map((data, index) => (
                   <article
-                    className="relative mb-5 w-full"
+                    className="relative mb-12 w-full"
                     key={index}
                     aria-label={`Service: ${data.tabTitle}`}
                   >
@@ -87,7 +87,7 @@ export default function Services() {
                       <div className="h-[5px] w-[45%] bg-[#194BFD]"></div>
                       <div className="dark:bg-foreground h-[5px] w-[25%] bg-black"></div>
                     </div>
-                    <div className="group dark:bg-box-dark bg-white rounded-tr-none rounded-[12px] p-7 pb-20 relative h-full w-full">
+                    <div className="group dark:bg-box-dark bg-white shadow-custom rounded-tr-none rounded-[12px] p-7 pb-20 relative h-full w-full">
                       <header className="pb-4 text-center">
                         <div className="w-56 mx-auto">
                           <h3 className="dark:bg-[#ffffff0d] dark:text-foreground px-2 bg-[#EDEFFF] inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg:text-bg group-hover:bg-primary-bg transition-all ease">

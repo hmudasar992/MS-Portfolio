@@ -15,17 +15,16 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "iillestfindsagency.com",
         pathname: "/images/**",
-      }
+      },
     ],
     domains: [
-      'admin.iillestfindsagency.com', // CMS domain
-      'iillestfindsagency.com'       // Frontend domain
+      "admin.iillestfindsagency.com", // CMS domain
+      "iillestfindsagency.com", // Frontend domain
     ],
     // Keep custom loader configuration
     loader: "custom",
     loaderFile: "./src/app/utils/imageLoader.js",
   },
-  
 };
 
 export default nextConfig;

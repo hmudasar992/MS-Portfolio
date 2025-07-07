@@ -178,7 +178,7 @@ export default async function ServiceDetail({
               <div className="dark:bg-box-dark bg-[#F5F5F7] py-[30px] px-[20px] rounded-[10px] mb-6">
                 <div className="flex items-center gap-4 mb-[20px]">
                   <AngleRightColor />
-                  <h4 className="text-foreground text-[20px] leading-[26px] text-[#1C1C1C] font-bold">
+                  <h4 className="dark:text-foreground text-[20px] leading-[26px] text-[#1C1C1C] font-bold">
                     Download
                   </h4>
                 </div>

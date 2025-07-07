@@ -10,10 +10,10 @@ import Search from "../components/Search";
 import BlogsCategory from "../components/BlogsCategories";
 import Tags from "../components/Tags";
 import { capitalizeFirst } from "../utils/constent";
-import type { BlogPost, BlogListProps } from "../types/blog";
+import type { BlogListProps } from "../types/blog";
 
 export function BlogListClient({ initialPosts }: BlogListProps) {
-  const [blogs] = useState<BlogPost[]>(initialPosts);
+  const [blogs] = useState(initialPosts);
   const [currentPage, setCurrentPage] = useState(1);
   const blogsPerPage = 4;
   const totalPages = Math.ceil(blogs.length / blogsPerPage);
@@ -27,16 +27,18 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
       setCurrentPage(page);
     }
   };
-  if (!blogs.length)
+
+  if (!blogs.length) {
     return (
       <div className="text-center py-20">
         <h2 className="text-xl font-bold">No blogs found.</h2>
       </div>
     );
+  }
 
   return (
     <div className="blogs">
-      {/* Breadcrumb - Becomes skeleton when loading */}
+      {/* Breadcrumb Section */}
       <Breadcrumb
         heading="Expert Insights & Growth Strategies"
         slugin="Blogs"
@@ -45,8 +47,8 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
       />
 
       <div className="py-16 md:py-18 lg:py-20 pb-0">
-        <div className="container px-6 mx-auto">
-          <div className="flex space-x-16 flex-wrap lg:flex-nowrap">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="flex space-y-10 lg:space-y-0 md:space-x-6 lg:space-x-8 xl:space-x-12 2xl:space-x-16 flex-wrap lg:flex-nowrap">
             {/* Main Content */}
             <div className="w-full lg:w-9/12 relative">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
@@ -55,7 +57,6 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
                     href={`/blog/${data.slug}`}
                     key={i}
                     className="group overflow-hidden rounded-[15px] shadow-custom"
-                    prefetch
                   >
                     <div className="dark:bg-box-dark bg-[#F8F9FC]">
                       {data?.cover?.url ? (
@@ -90,7 +91,7 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
                     </div>
 
                     <div className="py-8 px-6">
-                      <div className="flex gap-5 items-center text-secondary mb-4">
+                      <div className="flex flex-wrap lg:flex-nowrap gap-5 items-center text-secondary mb-4">
                         <div className="dark:text-foreground flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
                           <User />
                           <span>{data.author?.name}</span>
@@ -157,10 +158,12 @@ export function BlogListClient({ initialPosts }: BlogListProps) {
             </div>
 
             {/* Sidebar */}
-            <div className="w-full lg:w-3/12 space-y-8">
-              <Search />
-              <BlogsCategory props={blogs} />
-              <Tags props={blogs} />
+            <div className="w-full lg:w-3/12">
+              <div className="space-y-8">
+                <Search />
+                <BlogsCategory props={blogs} />
+                <Tags props={blogs} />
+              </div>
             </div>
           </div>
         </div>

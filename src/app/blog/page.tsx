@@ -36,7 +36,7 @@ function BlogLoading() {
     <React.Fragment>
       {/* Breadcrumb Skeleton */}
       <Breadcrumb loading heading="" slugin="" pageName="" />
-      <div className="container px-6 mx-auto">
+      <div className="container mx-auto px-4 md:px-6">
         <div className="py-16 md:py-18 lg:py-20 pb-0">
           <div className="flex gap-10 flex-wrap lg:flex-nowrap">
             {/* Main Content */}
@@ -48,32 +48,32 @@ function BlogLoading() {
                     className="group overflow-hidden rounded-[15px] shadow-custom animate-pulse"
                   >
                     {/* Image Skeleton */}
-                    <div className="bg-[#F8F9FC] relative aspect-[276/175] w-full">
-                      <div className="absolute inset-0 bg-gray-200 rounded-lg" />
+                    <div className="dark:bg-[#ffffff0d] bg-[#F8F9FC] relative aspect-[276/175] w-full">
+                      <div className="absolute inset-0 dark:bg-[#ffffff0d] bg-gray-200 rounded-lg" />
                     </div>
 
                     {/* Content Skeleton */}
                     <div className="py-8 px-6 space-y-4">
                       <div className="flex gap-5 items-center text-secondary mb-4">
                         <div className="flex gap-3 items-center w-full">
-                          <div className="w-4 h-4 bg-gray-200 rounded-full" />
-                          <div className="h-4 bg-gray-200 rounded w-1/4" />
+                          <div className="w-4 h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded-full" />
+                          <div className="h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded w-1/4" />
                         </div>
                         <div className="flex gap-3 items-center w-full">
-                          <div className="w-4 h-4 bg-gray-200 rounded-full" />
-                          <div className="h-4 bg-gray-200 rounded w-1/3" />
+                          <div className="w-4 h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded-full" />
+                          <div className="h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded w-1/3" />
                         </div>
                       </div>
 
                       <div className="space-y-2">
-                        <div className="h-6 bg-gray-200 rounded w-3/4" />
-                        <div className="h-4 bg-gray-200 rounded w-full" />
-                        <div className="h-4 bg-gray-200 rounded w-5/6" />
+                        <div className="h-6 dark:bg-[#ffffff0d] bg-gray-200 rounded w-3/4" />
+                        <div className="h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded w-full" />
+                        <div className="h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded w-5/6" />
                       </div>
 
                       <div className="flex items-center gap-5 mt-5">
-                        <div className="w-6 h-6 bg-gray-200 rounded-full" />
-                        <div className="h-4 bg-gray-200 rounded w-1/4" />
+                        <div className="w-6 h-6 dark:bg-[#ffffff0d] bg-gray-200 rounded-full" />
+                        <div className="h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded w-1/4" />
                       </div>
                     </div>
                   </div>
@@ -85,7 +85,7 @@ function BlogLoading() {
                 {[1, 2, 3, 4, 5].map((i) => (
                   <div
                     key={i}
-                    className="h-10 w-10 bg-gray-200 rounded-full animate-pulse"
+                    className="h-10 w-10 dark:bg-[#ffffff0d] bg-gray-200 rounded-full animate-pulse"
                   />
                 ))}
               </div>
@@ -93,23 +93,26 @@ function BlogLoading() {
 
             {/* Sidebar */}
             <div className="w-full lg:w-3/12 space-y-8 animate-pulse">
-              <div className="h-12 bg-gray-200 rounded-lg" />
+              <div className="h-12 dark:bg-[#ffffff0d] bg-gray-200 rounded-lg" />
 
               <div className="space-y-4">
-                <div className="h-6 bg-gray-200 rounded w-1/3 mb-4" />
+                <div className="h-6 dark:bg-[#ffffff0d] bg-gray-200 rounded w-1/3 mb-4" />
                 {[1, 2, 3, 4, 5].map((i) => (
                   <div key={i} className="flex justify-between items-center">
-                    <div className="h-4 bg-gray-200 rounded w-2/3" />
-                    <div className="h-4 bg-gray-200 rounded w-1/6" />
+                    <div className="h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded w-2/3" />
+                    <div className="h-4 dark:bg-[#ffffff0d] bg-gray-200 rounded w-1/6" />
                   </div>
                 ))}
               </div>
 
               <div className="space-y-4">
-                <div className="h-6 bg-gray-200 rounded w-1/4 mb-4" />
+                <div className="h-6 dark:bg-[#ffffff0d] bg-gray-200 rounded w-1/4 mb-4" />
                 <div className="flex flex-wrap gap-2">
                   {[1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
-                    <div key={i} className="h-6 bg-gray-200 rounded w-16" />
+                    <div
+                      key={i}
+                      className="h-6 dark:bg-[#ffffff0d] bg-gray-200 rounded w-16"
+                    />
                   ))}
                 </div>
               </div>

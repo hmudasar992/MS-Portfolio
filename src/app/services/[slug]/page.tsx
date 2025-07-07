@@ -105,11 +105,11 @@ export default async function ServicePage({
 
       {/* Service Tabs Section */}
       <section className="py-16 md:py-18 lg:py-20">
-        <div className="container px-6 mx-auto">
+        <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-16 md:justify-center">
             {service?.serviceList?.map((data, i) => (
               <article
-                className="relative mb-5 w-full"
+                className="relative mb-12 w-full"
                 key={i}
                 aria-label={`Service: ${data.tabTitle}`}
               >
@@ -117,7 +117,7 @@ export default async function ServicePage({
                   <div className="h-[5px] w-[45%] bg-[#194BFD]"></div>
                   <div className="dark:bg-foreground h-[5px] w-[25%] bg-black"></div>
                 </div>
-                <div className="group dark:bg-box-dark bg-white rounded-tr-none rounded-[12px] p-7 pb-20 relative h-full w-full">
+                <div className="group dark:bg-box-dark  shadow-custom  bg-white rounded-tr-none rounded-[12px] p-7 pb-20 relative h-full w-full">
                   <header className="pb-4 text-center">
                     <div className="w-56 mx-auto">
                       <h3 className="dark:bg-[#ffffff0d] dark:text-foreground px-2 bg-[#EDEFFF] inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg:text-bg group-hover:bg-primary-bg transition-all ease">
@@ -155,7 +155,7 @@ export default async function ServicePage({
       {/* CTA Section */}
       <section className="bg-primary" aria-label="Call to Action">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="py-14 flex flex-wrap lg:flex-nowrap gap-6 items-center justify-center lg:justify-between">
+          <div className="py-14 flex flex-wrap lg:flex-nowrap space-y-6 space-x-6 items-center justify-center lg:justify-between">
             <HeadphoneRoundDashedIcon />
             <h2 className="text-white lg:text-left text-center text-[24px] lg:text-[35px] font-bold px-3">
               Got a Project in Mind? Let’s Make It Happen!

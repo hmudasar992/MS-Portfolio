@@ -76,7 +76,7 @@ const FAQs = ({ faqs }: FAQsProps) => {
                   onClick={() => handleToggle(index)}
                   aria-expanded={activeIndex === index}
                 >
-                  <h3 className="dark:text-foreground text-[#151515] text-[14px] lg:text-[18px] font-semibold leading-[22px] lg:leading-[2px]">
+                  <h3 className="dark:text-foreground text-[#151515] text-[14px] lg:text-[18px] font-semibold leading-[130%]">
                     {faq.heading}
                   </h3>
                   <div

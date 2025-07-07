@@ -16,7 +16,6 @@ export default {
         primary: "#2A3CB7",
         secondary: "#191A15",
         grey: "#6B7280",
-        gray: "#3C3C3C",
         "light-gray": "#425466",
         "primary-bg": "#6EBFF439",
         paragraph: "#40254F",
@@ -28,7 +27,7 @@ export default {
           "radial-gradient(50% 50% at 50% 50%,rgba(110, 190, 244, 0.23) 0%, rgba(110, 191, 244, 0) 100%)",
       },
       fontFamily: {
-        space: ["var(--font-sen)", "sans-serif"],
+        space: ["Sen", "sans-serif"],
       },
       boxShadow: {
         custom: "0px 36px 105px 0px #2B384C1A",

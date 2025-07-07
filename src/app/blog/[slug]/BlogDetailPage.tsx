@@ -80,7 +80,7 @@ export default function BlogDetail({ blog }: { blog: Blog }) {
                   />
                 </div>
               )}
-              <div className="dark:text-foreground flex gap-5 items-center text-secondary mb-4">
+              <div className="dark:text-foreground flex flex-wrap lg:flex-nowrap gap-5 items-center text-secondary mb-4">
                 <div className="flex gap-3 items-center">
                   <User />
                   <span>{blog.author?.name}</span>

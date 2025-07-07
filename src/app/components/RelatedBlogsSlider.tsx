@@ -117,7 +117,7 @@ export default function RelatedBlogsSlider({
             </div>
             <div className="py-8 px-6">
               {(data.author?.name || data.category?.name) && (
-                <div className="dark:text-foreground flex gap-5 items-center text-secondary mb-4">
+                <div className="dark:text-foreground flex  flex-wrap lg:flex-nowrap gap-5 items-center text-secondary mb-4">
                   {data.author?.name && (
                     <div className="flex gap-3 items-center text-[12px] font-[400] leading-[25px]">
                       <User />

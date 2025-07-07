@@ -13,6 +13,7 @@ const headerMenu = [
   { name: "Services", path: "/services" },
   { name: "Pricing", path: "/pricing" },
   { name: "Blog", path: "/blog" },
+  { name: "Contact", path: "/contact-us" },
 ];
 
 const Header = () => {
@@ -81,7 +82,7 @@ const Header = () => {
           className={`transition-all duration-300 ${
             isScrolled
               ? "dark:bg-background bg-white shadow-custom py-2 lg:py-3"
-              : "py-3 md:py-5 lg:py-7"
+              : "py-3 md:py-4 2xl:py-7"
           }`}
         >
           <div className="container mx-auto px-4 md:px-6">
@@ -89,7 +90,7 @@ const Header = () => {
               <div className="logo">
                 <Link
                   href="/"
-                  className="dark:text-white text-black text-[50px] font-bold"
+                  className="dark:text-white text-black text-[20px] md:text-[28px] lg:text-[36px] xl:text-[42px] 2xl:text-[50px] font-bold"
                 >
                   MS-Portfolio
                 </Link>
@@ -123,14 +124,18 @@ const Header = () => {
                     </ul>
                   </nav>
                 </div>
-                <PrimaryButton text="Contact" path="/contact-us" />
+                <PrimaryButton
+                  text="Contact"
+                  path="/contact-us"
+                  className="lg:block hidden"
+                />
                 <button
-                  className="h-[30px] w-[35px] flex-none relative z-[999] lg:hidden"
+                  className="h-[30px] w-[30px] flex-none relative z-[999] lg:hidden"
                   onClick={handleShowMenu}
                 >
-                  <span className="h-[3px] bg-gradient rounded-[3px] block mb-2 w-[70%] ms-auto"></span>
-                  <span className="h-[3px] bg-gradient rounded-[3px] block mb-2"></span>
-                  <span className="h-[3px] bg-gradient rounded-[3px] block w-[80%] ms-auto"></span>
+                  <span className="h-[3px] bg-secondary dark:bg-foreground rounded-[3px] block mb-2 w-[70%] ms-auto"></span>
+                  <span className="h-[3px] bg-secondary dark:bg-foreground rounded-[3px] block mb-2"></span>
+                  <span className="h-[3px] bg-secondary dark:bg-foreground rounded-[3px] block w-[80%] ms-auto"></span>
                 </button>
                 <ThemeToggle />
               </div>

@@ -44,15 +44,15 @@ const Footer = () => {
   return (
     <footer className="" aria-label="Footer">
       {/* Contact CTA Section */}
-      <div className="relative -mb-20" id="contact-us">
+      <div className="relative -mb-20 mt-10" id="contact-us">
         <div className="container mx-auto px-4 md:px-6">
           <div
-            className="bg-primary rounded-[10px] px-12 py-8"
+            className="bg-primary rounded-[10px] px-6 md:px-10 lg:px-12 py-8"
             role="region"
             aria-label="Contact Call-to-Action"
           >
             <div className="flex flex-wrap gap-6 md:gap-8 lg:gap-10 lg:flex-nowrap items-center justify-center lg:justify-between">
-              <div className="flex gap-3 items-center">
+              <div className="flex lg:justify-start justify-center flex-wrap lg:flex-nowrap  gap-3 items-center">
                 <Image
                   src="/images/new/idea.png"
                   alt="buiness-talk"

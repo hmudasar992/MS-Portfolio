@@ -93,17 +93,18 @@ const Testimonials = () => {
             modules={[Autoplay, Mousewheel, Navigation]}
             freeMode={true}
             loop={true}
-            autoplay={{
-              delay: 2000,
-              disableOnInteraction: false,
-            }}
+            autoplay={false}
+            // autoplay={{
+            //   delay: 2000,
+            //   disableOnInteraction: false,
+            // }}
             navigation
             scrollbar={{ draggable: true }}
             centeredSlides={true}
             breakpoints={{
               640: { slidesPerView: 1 },
-              768: { slidesPerView: 2 },
-              1024: { slidesPerView: 3 },
+              1024: { slidesPerView: 2 },
+              1240: { slidesPerView: 3 },
             }}
             effect="Flip"
           >
@@ -111,10 +112,10 @@ const Testimonials = () => {
               <SwiperSlide key={i}>
                 {({ isActive }) => (
                   <article
-                    className="group px-7"
+                    className="group px-0 lg:px-7"
                     aria-label={`Testimonial from ${data.authorName}`}
                   >
-                    <div className="py-[95px] ps-[45px] pe-[35px] transition-all delay-100 relative">
+                    <div className="py-12 px-4 lg:py-[95px] lg:ps-[45px] lg:pe-[35px] transition-all delay-100 relative">
                       <div className="absolute left-0 top-0 bottom-0 right-0">
                         <BlogBg
                           className="w-full h-full"
@@ -124,7 +125,7 @@ const Testimonials = () => {
                         />
                       </div>
                       <div
-                        className="absolute -left-[37px] top-32 w-[80px] h-[80px] rounded-full border-[2px] border-white flex items-center justify-center"
+                        className="hidden lg:flex absolute -left-[37px] top-32 w-[80px] h-[80px] rounded-full border-[2px] border-white items-center justify-center"
                         style={{ backgroundColor: data.color }}
                       >
                         <QouteIcon />
@@ -158,7 +159,7 @@ const Testimonials = () => {
                         <p
                           className={`${
                             isActive ? "dark:text-foreground " : ""
-                          } leading-[28px] text-base font-[400] text-grey-500 text-center`}
+                          } lg:leading-[28px] lg:text-base leading-[18px] text-[12px] font-[400] text-grey-500 text-center text-truncate-4`}
                         >
                           {data.desc}
                         </p>

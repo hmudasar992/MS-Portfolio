@@ -11,11 +11,7 @@ const Pricing = () => {
         pageName="Pricing"
         bgImage="/new/pricing-bg.jpg"
       />
-      <section className="py-16 md:py-18 lg:py-20">
-        <div className="container px-6 mx-auto">
-          <OurPricing />
-        </div>
-      </section>
+      <OurPricing />
     </div>
   );
 };

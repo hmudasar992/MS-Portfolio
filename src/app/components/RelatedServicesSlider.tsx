@@ -25,7 +25,7 @@ export default function RelatedServicesSlider({
           <div className="w-full">
             <div className="dark:bg-box-dark group block bg-white bg-opacity-50 hover:bg-primary rounded-[14px] border p-[1px] transition-all delay-100">
               <div className="dark:bg-box-dark dark:shadow-none bg-white shadow-button shadow box rounded-[12px] p-7 relative h-full w-full">
-                <div className="py-4 pe-8">
+                <div className="py-4">
                   <header className="pb-4">
                     <div className="w-56">
                       <h3 className="dark:bg-white dark:bg-opacity-[5%] dark:text-foreground bg-[#EDEFFF] inline text-[22px] md:text-[26px] lg:text-[30px] leading-[23px] md:leading-[27px] lg:leading-[36px] bg:text-bg group-hover:bg-primary-bg transition-all ease">

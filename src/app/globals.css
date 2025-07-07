@@ -16,6 +16,38 @@
   --prmary-color: "#2A3CB7";
 }
 
+@font-face {
+  font-family: "Sen";
+  src: url("/fonts/Sen-Regular.ttf") format("ttf");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sen";
+  src: url("/fonts/Sen-Medium.ttf") format("ttf");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sen";
+  src: url("/fonts/Sen-SemiBold.ttf") format("ttf");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sen";
+  src: url("/fonts/Sen-Bold.ttf") format("ttf");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sen";
+  src: url("/fonts/Sen-ExtraBold.ttf") format("ttf");
+  font-weight: 800;
+  font-display: swap;
+}
+/* Repeat for other weights */
+
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #1d1d1e;
@@ -36,7 +68,7 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Sen", sans-serif;
 }
 .text-truncate-2 {
   display: -webkit-box;
@@ -170,7 +202,7 @@ p {
   border-radius: 50%;
   height: 67px;
   width: 67px;
-  border: 1px solid #e3e3e3;
+  border: 2px solid #e3e3e3;
 }
 .services-swiper.swiper .swiper-button-prev {
   right: 80px;
@@ -184,7 +216,7 @@ p {
 
 .services-swiper.swiper .swiper-button-next:hover,
 .services-swiper.swiper .swiper-button-prev:hover {
-  border-color: var(--primary-color);
+  border-color: #2a3cb7;
   background-image: none;
 }
 
@@ -202,7 +234,7 @@ p {
 }
 .dark .services-swiper.swiper .swiper-button-next:hover:after,
 .dark .services-swiper.swiper .swiper-button-prev:hover:after {
-  background-image: url("/images/icons/arrow-right-white.svg");
+  background-image: url("/images/icons/arrow-right.svg");
 }
 
 .markdown-content h1 {

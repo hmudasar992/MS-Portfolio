@@ -42,7 +42,7 @@ const OurServices = () => {
               prefetch
             >
               <div className="dark:bg-box-dark group block bg-white hover:bg-primary rounded-[14px] shadow-button shadow-box p-[2px] transition-all delay-100">
-                <div className="dark:bg-box-dark bg-white rounded-[12px] p-7 relative h-full w-full">
+                <div className="dark:bg-box-dark bg-white rounded-[12px] p-4 lg:p-7 relative h-full w-full">
                   <div className="flex justify-end">
                     <Image
                       src={service.image}
@@ -52,7 +52,7 @@ const OurServices = () => {
                       className="h-auto w-full"
                     />
                   </div>
-                  <div className="py-4 pe-8">
+                  <div className="py-4">
                     <div className="pb-4">
                       <h3 className="dark:bg-white dark:bg-opacity-[5%] px-2 dark:text-foreground text-[20px] font-bold bg-[#F5F5F7] transition-all ease rounded-[7px]">
                         {service.tabTitle}

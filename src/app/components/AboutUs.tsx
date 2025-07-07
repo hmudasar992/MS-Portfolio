@@ -26,9 +26,9 @@ const AboutUs = () => {
               </div>
             </div>
 
-            <article className="w-full lg:w-7/12 shadow-custom rounded-4 py-32 px-24">
+            <article className="w-full lg:w-7/12 shadow-custom rounded-4 py-10 px-0 lg:py-24 lg:px-16 2xl:py-32 2xl:px-24">
               <header>
-                <p className="dark:text-foreground dark:bg-[#ffffff0a] dark:border-[#ffffff0a] dark:border-text-primary bg-[#F5F5F7] font-medium text-[14px] leading-[120%] mb-6 inline-flex items-center border-primary border-[0.5px] rounded-[42px] px-5 py-1">
+                <p className="lg:ml-0 ml-3 dark:text-foreground dark:bg-[#ffffff0a] dark:border-[#ffffff0a] dark:border-text-primary bg-[#F5F5F7] font-medium text-[14px] leading-[120%] mb-6 inline-flex items-center border-primary border-[0.5px] rounded-[42px] px-5 py-1">
                   <span className="dark:bg-foreground w-[22px] h-[3px] bg-primary -ms-8 me-3"></span>
                   About Me
                 </p>
@@ -45,7 +45,7 @@ const AboutUs = () => {
                 I design and develop services for customers specializing
                 creating stylish, modern websites, web services.
               </p>
-              <div className="flex gap-5 mt-5">
+              <div className="flex flex-wrap md:flex-nowrap gap-5 mt-5">
                 <PrimaryButton text="My Projects" path="" />
                 <SecondaryButton
                   text="Download CV"

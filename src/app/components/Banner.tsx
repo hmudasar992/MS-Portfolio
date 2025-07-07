@@ -16,7 +16,7 @@ const Banner = () => {
               <Image
                 src="/images/new/Subtract.png"
                 alt="subtract icon"
-                className="absolute -right-10 -top-10"
+                className="hidden lg:block absolute -right-10 -top-10"
                 height={59}
                 width={59}
               />

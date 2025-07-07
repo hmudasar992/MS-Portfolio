@@ -34,7 +34,7 @@ const OurWork = () => {
                 <div className="h-[5px] w-[45%] bg-[#194BFD]"></div>
                 <div className="dark:bg-foreground h-[5px] w-[25%] bg-black"></div>
               </div>
-              <div className="dark:bg-box-dark group text-center block bg-white rounded-[30px] rounded-tr-none p-10 shadow-button shadow-custom transition-all delay-100">
+              <div className="dark:bg-box-dark group text-center block bg-white rounded-[15px] lg:rounded-[30px] rounded-tr-none p-6 md:p-8 lg:p-10 shadow-button shadow-custom transition-all delay-100 mb-16">
                 <h4 className="dark:text-foreground text-base text-black font-medium mb-4">
                   {data.company} [{data.startDate} - {data.endDate}]
                 </h4>

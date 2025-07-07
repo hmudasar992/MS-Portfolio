@@ -1,15 +1,9 @@
 import type { Metadata } from "next";
-import { Sen } from "next/font/google";
 import { Suspense } from "react";
 import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ClientAnalytics from "./components/ClientAnalytics"; // Move GA tracking to Client Component
-
-const sen = Sen({
-  variable: "--font-sen",
-  subsets: ["latin"],
-});
 
 const schemaData = {
   "@context": "https://schema.org",
@@ -75,7 +69,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${sen.variable} dark:bg-background bg-white text-black font-space`}
+        className={`font-sen dark:bg-background bg-white text-black font-space`}
       >
         {/* Inject GA4 tracking via Client Component */}
         <ClientAnalytics />

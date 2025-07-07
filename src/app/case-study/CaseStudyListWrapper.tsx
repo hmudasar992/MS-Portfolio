@@ -18,7 +18,7 @@ function LoadingSkeleton() {
         <Breadcrumb loading heading="" slugin="" pageName="" />
 
         <div className="pt-20 pb-0">
-          <div className="container px-6 mx-auto">
+          <div className="container mx-auto px-4 md:px-6">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 lg:gap-10 xl:gap-12 2xl:gap-14 md:justify-center">
               {Array.from({ length: 6 }).map((_, i) => (
                 <article

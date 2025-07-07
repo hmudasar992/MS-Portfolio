@@ -34,7 +34,7 @@ const CaseStudy = () => {
     >
       <div className="container mx-auto px-4 md:px-6">
         <header className="max-w-full justify-between mb-10 mx-auto flex items-center">
-          <div className="w-[873px] flex flex-wrap lg:flex-nowrap justify-center lg:justify-start gap-10">
+          <div className="w-[873px] flex flex-wrap lg:flex-nowrap justify-center lg:justify-start space-x-10">
             <Heading
               tag="h2"
               text="Case Studies"
@@ -47,17 +47,17 @@ const CaseStudy = () => {
           </div>
           <Link
             href="/case-study"
-            className="flex items-center justify-center border dark:border-[#fffffe2] border-[#E9EAEC] w-[64px] h-[64px] rounded-full flex-none"
+            className="hidden lg:flex items-center justify-center border dark:border-[#fffffe2] border-[#E9EAEC] w-[64px] h-[64px] rounded-full flex-none"
           >
             <LearnMoreWhiteIcon className="transition-all delay-100 group-hover:rotate-[30deg]" />
           </Link>
         </header>
-        <div className="dark:bg-box-dark bg-[#6EBFF417] px-6 py-6 lg:px-0 lg:py-[46px] 2xl:py-[56px] rounded-[45px] bg-opacity-50">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-0 md:justify-center">
+        <div className="dark:bg-box-dark bg-[#6EBFF417] px-6 py-6 lg:px-0 lg:py-[46px] 2xl:py-[56px] rounded-[15px] md:rounded-[30px] lg:rounded-[45px] bg-opacity-50">
+          <div className="grid grid-cols-1 space-y-6 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-0 md:justify-center">
             {caseStudy.slice(0, 3).map((data: CaseStudy, i: number) => (
               <article
                 key={i}
-                className="w-full lg:px-[36px] xl:px-[42px] 2xl:px-[50px] lg:py-0 lg:pb-0 md:[&:not(:last-child)]:pb-6 lg:[&:not(:last-child)]:pb-0 dark:[&:not(:last-child)]:border-[#ffffff0d] [&:not(:last-child)]:border-primary border-0 border-b lg:border-b-0 lg:border-r"
+                className="w-full pb-6 lg:px-[36px] xl:px-[42px] 2xl:px-[50px] lg:py-0 lg:pb-0 md:[&:not(:last-child)]:pb-6 lg:[&:not(:last-child)]:pb-0 dark:[&:not(:last-child)]:border-[#ffffff0d] [&:not(:last-child)]:border-primary border-0 border-b lg:border-b-0 lg:border-r"
                 aria-label={`Case Study ${i + 1}`}
               >
                 <div className="group relative">

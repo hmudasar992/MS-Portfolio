@@ -36,7 +36,7 @@ export default function ProgressiveImage({
       {/* Pulse loading animation */}
       {!isLoaded && (
         <div
-          className="absolute inset-0 animate-pulse bg-gray-200 rounded-lg"
+          className="absolute inset-0 animate-pulse dark:bg-[#ffffff0d] bg-gray-200 rounded-lg"
           role="status"
           aria-label="Loading image..."
         />

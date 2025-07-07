@@ -175,7 +175,7 @@ const OurPricing = () => {
       <div className="container mx-auto px-4 md:px-6">
         <header className="w-[590px] max-w-full mb-6 md:lg-mb-8 lg:mb-10 mx-auto text-center">
           {/* Using an H2 for the main section heading */}
-          <h2 className="dark:text-foreground text-secondary text-[50px] font-bold leading-[130%]">
+          <h2 className="dark:text-foreground text-secondary text-[24px] md:text-[30px] lg:text-[36px] xl:text-[42px] 2xl:text-[50px] font-bold leading-[130%]">
             Choose Plan
             <br />
             That’s Right For You
@@ -216,7 +216,7 @@ const OurPricing = () => {
           {pricingData.map((content, index) => (
             <div
               key={index}
-              className={`tab-panel py-6 lg:p-6 rounded-lg bg-opacity-10 bg-white transition-[all] duration-[400ms] ease-[cubic-bezier(0.4,0,0.2,1)] ${
+              className={`tab-panel py-6 lg:p-6 rounded-lg lg:bg-opacity-10 lg:bg-white transition-[all] duration-[400ms] ease-[cubic-bezier(0.4,0,0.2,1)] ${
                 activeTab === index ? "block animate-fadeIn" : "hidden"
               }`}
               role="tabpanel"
@@ -230,7 +230,9 @@ const OurPricing = () => {
                   >
                     <div
                       className={`flex flex-col justify-between relative ${
-                        data.title === "Growth" ? "bg-primary" : "bg-white"
+                        data.title === "Growth"
+                          ? "bg-primary"
+                          : "dark:bg-box-dark bg-white"
                       } rounded-[14px] p-[20px] lg:p-[25px] xl:p-[30px] overflow-hidden ${
                         data.title === "Growth"
                           ? "bg-primary"
@@ -246,7 +248,7 @@ const OurPricing = () => {
                             className={`${
                               data.title === "Growth"
                                 ? "text-white"
-                                : "text-secondary"
+                                : "dark:text-foreground text-secondary"
                             } text-[30px] leading-[130%] font-semibold mb-3`}
                           >
                             {data.name}
@@ -255,16 +257,16 @@ const OurPricing = () => {
                             className={` ${
                               data.title === "Growth"
                                 ? "text-white"
-                                : "text-secondary"
+                                : "dark:text-foreground text-secondary"
                             } text-[12px] text-black leading-[20px] mb-5`}
                           >
                             {data.desc}
                           </p>
                         </div>
-                        <div className="text-black text-[24px] font-bold">
+                        <div className="mb-4 lg:mb-0 dark:text-foreground text-black text-[24px] font-bold">
                           {data.name === "Starter" ? (
                             <div className="flex justify-center gap-2 items-center">
-                              <h2 className="text-[50px] font-bold inline-block relative">
+                              <h2 className="dark:text-foreground text-[50px] font-bold inline-block relative">
                                 <small className="text-[#A6A6A6] top-1 -left-3 text-[18px] absolute">
                                   $
                                 </small>
