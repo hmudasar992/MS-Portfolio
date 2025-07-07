@@ -12,7 +12,7 @@ const OurServices = () => {
   return (
     <section
       id="our-services"
-      className="dark:bg-white dark:bg-opacity-[5%] py-10 lg:py-16"
+      className="dark:bg-white dark:bg-opacity-[5%] py-8 lg:py-12"
       aria-label="Our Services – Digital Growth, Simplified"
     >
       <div className="container mx-auto px-4 md:px-6">
@@ -23,12 +23,12 @@ const OurServices = () => {
                 Our Services – Digital Growth, Simplified!
               </h2>
             </div>
-            <p className=" dark:text-foreground mb-5 text-left">
+            <p className="text-[12px] lg:text-base dark:text-foreground mb-5 text-left">
               We don’t just offer services—we deliver real results that grow
               your business. Whether you need brand awareness, higher rankings,
               or a high-converting website, we’ve got you covered!
             </p>
-            <p className="dark:text-foreground mb-6">
+            <p className="text-base dark:text-foreground mb-6">
               <strong>Click on the service below to learn more!</strong>
             </p>
           </div>
@@ -42,7 +42,7 @@ const OurServices = () => {
               prefetch
             >
               <div className="dark:bg-box-dark group block bg-white hover:bg-primary rounded-[14px] shadow-button shadow-box p-[2px] transition-all delay-100">
-                <div className="dark:bg-box-dark bg-white rounded-[12px] p-4 lg:p-7 relative h-full w-full">
+                <div className="dark:bg-box-dark bg-white rounded-[12px] p-3 lg:p-5 relative h-full w-full">
                   <div className="flex justify-end">
                     <Image
                       src={service.image}
@@ -52,13 +52,13 @@ const OurServices = () => {
                       className="h-auto w-full"
                     />
                   </div>
-                  <div className="py-4">
+                  <div className="pt-4">
                     <div className="pb-4">
-                      <h3 className="dark:bg-white dark:bg-opacity-[5%] px-2 dark:text-foreground text-[20px] font-bold bg-[#F5F5F7] transition-all ease rounded-[7px]">
+                      <h3 className="inline-block dark:bg-white dark:bg-opacity-[5%] px-2 dark:text-foreground text-[20px] font-bold bg-[#F5F5F7] transition-all ease rounded-[7px]">
                         {service.tabTitle}
                       </h3>
                     </div>
-                    <p className=" dark:text-foreground text-[14px] lg:text-base leading-normal font-medium text-truncate-4 mb-10">
+                    <p className=" dark:text-foreground text-[12px] lg:text-[14px] leading-normal font-medium text-truncate-4 mb-6">
                       {service.tabDescription}
                     </p>
                     <div className="group flex items-center gap-5">

@@ -139,10 +139,10 @@ const Blogs = () => {
                         />
                       )}
                     </div>
-                    <h2 className="dark:text-foreground text-secondary text-[18px] lg:text-[24px] 2xl:text-[28px] leading-[24px] lg:leading-[30px] 2xl:leading-[36px] font-bold mb-5 text-truncate-2">
+                    <h2 className="dark:text-foreground text-secondary text-[18px] md:text-[20px] lg:text-[22px] 2xl:text-[24px] leading-[130%] font-bold mb-5 text-truncate-2">
                       {capitalizeFirst(data?.title)}
                     </h2>
-                    <p className="dark:text-foreground text-[14px] lg:text-base 2xl:text-[18px] leading-[18px] lg:leading-[20px] 2xl:leading-[23px] font-medium text-truncate-4">
+                    <p className="dark:text-foreground text-[14px] lg:text-base  leading-[18px] lg:leading-[20px] 2xl:leading-[23px] font-medium text-truncate-4">
                       {capitalizeFirst(data?.description)}
                     </p>
 

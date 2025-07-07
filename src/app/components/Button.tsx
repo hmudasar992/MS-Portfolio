@@ -18,7 +18,7 @@ const Button: React.FC<ButtonProps> = ({
 }) => {
   return (
     <Link
-      className={`py-2 lg:py-3 px-4 lg:px-5 xl:px-7 relative inline-flex items-center justify-center overflow-hidden group rounded-[10px] font-bold transition ease text-[14px] lg:text-base xl:text-[18px] 2xl:text-[20px] ${
+      className={`py-2 lg:py-3 px-4 lg:px-5 xl:px-7 relative inline-flex items-center justify-center overflow-hidden group rounded-[10px] font-bold transition ease text-[14px] lg:text-base  ${
         className || ""
       }`}
       href={path}

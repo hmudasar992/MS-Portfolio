@@ -10,7 +10,7 @@ const OurWork = () => {
   return (
     <section
       id="our-workExp"
-      className="py-10 lg:py-16"
+      className="py-8 lg:py-12"
       aria-label="Our work eperience"
     >
       <div className="container mx-auto px-4 md:px-6">
@@ -38,9 +38,11 @@ const OurWork = () => {
                 <h4 className="dark:text-foreground text-base text-black font-medium mb-4">
                   {data.company} [{data.startDate} - {data.endDate}]
                 </h4>
-                <h1 className="dark:bg-white dark:bg-opacity-[5%] dark:text-foreground inline-block px-4 text-[22px] text-black font-bold leading-[130%] bg-primary-bg rounded-[7px] mb-4">
-                  {data.title}
-                </h1>
+                <div className="text-center  mb-4">
+                  <h1 className="dark:bg-white dark:bg-opacity-[5%] dark:text-foreground inline py-1 px-4 text-base lg:text-[20px] text-black font-bold leading-[130%] bg-primary-bg rounded-[7px]">
+                    {data.title}
+                  </h1>
+                </div>
                 <div className="flex justify-center items-center gap-2 capitalize text-[14px] text-primary font-medium mb-4">
                   <Location />
                   {data.location}
@@ -61,7 +63,7 @@ const OurWork = () => {
                     <span className="inline-block h-[2px] w-[8px] rounded-[5px] bg-primary"></span>
                   </div>
                 </div>
-                <p className="dark:text-foreground text-paragraph mb-4">
+                <p className="dark:text-foreground text-paragraph mb-4 text-[12px] lg:text-base">
                   {data.description}
                 </p>
                 <div className="dark:bg-white dark:bg-opacity-[5%] mx-auto h-[100px] w-[100px] bg-white rounded-full relative overflow-hidden flex justify-center items-center -mb-20">

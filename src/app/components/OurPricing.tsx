@@ -175,12 +175,12 @@ const OurPricing = () => {
       <div className="container mx-auto px-4 md:px-6">
         <header className="w-[590px] max-w-full mb-6 md:lg-mb-8 lg:mb-10 mx-auto text-center">
           {/* Using an H2 for the main section heading */}
-          <h2 className="dark:text-foreground text-secondary text-[24px] md:text-[30px] lg:text-[36px] xl:text-[42px] 2xl:text-[50px] font-bold leading-[130%]">
+          <h2 className="dark:text-foreground text-secondary text-[24px] md:text-[30px] lg:text-[36px] xl:text-[42px] font-bold leading-[130%]">
             Choose Plan
             <br />
             That’s Right For You
           </h2>
-          <p className="dark:text-foreground mb-5 text-[18px] mt-3">
+          <p className="dark:text-foreground mb-5 text-[12px] lg:text-[14px] mt-3">
             Choose plan that works best for you, feel free to contact us
           </p>
         </header>
@@ -201,7 +201,7 @@ const OurPricing = () => {
                   ref={(el) => {
                     tabsRef.current[index] = el;
                   }}
-                  className={`dark:text-foreground tab-button flex-none px-5 py-2 md:px-8 md:py-3 text-base md:text-[18px] lg:text-[22px] font-medium rounded-[40px] cursor-pointer transition-colors duration-400 relative ${
+                  className={`dark:text-foreground tab-button flex-none px-5 py-1 md:px-8 md:py-2 text-[12px] md:text-base lg:text-[18px] font-medium rounded-[40px] cursor-pointer transition-colors duration-400 relative ${
                     activeTab === index ? "text-white" : "hover:text-primary"
                   }`}
                   role="tab"
@@ -222,7 +222,7 @@ const OurPricing = () => {
               role="tabpanel"
               aria-hidden={activeTab !== index}
             >
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 xl:gap-10 2xl:gap-16 md:justify-center">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 md:justify-center">
                 {content.packageList.map((data, i) => (
                   <article
                     key={i}
@@ -233,7 +233,7 @@ const OurPricing = () => {
                         data.title === "Growth"
                           ? "bg-primary"
                           : "dark:bg-box-dark bg-white"
-                      } rounded-[14px] p-[20px] lg:p-[25px] xl:p-[30px] overflow-hidden ${
+                      } rounded-[14px] p-[16px] lg:p-[20px] xl:p-[24px] overflow-hidden ${
                         data.title === "Growth"
                           ? "bg-primary"
                           : "lg:h-[95%] mt-auto text-secondary"

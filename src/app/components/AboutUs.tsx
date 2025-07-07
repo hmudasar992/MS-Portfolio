@@ -9,7 +9,7 @@ const AboutUs = () => {
   const videoId = "_4TwscKkRIA";
   return (
     <React.Fragment>
-      <section id="about-us" className="py-10 lg:py-16">
+      <section id="about-us" className="py-8 lg:py-12">
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex flex-wrap items-center lg:flex-nowrap lg:gap-12 xl:gap-16 2xl:gap-20">
             <div className="w-full lg:w-5/12">

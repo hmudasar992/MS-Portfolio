@@ -9,9 +9,7 @@ import ThemeToggle from "./ThemeToggle";
 
 const headerMenu = [
   { name: "Home", path: "/" },
-  { name: "About", path: "/about" },
   { name: "Services", path: "/services" },
-  { name: "Pricing", path: "/pricing" },
   { name: "Blog", path: "/blog" },
   { name: "Contact", path: "/contact-us" },
 ];
@@ -52,24 +50,24 @@ const Header = () => {
       <header
         className={`fixed w-full top-0 left-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "lg:-translate-y-[44px] lg:-translate-y-[48px] 2xl:-translate-y-[65px]"
+            ? "lg:-translate-y-[44px] lg:-translate-y-[48px] 2xl:-translate-y-[49px]"
             : ""
         }`}
       >
         <div className="bg-primary hidden lg:block">
           <div className="container mx-auto px-4 md:px-6">
             <ul className="flex gap-2 items-center justify-evenly">
-              <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[18px] font-[400] leading-[20px] 2xl:leading-[25px] text-white md:py-2 lg:py-3 2xl:py-5">
+              <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[14px] font-[400] leading-[20px] 2xl:leading-[25px] text-white py-3">
                 <EmailWhite />
                 <a href="mailto:support@youragency.com">
                   support@youragency.com
                 </a>
               </li>
-              <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[18px] font-[400] leading-[20px] 2xl:leading-[25px] text-white md:py-2 lg:py-3 2xl:py-5">
+              <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[14px] font-[400] leading-[20px] 2xl:leading-[25px] text-white py-3">
                 <PhoneWhite />
                 <a href="tel:+888123456765">(+888) 123 456 765</a>
               </li>
-              <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[18px] font-[400] leading-[20px] 2xl:leading-[25px] text-white md:py-2 lg:py-3 2xl:py-5">
+              <li className="flex gap-3 items-center text-[14px] lg:text-base 2xl:text-[14px] font-[400] leading-[20px] 2xl:leading-[25px] text-white py-3">
                 <LocationWhite />
                 <a href="#" target="_blank">
                   Your City, Country
@@ -82,7 +80,7 @@ const Header = () => {
           className={`transition-all duration-300 ${
             isScrolled
               ? "dark:bg-background bg-white shadow-custom py-2 lg:py-3"
-              : "py-3 md:py-4 2xl:py-7"
+              : "py-2 md:py-3 2xl:py-5"
           }`}
         >
           <div className="container mx-auto px-4 md:px-6">
@@ -90,7 +88,7 @@ const Header = () => {
               <div className="logo">
                 <Link
                   href="/"
-                  className="dark:text-white text-black text-[20px] md:text-[28px] lg:text-[36px] xl:text-[42px] 2xl:text-[50px] font-bold"
+                  className="dark:text-white text-black text-[20px] md:text-[24px] lg:text-[30px] xl:text-[36px] 2xl:text-[40px] font-bold"
                 >
                   MS-Portfolio
                 </Link>
@@ -98,7 +96,7 @@ const Header = () => {
               <div className="header-right-side inline-flex items-center gap-4 lg:gap-8">
                 <div className="header-menu hidden lg:flex items-center">
                   <nav>
-                    <ul className="flex gap-8 items-center">
+                    <ul className="flex gap-6 items-center">
                       {headerMenu.map((item, index) => {
                         const isActive =
                           pathname === item.path ||
@@ -110,8 +108,8 @@ const Header = () => {
                               href={item.path}
                               className={`${
                                 isActive
-                                  ? "text-[20px] font-semibold"
-                                  : "text-base font-[400]"
+                                  ? "text-text-base font-semibold"
+                                  : "text-[14px] font-[400]"
                               } dark:text-white text-secondary transition-all duration-300 hover:gradient-text"
                       `}
                               prefetch

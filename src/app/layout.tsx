@@ -83,7 +83,7 @@ export default function RootLayout({
           <Header />
         </Suspense>
 
-        <main className="pt-[64px] md:pt-[80px] lg:pt-[148px] 2xl:pt-[196px]">
+        <main className="pt-[64px] md:pt-[80px] lg:pt-[148px] 2xl:pt-[149px]">
           {/* Main content with Suspense boundary */}
           <Suspense
             fallback={

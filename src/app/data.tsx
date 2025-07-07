@@ -1577,7 +1577,7 @@ export const data = {
   workExperience: [
     {
       title: "Mobile Application Developer",
-      company: "Cloud Solutions [2021 - 2024]",
+      company: "Cloud Solutions",
       startDate: "2021",
       endDate: "2024",
       location: "dubai",
@@ -1587,7 +1587,7 @@ export const data = {
     },
     {
       title: "Mobile Application Developer",
-      company: "Cloud Solutions [2021 - 2024]",
+      company: "Cloud Solutions",
       startDate: "2021",
       endDate: "2024",
       location: "dubai",
@@ -1597,7 +1597,7 @@ export const data = {
     },
     {
       title: "Mobile Application Developer",
-      company: "Cloud Solutions [2021 - 2024]",
+      company: "Cloud Solutions",
       startDate: "2021",
       endDate: "2024",
       location: "dubai",
