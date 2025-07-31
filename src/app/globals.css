@@ -256,7 +256,7 @@ p {
 }
 .off-canvas-inner-content {
   transform: translateX(calc(-100% - 50px));
-  transition: 0.4s;
+  transition: 0.5s;
 }
 .open .off-canvas-inner-content {
   transform: none;
