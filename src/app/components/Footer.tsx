@@ -169,12 +169,14 @@ const Footer = () => {
                     <li key={i}>
                       <a
                         href={item.path}
-                        className="dark:text-foreground flex items-center justify-center rounded-[5px] h-[30px] w-[30px] bg-primary"
+                        className="flex rounded-[5px] h-[34px] w-[34px] p-[2px] border-[2px] border-white hover:border-primary"
                         aria-label={`Follow us on ${
                           item.icon.type.name || "Social Media"
                         }`}
                       >
-                        {item.icon}
+                        <div className="dark:text-foreground flex items-center justify-center rounded-[5px] h-full w-full bg-primary">
+                          {item.icon}
+                        </div>
                       </a>
                     </li>
                   ))}
